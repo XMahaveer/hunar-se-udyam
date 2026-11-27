@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="kn"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hunar se Udyam | ಹುನರ್ ಸೇ ಉದ್ಯಮ</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#1f2a6b">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="description" content="Kannada-first voice guide: which government schemes fit a skilled worker in Karnataka, which documents are missing, and a one-page summary for the CSC.">
+<style>
+:root{--bg:#f4f6fb;--fg:#161a33;--card:#fff;--ink:#1f2a6b;--gold:#e0a100;--ok:#1b7a3d;--bad:#b3261e;--line:#cfd5e6;--soft:#e9edf8}
+@media(prefers-color-scheme:dark){:root{--bg:#10142b;--fg:#eef0fa;--card:#1a1f40;--ink:#9fb0ff;--gold:#f2b705;--ok:#6fd39a;--bad:#ff8f86;--line:#34407a;--soft:#232a55}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 "Noto Sans Kannada","Nirmala UI","Tunga",system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:14px 16px 40px}
+h1{font-size:1.45rem;margin:.1em 0;color:var(--ink)}h2{font-size:1.15rem;margin:1.2em 0 .4em;color:var(--ink)}
+.sub{margin:0}.bar{display:flex;gap:8px;justify-content:space-between;align-items:flex-start}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+.lang{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 14px;min-height:44px}
+.mic{display:block;margin:18px auto 6px;width:136px;height:136px;border-radius:50%;border:0;background:var(--gold);color:#161a33;font-weight:700;font-size:1.05rem;box-shadow:0 0 0 10px color-mix(in srgb,var(--gold) 25%,transparent)}
+.mic.on{background:var(--bad);color:#fff;animation:p 1s infinite}@keyframes p{50%{box-shadow:0 0 0 22px transparent}}
+@media(prefers-reduced-motion:reduce){.mic.on{animation:none}}
+.ask{text-align:center;margin:10px 0 0;font-weight:600}
+.eg{text-align:center;font-size:.85rem;opacity:.85;margin:2px 0}
+.heard{min-height:1.6em;text-align:center;color:var(--ink);margin:6px 0}
+.msg{background:color-mix(in srgb,var(--bad) 14%,var(--card));border-left:4px solid var(--bad);padding:8px 12px;border-radius:6px;margin:8px 0}
+.note{background:color-mix(in srgb,var(--gold) 18%,var(--card));border-left:4px solid var(--gold);padding:8px 12px;border-radius:6px;margin:8px 0;font-size:.95rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:10px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:6px 0}
+.row label{display:flex;gap:6px;align-items:center}
+select,input[type=number],input[type=text]{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:8px;min-height:44px}
+input[type=number]{width:84px}input[type=text]{flex:1;min-width:0}
+input[type=checkbox]{width:24px;height:24px}
+.go{width:100%;min-height:52px;border:0;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:700;margin:8px 0}
+.alt{min-height:48px;border:1px solid var(--ink);border-radius:10px;background:var(--card);color:var(--ink);font-weight:600;padding:8px 16px}
+.q{border:2px solid var(--ink)}
+.q .qt{font-size:1.2rem;font-weight:700;margin:0 0 8px}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:8px 0}
+.opts button{min-height:56px;border:2px solid var(--ink);border-radius:12px;background:var(--card);font-weight:700;font-size:1.05rem}
+.opts button.yes{border-color:var(--ok);color:var(--ok)}.opts button.no{border-color:var(--bad);color:var(--bad)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0}
+.chip{border-radius:20px;padding:2px 12px;font-size:.92rem;background:var(--soft);border:1px solid var(--line)}
+.chip.y{border-color:var(--ok);color:var(--ok)}.chip.n{border-color:var(--bad);color:var(--bad)}
+.tag{font-size:.78rem;border:1px solid var(--ink);color:var(--ink);border-radius:20px;padding:0 10px;margin-left:6px;white-space:nowrap}
+.first{border:2px solid var(--gold)}
+.rank{display:inline-block;min-width:1.7em;height:1.7em;line-height:1.7em;text-align:center;border-radius:50%;background:var(--ink);color:var(--bg);font-weight:700;margin-right:8px;font-size:.9rem}
+.docs{list-style:none;margin:6px 0 0;padding:0}.y{color:var(--ok)}.n{color:var(--bad)}
+.small{font-size:.86rem;opacity:.9}
+.src a{color:var(--ink)}
+details>summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+textarea{width:100%;min-height:150px;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:8px;font:inherit;color:inherit}
+.asst{border:2px solid var(--ink);background:color-mix(in srgb,var(--ink) 6%,var(--card))}
+.asst h2{margin-top:.2em}
+.cols{display:grid;grid-template-columns:1fr;gap:10px}
+.okbox{border-left:4px solid var(--ok);padding:6px 10px;background:color-mix(in srgb,var(--ok) 10%,var(--card));border-radius:6px}
+.lagbox{border-left:4px solid var(--bad);padding:6px 10px;background:color-mix(in srgb,var(--bad) 10%,var(--card));border-radius:6px}
+.okbox ul,.lagbox ul{margin:4px 0 0;padding-left:20px}
+.step{display:flex;gap:10px;margin:10px 0}.step .n{flex:none;width:2em;height:2em;border-radius:50%;background:var(--ink);color:var(--bg);text-align:center;line-height:2em;font-weight:700}
+.step b{display:block}.where{font-size:.88rem;opacity:.92}
+.bar2{height:10px;border-radius:6px;background:var(--line);overflow:hidden;margin:6px 0}.bar2>i{display:block;height:100%;background:var(--ok)}
+#sheet{display:none}
+@media print{
+ body>main>*:not(#sheet){display:none!important}
+ #sheet{display:block!important}
+ body{background:#fff;color:#000;font-size:12pt}
+ #sheet h1,#sheet h2{color:#000}
+ #sheet .item{border:1px solid #000;border-radius:6px;padding:6px 10px;margin:6px 0;break-inside:avoid}
+ #sheet a{color:#000;text-decoration:none}
+ .y,.n{color:#000}
+}
+</style></head><body><main>
+<div class="bar"><div><h1>Hunar se Udyam</h1><p class="sub" id="sub"></p></div><div class="row" style="justify-content:flex-end"><button class="lang" id="install" hidden></button><button class="lang" id="lang"></button></div></div>
+
+<section id="stage">
+<p class="ask" id="ask"></p>
+<button class="mic" id="mic" aria-label="microphone"></button>
+<p class="eg" id="eg"></p>
+<p class="heard" id="heard" aria-live="polite"></p>
+<div id="alert" aria-live="assertive"></div>
+<div class="row"><input type="text" id="txt" autocomplete="off"><button class="alt" id="send"></button></div>
+</section>
+
+<section id="qa"></section>
+<section id="prof"></section>
+<section id="out"></section>
+
+<section class="panel" id="rejbox">
+<details><summary id="rejsum"></summary><div id="rej"></div></details>
+</section>
+<p class="small" id="foot"></p>
+<p class="small" id="priv"></p>
+<details class="panel"><summary>Voice check (for testers)</summary><div id="diag" class="small"></div><button class="alt" id="diagbtn">Run voice check</button></details>
+
+<section id="sheet"></section>
+</main>
+<script>
+"use strict";
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ---------- text (Kannada first, English second). Kannada strings need native-speaker review. ---------- */
+const TXT={
+kn:{sub:"ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಸರ್ಕಾರಿ ಯೋಜನೆ",install:"ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ",qgoal:"ನಿಮಗೆ ಈಗ ಏನು ಬೇಕು?",
+goals:{loan:"ಸಾಲ",tools:"ಉಪಕರಣ / ಯಂತ್ರ",training:"ತರಬೇತಿ / ಪ್ರಮಾಣಪತ್ರ",welfare:"ಪಿಂಚಣಿ / ಕಲ್ಯಾಣ ನೆರವು",shop:"ಹೊಸ ಅಂಗಡಿ / ಘಟಕ",any:"ಗೊತ್ತಿಲ್ಲ, ಎಲ್ಲಾ ತೋರಿಸಿ"},goal:"ನಿಮ್ಮ ಗುರಿ",
+asst:"ನಿಮ್ಮ ಸಹಾಯಕ",goFor:"ನೀವು ಮೊದಲು ಹೋಗಬೇಕಾದದ್ದು",strong:"ನಿಮ್ಮ ಬಲ (ಸಿದ್ಧವಾಗಿರುವುದು)",lag:"ಇನ್ನೂ ಸರಿಪಡಿಸಬೇಕಾದದ್ದು",plan:"ನಿಮ್ಮ ಹೆಜ್ಜೆಗಳು (ಈ ಕ್ರಮದಲ್ಲಿ)",all:"ಎಲ್ಲಾ ಹೊಂದುವ ಯೋಜನೆಗಳ ವಿವರ",
+ready:"ಸಿದ್ಧತೆ",general:"ಸಾಮಾನ್ಯ ಮಾರ್ಗದರ್ಶನ; ಖಚಿತಪಡಿಸಿ",getit:"ಪಡೆಯಿರಿ",where:"ಎಲ್ಲಿ",next:"ಅದರ ನಂತರ",nolag:"ಈಗ ಯಾವುದೇ ದಾಖಲೆ ಕೊರತೆ ಇಲ್ಲ.",
+agelimit:"ವಯಸ್ಸಿನ ಮಿತಿಯಿಂದ ಅರ್ಹವಲ್ಲದ ಯೋಜನೆಗಳು",nopmvlag:"ನಿಮ್ಮ ಕೆಲಸ PM ವಿಶ್ವಕರ್ಮ ಪಟ್ಟಿಯಲ್ಲಿಲ್ಲ",trades_ok:"ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಹೊಂದುವ ಯೋಜನೆಗಳು",exp_ok:"ಅನುಭವ ಇದೆ; ಇದು RPL ಪ್ರಮಾಣಪತ್ರಕ್ಕೆ ಅನುಕೂಲ",ask:"ನಿಮ್ಮ ಕೆಲಸದ ಬಗ್ಗೆ ನಿಮ್ಮ ಮಾತಿನಲ್ಲೇ ಹೇಳಿ",
+eg:"ಉದಾಹರಣೆ: “ನಾನು ಟೈಲರ್, ಎಂಟು ವರ್ಷದಿಂದ ಹೊಲಿಯುತ್ತಿದ್ದೇನೆ, ಬ್ಯಾಂಕ್ ಖಾತೆ ಇದೆ”",
+mic:"ಮಾತನಾಡಿ",lis:"ಕೇಳುತ್ತಿದ್ದೇನೆ… ನಿಲ್ಲಿಸಲು ಒತ್ತಿ",send:"ಕಳುಹಿಸಿ",ph:"ಅಥವಾ ಇಲ್ಲಿ ಬರೆಯಿರಿ",heardp:"ನಾನು ಕೇಳಿದ್ದು: ",
+yes:"ಹೌದು",no:"ಇಲ್ಲ",speakans:"ಮಾತಿನಲ್ಲಿ ಉತ್ತರಿಸಿ",
+qtrade:"ನಿಮ್ಮ ಕೆಲಸ ಯಾವುದು?",qbank:"ನಿಮ್ಮ ಬಳಿ ಬ್ಯಾಂಕ್ ಖಾತೆ ಇದೆಯೇ?",qmob:"ನಿಮ್ಮ ಆಧಾರ್‌ಗೆ ಮೊಬೈಲ್ ನಂಬರ್ ಜೋಡಿಸಲಾಗಿದೆಯೇ?",qration:"ನಿಮ್ಮ ಬಳಿ ಪಡಿತರ ಚೀಟಿ ಇದೆಯೇ?",qwork90:"ಕಳೆದ 12 ತಿಂಗಳಲ್ಲಿ ಕನಿಷ್ಠ 90 ದಿನ ಕಟ್ಟಡ ಕೆಲಸ ಮಾಡಿದ ಪುರಾವೆ (ಪ್ರಮಾಣಪತ್ರ, ವೇತನ ಚೀಟಿ ಅಥವಾ ಹಾಜರಾತಿ ಪಟ್ಟಿ) ಇದೆಯೇ?",qprevloan:"ಕಳೆದ 5 ವರ್ಷಗಳಲ್ಲಿ ಸರ್ಕಾರಿ ಸ್ವಯಂ ಉದ್ಯೋಗ ಸಾಲ (ಮುದ್ರಾ, PMEGP ಮುಂತಾದವು) ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?",work90:"90 ದಿನ ಕೆಲಸದ ಪುರಾವೆ",prevloan:"ಕಳೆದ 5 ವರ್ಷದಲ್ಲಿ ಸರ್ಕಾರಿ ಸಾಲ",prevwarn:"ಕಳೆದ 5 ವರ್ಷಗಳಲ್ಲಿ ಇಂತಹ ಸಾಲ ತೆಗೆದುಕೊಂಡಿದ್ದರೆ PM ವಿಶ್ವಕರ್ಮಕ್ಕೆ ಅರ್ಹತೆ ಇಲ್ಲದಿರಬಹುದು. CSC ಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.",
+hd1:"ನಾನು ಅರ್ಥಮಾಡಿಕೊಂಡದ್ದು",edit:"ಸರಿಪಡಿಸಿ",l1:"ಕೆಲಸ",l2:"ಅನುಭವ (ವರ್ಷ)",l3:"ವಯಸ್ಸು",l4:"ಬ್ಯಾಂಕ್ ಖಾತೆ",l5:"ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿದ ಮೊಬೈಲ್",l6:"ಪಡಿತರ ಚೀಟಿ",l7:"ಸಮುದಾಯ (ಬೇಕಾದರೆ ಮಾತ್ರ, ಉಳಿಸುವುದಿಲ್ಲ)",
+cats:["ಹೇಳುವುದಿಲ್ಲ","SC/ST","OBC","ಅಲ್ಪಸಂಖ್ಯಾತ"],go:"ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ",
+exp:"ಅನುಭವ",age:"ವಯಸ್ಸು",yrs:"ವರ್ಷ",
+res:"ನಿಮಗೆ ಸೂಕ್ತ ಯೋಜನೆಗಳು",order:"ಈ ಕ್ರಮದಲ್ಲಿ ಮಾಡಿ",docs:"ಬೇಕಾದ ದಾಖಲೆಗಳು",likely:"ಸಾಮಾನ್ಯವಾಗಿ ಬೇಕು (ಖಚಿತಪಡಿಸಿ)",askdocs:"ಪೂರ್ಣ ದಾಖಲೆ ಪಟ್ಟಿಗೆ CSC / ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಕೇಳಿ.",
+apply:"ಎಲ್ಲಿ ಅರ್ಜಿ",why:"ಏಕೆ",start:"ಇಲ್ಲಿಂದ ಶುರು",src:"ಮೂಲ",ver:"ಕೊನೆಯ ಪರಿಶೀಲನೆ",
+v_official:"ಅಧಿಕೃತ ಮೂಲದಿಂದ ಪರಿಶೀಲಿಸಲಾಗಿದೆ",v_partial:"ಭಾಗಶಃ ಪರಿಶೀಲನೆ",v_none:"ಇನ್ನೂ ಪರಿಶೀಲಿಸಿಲ್ಲ, ಖಚಿತಪಡಿಸಿ",
+none:"ಯಾವುದೇ ಯೋಜನೆ ಸಿಗಲಿಲ್ಲ. CSC ಯಲ್ಲಿ ಕೇಳಿ.",nopmv:"ಈ ಕೆಲಸಕ್ಕೆ PM ವಿಶ್ವಕರ್ಮ ಅನ್ವಯಿಸುವುದಿಲ್ಲ. ಬೇರೆ ಯೋಜನೆಗಳನ್ನು ನೋಡಿ.",
+loan:"ಮೊದಲು PM ವಿಶ್ವಕರ್ಮಕ್ಕೆ ಅರ್ಜಿ ಹಾಕಿ. ಮುದ್ರಾ ಅಥವಾ PMEGP ಸಾಲವನ್ನು ಮೊದಲು ತೆಗೆದುಕೊಂಡರೆ, 'ಕಳೆದ 5 ವರ್ಷದಲ್ಲಿ ಇಂತಹ ಸಾಲ ಇರಬಾರದು' ನಿಯಮದಿಂದ PM ವಿಶ್ವಕರ್ಮ ಸಿಗದಿರಬಹುದು.",
+missing:"ನಿಮ್ಮ ಬಳಿ ಇಲ್ಲದ ದಾಖಲೆಗಳು",allgood:"ಮುಖ್ಯ ದಾಖಲೆಗಳು ಇವೆ.",
+print:"CSC ಗೆ ಒಂದು ಪುಟದ ಸಾರಾಂಶ ಪ್ರಿಂಟ್ ಮಾಡಿ",readaloud:"ಓದಿ ಹೇಳು",
+foot:"ದಯವಿಟ್ಟು ನಿಮ್ಮ CSC ಅಥವಾ ಸೇವಾ ಸಿಂಧುವಿನಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ. ಸರ್ಕಾರಿ ಮೂಲಗಳಿಂದ ಪರಿಶೀಲಿಸಿದ ಮಾಹಿತಿ (27 ನವೆಂಬರ್ 2026); ನಿಯಮಗಳು ಬದಲಾಗಬಹುದು.",
+priv:"ನಿಮ್ಮ ಮಾತು ಅಥವಾ ಮಾಹಿತಿಯನ್ನು ಈ ಆ್ಯಪ್ ಎಲ್ಲಿಯೂ ಉಳಿಸುವುದಿಲ್ಲ. ಆಧಾರ್ ಸಂಖ್ಯೆ ಅಥವಾ OTP ಹೇಳಬೇಡಿ.",
+aad:"ದಯವಿಟ್ಟು ಆಧಾರ್ ಸಂಖ್ಯೆ, ಫೋನ್ ನಂಬರ್ ಅಥವಾ OTP ಹೇಳಬೇಡಿ. ನನಗೆ ಅದು ಬೇಡ. ನಾನು ಅದನ್ನು ಅಳಿಸಿದ್ದೇನೆ.",
+nomic:"ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮೈಕ್ ಇಲ್ಲ. ಕೆಳಗೆ ಬರೆಯಿರಿ ಅಥವಾ ಬಟನ್ ಒತ್ತಿ. (Chrome ಬಳಸಿ)",
+denied:"ಮೈಕ್ ಅನುಮತಿ ಇಲ್ಲ. ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಮೈಕ್ ಅನುಮತಿಸಿ, ಅಥವಾ ಕೆಳಗೆ ಬರೆಯಿರಿ.",
+nolang:"ಈ ಸಾಧನದಲ್ಲಿ ಕನ್ನಡ ಮಾತು ಗುರುತಿಸುವಿಕೆ ಇಲ್ಲ. ಕೆಳಗೆ ಬರೆಯಿರಿ ಅಥವಾ ಬಟನ್ ಒತ್ತಿ.",
+err:"ಕೇಳಿಸಲಿಲ್ಲ. ಸ್ವಲ್ಪ ನಿಧಾನವಾಗಿ, ಹತ್ತಿರದಿಂದ ಹೇಳಿ, ಅಥವಾ ಬಟನ್ ಒತ್ತಿ.",
+novoice:"ಈ ಸಾಧನದಲ್ಲಿ ಕನ್ನಡ ಧ್ವನಿ ಇಲ್ಲ; ಪರದೆಯಲ್ಲಿ ಓದಿ.",
+tr:{tailor:"ಟೈಲರ್",carpenter:"ಬಡಗಿ",mason:"ಮೇಸ್ತ್ರಿ",electrician:"ಎಲೆಕ್ಟ್ರಿಷಿಯನ್",plumber:"ಪ್ಲಂಬರ್"},
+bank:"ಬ್ಯಾಂಕ್ ಖಾತೆ",mob:"ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿದ ಮೊಬೈಲ್",ration:"ಪಡಿತರ ಚೀಟಿ",
+rejsum:"ಅರ್ಜಿ ತಿರಸ್ಕಾರವಾಯಿತೇ? ಕಾರಣ ತಿಳಿಯಿರಿ ಮತ್ತು ಮನವಿ ಪತ್ರ ಮಾಡಿ",rejq:"ತಿರಸ್ಕಾರದ ಕಾರಣ ಏನು?",
+rejdraft:"ಮನವಿ ಪತ್ರದ ಕರಡು (ಬ್ಯಾಂಕ್ / CSC ಗೆ). ಖಾಲಿ ಜಾಗ ತುಂಬಿ, ಓದಿ ಸರಿಪಡಿಸಿ.",rejnote:"ಇದು ಕರಡು ಮಾತ್ರ. ಬ್ಯಾಂಕ್ ಅಥವಾ ನಿಗಮ ಅರ್ಜಿ ಒಪ್ಪುತ್ತದೆ ಎಂಬ ಖಾತರಿ ಇಲ್ಲ.",copy:"ನಕಲಿಸಿ",
+sheetT:"CSC ಗಾಗಿ ಸಾರಾಂಶ",name:"ಹೆಸರು (ಬೇಕಾದರೆ)",date:"ದಿನಾಂಕ"},
+en:{sub:"Government schemes for your work",install:"Install app",qgoal:"What do you need most right now?",
+goals:{loan:"A loan",tools:"Tools / machines",training:"Training / certificate",welfare:"Pension / welfare help",shop:"A new shop / unit",any:"Not sure, show everything"},goal:"Your goal",
+asst:"Your assistant",goFor:"What to go for first",strong:"What you have going for you",lag:"What to fix first",plan:"Your steps (in this order)",all:"Details of every scheme that fits",
+ready:"Readiness",general:"General guidance; please confirm",getit:"Get",where:"Where",next:"After that",nolag:"No missing documents right now.",
+agelimit:"Schemes closed to you by age limit",nopmvlag:"Your trade is not on the PM Vishwakarma list",trades_ok:"Schemes that fit your trade",exp_ok:"You have experience; this helps for an RPL certificate",ask:"Tell us about your work in your own words",
+eg:"Example: “I am a tailor, 8 years of experience, I have a bank account”",
+mic:"Speak",lis:"Listening… tap to stop",send:"Send",ph:"or type here",heardp:"I heard: ",
+yes:"Yes",no:"No",speakans:"Answer by voice",
+qtrade:"What is your trade?",qbank:"Do you have a bank account?",qmob:"Is a mobile number linked to your Aadhaar?",qration:"Do you have a ration card?",qwork90:"Do you have proof of at least 90 days of construction work in the last 12 months (certificate, pay slip or muster roll)?",qprevloan:"In the last 5 years, did you take a government self-employment loan (Mudra, PMEGP etc.)?",work90:"Proof of 90 days' work",prevloan:"Government loan in last 5 years",prevwarn:"If you took such a loan in the last 5 years, you may not be eligible for PM Vishwakarma. Please confirm at the CSC.",
+hd1:"What I understood",edit:"Correct",l1:"Trade",l2:"Years of experience",l3:"Age",l4:"Bank account",l5:"Aadhaar-linked mobile",l6:"Ration card",l7:"Community (only if you want; not stored)",
+cats:["Prefer not to say","SC/ST","OBC","Minority"],go:"Find schemes",
+exp:"Experience",age:"Age",yrs:"yrs",
+res:"Schemes that fit you",order:"Do them in this order",docs:"Documents needed",likely:"Usually needed (please confirm)",askdocs:"Ask the CSC / bank for the full document list.",
+apply:"Where to apply",why:"Why",start:"Start here",src:"Source",ver:"Last checked",
+v_official:"Checked against an official source",v_partial:"Partly checked",v_none:"Not yet checked, please confirm",
+none:"No scheme found. Ask at your CSC.",nopmv:"PM Vishwakarma does not cover this trade. See the other schemes.",
+loan:"Apply to PM Vishwakarma first. If you take a Mudra or PMEGP loan first, the 'no similar loan in the past 5 years' rule may stop you getting PM Vishwakarma.",
+missing:"Documents you do not have yet",allgood:"You have the main documents.",
+print:"Print a one-page summary for the CSC",readaloud:"Read aloud",
+foot:"Please confirm at your CSC or Seva Sindhu. Checked against government sources on 27 Nov 2026; rules can change.",
+priv:"This app does not save your speech or details anywhere. Do not say your Aadhaar number or OTP.",
+aad:"Please do not say your Aadhaar number, phone number or OTP. We do not need it. I have deleted it.",
+nomic:"No microphone support in this browser. Type below or tap a button. (Use Chrome)",
+denied:"Microphone permission is off. Allow it in the browser, or type below.",
+nolang:"This device cannot recognise Kannada speech. Type below or tap a button.",
+err:"Could not hear. Speak slowly and closer, or tap a button.",
+novoice:"No Kannada voice on this device; read on screen.",
+tr:{tailor:"Tailor",carpenter:"Carpenter",mason:"Mason",electrician:"Electrician",plumber:"Plumber"},
+bank:"Bank account",mob:"Aadhaar-linked mobile",ration:"Ration card",
+rejsum:"Application rejected? Find the likely reason and draft a request",rejq:"What reason were you given?",
+rejdraft:"Draft request (for the bank / CSC). Fill the blanks, read and correct it.",rejnote:"This is a draft only. There is no guarantee the bank or corporation will accept the application.",copy:"Copy",
+sheetT:"Summary for the CSC",name:"Name (optional)",date:"Date"}};
+
+/* ---------- scheme catalogue (from data/schemes.json; each card shows its own verification status) ---------- */
+const ALL=["tailor","carpenter","mason","electrician","plumber"];
+const SC=[
+{id:"pmv",c:1,n:"PM Vishwakarma",t:["tailor","carpenter","mason"],min:18,need:["bank","mob"],opt:["ration"],v:"official",d:"2026-11-27",
+ kn:"₹15,000 ಉಪಕರಣ ಇ-ವೋಚರ್, ತರಬೇತಿಯಲ್ಲಿ ದಿನಕ್ಕೆ ₹500, ಮೊದಲ ಸಾಲ ₹1 ಲಕ್ಷ (18 ತಿಂಗಳು), ನಂತರ ₹2 ಲಕ್ಷ (30 ತಿಂಗಳು), ಶೇ.5 ಬಡ್ಡಿ",
+ en:"₹15,000 toolkit e-voucher, ₹500/day during training, first loan ₹1 lakh (18 months), then ₹2 lakh (30 months), 5% interest",
+ rk:"ವಯಸ್ಸು 18+. ಕುಟುಂಬದಲ್ಲಿ ಒಬ್ಬರಿಗೆ ಮಾತ್ರ (ಗಂಡ, ಹೆಂಡತಿ, ಅವಿವಾಹಿತ ಮಕ್ಕಳು). ಸರ್ಕಾರಿ ನೌಕರರು ಮತ್ತು ಅವರ ಕುಟುಂಬ ಅರ್ಹರಲ್ಲ. ಕಳೆದ 5 ವರ್ಷಗಳಲ್ಲಿ ಇಂತಹ ಸರ್ಕಾರಿ ಸ್ವಯಂ ಉದ್ಯೋಗ ಸಾಲ ಪಡೆದಿದ್ದರೆ ಅರ್ಹರಲ್ಲ. ಆಧಾರ್ ಬಯೋಮೆಟ್ರಿಕ್ ಬೇಕು.",
+ re:"Age 18+. One member per family (husband, wife, unmarried children). Government employees and their families are not eligible. Not eligible if you took a similar government self-employment loan in the past 5 years. Aadhaar biometric needed.",
+ wk:"ನಿಮ್ಮ ಕೆಲಸ ಈ ಯೋಜನೆಯ ಪಟ್ಟಿಯಲ್ಲಿದೆ; ನೋಂದಣಿ ಉಚಿತ.",we:"Your trade is on this scheme's list; registration is free.",
+ ap:"CSC (ಉಚಿತ ನೋಂದಣಿ)",ae:"CSC (free enrolment)",
+ s:["https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/sep/doc2025916638501.pdf","https://www.sidbi.in/blog/how-to-apply-for-pm-vishwakarma-scheme"]},
+{id:"kbo",c:0,n:"Karnataka Building & Other Construction Workers Welfare Board",t:["mason","electrician","plumber"],min:18,max:59,need:["work90"],opt:[],v:"official",d:"2026-11-27",
+ kn:"ಕಟ್ಟಡ ಕಾರ್ಮಿಕರ ಕಲ್ಯಾಣ ಮಂಡಳಿಯಲ್ಲಿ ನೋಂದಣಿ, ನಂತರ ಮಂಡಳಿಯ ಯೋಜನೆಗಳು (ಪಿಂಚಣಿ, ವೈದ್ಯಕೀಯ ನೆರವು, ಕೆಲವು ಕೆಲಸಗಳಿಗೆ ಉಪಕರಣ ಕಿಟ್)",
+ en:"Register with the construction workers' welfare board, then claim board schemes (pension, medical help, toolkit for some trades)",
+ rk:"ವಯಸ್ಸು 18 ರಿಂದ 60 ಕ್ಕಿಂತ ಕಡಿಮೆ. ಕಳೆದ 12 ತಿಂಗಳಲ್ಲಿ ಕನಿಷ್ಠ 90 ದಿನ ಕಟ್ಟಡ ಕೆಲಸ ಮಾಡಿರಬೇಕು. ನಮೂನೆ V ಜೊತೆ ಉದ್ಯೋಗ ಪ್ರಮಾಣಪತ್ರ, ವೇತನ ಚೀಟಿ ಅಥವಾ ಹಾಜರಾತಿ ಪಟ್ಟಿ. ಉಪಕರಣ ಕಿಟ್ ಷರತ್ತುಗಳನ್ನು ಮಂಡಳಿಯಲ್ಲಿ ಕೇಳಿ.",
+ re:"Age 18 to under 60. At least 90 days of construction work in the last 12 months. Form V with an employment certificate, and a pay slip or muster roll. Ask the board about toolkit conditions.",
+ wk:"ಕಟ್ಟಡ ಕೆಲಸದ ವೃತ್ತಿಗಳಿಗೆ ಮೊದಲ ಹೆಜ್ಜೆ.",we:"First step for construction-related trades.",
+ ap:"ಮಂಡಳಿ ನೋಂದಣಿ / ಸೇವಾ ಸಿಂಧು",ae:"Board registration / Seva Sindhu",
+ s:["https://saiindia.gov.in/uploads/download_audit_report/2025/Chapter-IV--Registration-of-workers-068a5aa5cca9d59.62765835.pdf","https://myscheme.gov.in/schemes/stkk"]},
+{id:"mudra",c:1,n:"PM MUDRA Yojana",t:ALL,need:null,likely:["bank"],v:"official",d:"2026-11-27",
+ kn:"ಜಾಮೀನು ಇಲ್ಲದ ಸಾಲ: ಶಿಶು ₹50,000 ವರೆಗೆ, ಕಿಶೋರ ₹5 ಲಕ್ಷ ವರೆಗೆ, ತರುಣ ₹10 ಲಕ್ಷ ವರೆಗೆ; ತರುಣ ಪ್ಲಸ್ ₹20 ಲಕ್ಷ ವರೆಗೆ (ತರುಣ ಸಾಲ ಮರುಪಾವತಿಸಿದವರಿಗೆ ಮಾತ್ರ)",
+ en:"Collateral-free loan: Shishu up to ₹50,000, Kishore up to ₹5 lakh, Tarun up to ₹10 lakh; Tarun Plus up to ₹20 lakh (only if you repaid a Tarun loan)",
+ rk:"ಕೃಷಿಯೇತರ ಸಣ್ಣ ಉದ್ಯಮಕ್ಕೆ. ಬಡ್ಡಿ ಮತ್ತು ಇತರ ಷರತ್ತುಗಳು ಸಾಲ ನೀಡುವ ಸಂಸ್ಥೆಯ ಪ್ರಕಾರ.",re:"For non-farm micro enterprises. Interest and other terms depend on the lender.",
+ wk:"PM ವಿಶ್ವಕರ್ಮ ಇಲ್ಲದ ಕೆಲಸಗಳಿಗೆ ಮುಖ್ಯ ಸಾಲದ ಮಾರ್ಗ; ಉಳಿದವರಿಗೆ ಹೆಚ್ಚುವರಿ ಆಯ್ಕೆ.",we:"Main loan route for trades outside PM Vishwakarma; an extra option for the rest.",
+ ap:"ಬ್ಯಾಂಕ್, NBFC ಅಥವಾ ಸೂಕ್ಷ್ಮ ಹಣಕಾಸು ಸಂಸ್ಥೆ (ನೇರವಾಗಿ)",ae:"A bank, NBFC or micro-finance lender (directly)",
+ s:["https://financialservices.gov.in/index.php/pradhan-mantri-mudra-yojana-pmmy","https://www.pib.gov.in/PressReleasePage.aspx?PRID=2069170"]},
+{id:"pmegp",c:1,n:"PMEGP",t:ALL,min:18,need:null,likely:["bank"],v:"official",d:"2026-11-27",
+ kn:"ಬ್ಯಾಂಕ್ ಸಾಲದ ಜೊತೆ ಸಬ್ಸಿಡಿ. ಸಾಮಾನ್ಯ: ಗ್ರಾಮೀಣ ಶೇ.25, ನಗರ ಶೇ.15. SC/ST/OBC/ಅಲ್ಪಸಂಖ್ಯಾತ/ಮಹಿಳೆ ಇತ್ಯಾದಿ: ಗ್ರಾಮೀಣ ಶೇ.35, ನಗರ ಶೇ.25. ಯೋಜನಾ ವೆಚ್ಚ ಗರಿಷ್ಠ ₹50 ಲಕ್ಷ (ಉತ್ಪಾದನೆ), ₹20 ಲಕ್ಷ (ಸೇವೆ)",
+ en:"Subsidy with a bank loan. General: 25% rural, 15% urban. SC/ST/OBC/minority/women etc.: 35% rural, 25% urban. Max project cost ₹50 lakh (manufacturing), ₹20 lakh (service)",
+ rk:"18 ವರ್ಷ ಮೇಲ್ಪಟ್ಟವರು. ಹೊಸ ಘಟಕಕ್ಕೆ ಮಾತ್ರ. ಸ್ವಂತ ಹಣ: ಸಾಮಾನ್ಯ ಶೇ.10, ವಿಶೇಷ ವರ್ಗ ಶೇ.5. ದೊಡ್ಡ ಯೋಜನೆಗೆ 8ನೇ ತರಗತಿ ಪಾಸ್ ಬೇಕಾಗಬಹುದು.",
+ re:"Age 18+. New units only. Own contribution: 10% general, 5% special category. A larger project may need 8th-standard pass.",
+ wk:"ಸ್ವಂತ ಅಂಗಡಿ ಅಥವಾ ಘಟಕ ಶುರು ಮಾಡುವವರಿಗೆ ಸಬ್ಸಿಡಿ.",we:"Subsidy if you are starting your own shop or unit.",
+ ap:"KVIC / KVIB / DIC ಅಥವಾ PMEGP ಪೋರ್ಟಲ್",ae:"KVIC / KVIB / DIC or the PMEGP portal",
+ s:["https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1907503&reg=48&lang=2","https://www.pib.gov.in/PressReleasePage.aspx?PRID=1514858&reg=3&lang=2"]},
+{id:"kmdcse",c:0,n:"KMDC Self-Employment Scheme (minorities)",t:ALL,cat:[3],min:18,max:55,need:null,likely:["bank"],v:"official",d:"2026-11-27",
+ kn:"ಬ್ಯಾಂಕ್ ಸಾಲದ ಜೊತೆ ಘಟಕ ವೆಚ್ಚದ ಶೇ.33 ಅಥವಾ ಗರಿಷ್ಠ ₹1 ಲಕ್ಷ ಸಬ್ಸಿಡಿ",en:"33% of unit cost or up to ₹1 lakh subsidy with a bank loan",
+ rk:"ಅಲ್ಪಸಂಖ್ಯಾತ ಸಮುದಾಯ, ಕರ್ನಾಟಕದ ಖಾಯಂ ನಿವಾಸಿ, ವಯಸ್ಸು 18–55, ಕುಟುಂಬದ ಆದಾಯ ₹6 ಲಕ್ಷ ಮೀರಬಾರದು, ಕುಟುಂಬದಲ್ಲಿ ಸರ್ಕಾರಿ ನೌಕರರು ಇರಬಾರದು.",
+ re:"Minority community, permanent resident of Karnataka, age 18–55, family income not above ₹6 lakh, no government employee in the family.",
+ wk:"ನೀವು ಅಲ್ಪಸಂಖ್ಯಾತ ಎಂದು ಹೇಳಿದ್ದೀರಿ.",we:"You said you are from a minority community.",
+ ap:"KMDC / ಸೇವಾ ಸಿಂಧು",ae:"KMDC / Seva Sindhu",s:["https://kmdc.karnataka.gov.in/29/self-employment-scheme/en"]},
+{id:"shrama",c:0,n:"Shramashakthi (Karnataka Minorities Development Corporation)",t:ALL,cat:[3],need:null,likely:["bank"],v:"official",d:"2026-11-27",
+ kn:"₹50,000 ವರೆಗೆ ಶೇ.4 ಬಡ್ಡಿಯ ಸಾಲ, 36 ಕಂತು. 36 ತಿಂಗಳಲ್ಲಿ 50% ಮರುಪಾವತಿಸಿದರೆ ಉಳಿದ 50% ಸಬ್ಸಿಡಿ",
+ en:"Loan up to ₹50,000 at 4%, 36 instalments. If 50% is repaid within 36 months, the other 50% becomes a subsidy",
+ rk:"ಅಲ್ಪಸಂಖ್ಯಾತ ಸಾಂಪ್ರದಾಯಿಕ ಕುಶಲಕರ್ಮಿಗಳಿಗೆ. ಕರ್ನಾಟಕದ ಖಾಯಂ ನಿವಾಸಿ.",re:"For minority traditional artisans. Permanent resident of Karnataka.",
+ wk:"ನೀವು ಅಲ್ಪಸಂಖ್ಯಾತ ಎಂದು ಹೇಳಿದ್ದೀರಿ.",we:"You said you are from a minority community.",
+ ap:"KMDC / ಸೇವಾ ಸಿಂಧು",ae:"KMDC / Seva Sindhu",s:["https://kmdc.karnataka.gov.in/22/shrama-shakthi/en","https://kmdc.karnataka.gov.in/info-2/KMDC+SCHEMES/SHRAMASHAKTHI+LOAN+SCHEME/en"]},
+{id:"corpask",c:0,n:"Community development corporation schemes (SC/ST/OBC)",t:ALL,cat:[1,2],need:null,likely:[],v:"none",d:"2026-11-27",
+ kn:"ನಿಮ್ಮ ಸಮುದಾಯದ ನಿಗಮದ ಸ್ವಯಂ ಉದ್ಯೋಗ ಸಾಲ ಮತ್ತು ಸಬ್ಸಿಡಿ ಯೋಜನೆಗಳ ಬಗ್ಗೆ ಕೇಳಿ",en:"Ask about your community corporation's self-employment loan and subsidy schemes",
+ rk:"ಈ ನಿಗಮಗಳ ವಿವರಗಳನ್ನು ನಾವು ಇನ್ನೂ ಪರಿಶೀಲಿಸಿಲ್ಲ. ಯೋಜನೆಗಳು ಅಧಿಸೂಚನೆಯ ಮೂಲಕ ತೆರೆಯುತ್ತವೆ.",re:"We have not checked these corporations' details yet. Schemes open by notification.",
+ wk:"ನೀವು SC/ST ಅಥವಾ OBC ಎಂದು ಹೇಳಿದ್ದೀರಿ.",we:"You said SC/ST or OBC.",
+ ap:"ಸೇವಾ ಸಿಂಧು / ನಿಮ್ಮ ನಿಗಮ",ae:"Seva Sindhu / your corporation",s:["https://kvldcl.karnataka.gov.in/en"]},
+{id:"rpl",c:1,n:"PMKVY Recognition of Prior Learning",t:ALL,min:18,max:45,need:["bank"],opt:[],v:"official",d:"2026-11-27",
+ kn:"ನಿಮ್ಮ ಈಗಿರುವ ಕೌಶಲ್ಯಕ್ಕೆ ಪರೀಕ್ಷೆ ಮಾಡಿ ಸರ್ಕಾರಿ ಪ್ರಮಾಣಪತ್ರ; ಶುಲ್ಕ ಇಲ್ಲ",en:"Your existing skill is assessed and you get a government certificate; no fee",
+ rk:"ವಯಸ್ಸು 18–45. ಆ ಕೆಲಸದಲ್ಲಿ ಅನುಭವ ಇರಬೇಕು. ಆಧಾರ್ ಮತ್ತು ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿದ ಬ್ಯಾಂಕ್ ಖಾತೆ ಬೇಕು.",re:"Age 18–45. Experience in the trade. Aadhaar and an Aadhaar-linked bank account needed.",
+ wk:"ಪ್ರಮಾಣಪತ್ರ ಇದ್ದರೆ ಸಾಲ ಮತ್ತು ಕೆಲಸ ಸುಲಭ.",we:"A certificate can make loans and jobs easier.",
+ ap:"ಸ್ಕಿಲ್ ಇಂಡಿಯಾ RPL ಶಿಬಿರ / ತರಬೇತಿ ಕೇಂದ್ರ",ae:"Skill India RPL camp / training partner",s:["https://worldskills.nsdcindia.org/public/recognition-of-prior-learning","https://rplpmkvy3.nsdcindia.org/Index.html"]},
+{id:"cmkky",c:0,n:"Kaushalya Karnataka (CMKKY)",t:ALL,min:18,max:35,need:null,likely:[],v:"official",d:"2026-11-27",
+ kn:"ಉಚಿತ ಕಿರು ಅವಧಿ ಕೌಶಲ್ಯ ತರಬೇತಿ (ಸುಮಾರು 3,000 ಉದ್ಯೋಗ ಪಾತ್ರಗಳು), ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಉದ್ಯೋಗ ನೆರವು",en:"Free short-term skill training (about 3,000 job roles), certificate and job help",
+ rk:"ವಯಸ್ಸು 18–35.",re:"Age 18–35.",
+ wk:"ಕೌಶಲ್ಯ ಹೆಚ್ಚಿಸಲು ಉಚಿತ ತರಬೇತಿ.",we:"Free training to upgrade your skill.",
+ ap:"ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ (SDEL ಇಲಾಖೆ)",ae:"Kaushalya Karnataka (SDEL department)",s:["https://bangalorerural.nic.in/?p=32807"]}
+];
+const GOALS={pmv:["tools","loan","training"],kbo:["welfare","tools"],mudra:["loan","shop"],pmegp:["shop","loan"],kmdcse:["loan","shop"],shrama:["loan"],corpask:["loan","shop"],rpl:["training"],cmkky:["training"]};
+/* How to get a missing document, and from where. General guidance (not scheme rules): always flagged "confirm". */
+const DOCHELP={
+bank:{kn:"ಯಾವುದೇ ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿಯಲ್ಲಿ ಉಳಿತಾಯ ಖಾತೆ ತೆರೆಯಿರಿ (ಜನ್ ಧನ್ ಖಾತೆ ಕೇಳಿ). ಆಧಾರ್ ಮತ್ತು ಫೋಟೋ ತನ್ನಿ. ಖಾತೆಯನ್ನು ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿ.",en:"Open a savings account at any bank branch or post office (ask for a Jan Dhan account). Take your Aadhaar and a photo. Link the account to your Aadhaar.",wk:"ಬ್ಯಾಂಕ್ ಶಾಖೆ / ಅಂಚೆ ಕಚೇರಿ",we:"Bank branch / post office"},
+mob:{kn:"ಆಧಾರ್ ಸೇವಾ ಕೇಂದ್ರ ಅಥವಾ ಅಧಿಕೃತ ಆಧಾರ್ ನೋಂದಣಿ ಕೇಂದ್ರದಲ್ಲಿ ನಿಮ್ಮ ಮೊಬೈಲ್ ನಂಬರ್ ಜೋಡಿಸಿ. ಬೆರಳಚ್ಚು (ಬಯೋಮೆಟ್ರಿಕ್) ಬೇಕು.",en:"Get your mobile number linked to Aadhaar at an Aadhaar Seva Kendra or authorised Aadhaar enrolment centre. Biometrics are needed.",wk:"ಆಧಾರ್ ಸೇವಾ ಕೇಂದ್ರ",we:"Aadhaar Seva Kendra"},
+ration:{kn:"ಆಹಾರ ಇಲಾಖೆಯ ಪಡಿತರ ಚೀಟಿಗೆ ಸೇವಾ ಸಿಂಧು ಅಥವಾ CSC ಮೂಲಕ ಅರ್ಜಿ ಹಾಕಿ. ಇದ್ದರೆ ನೋಂದಣಿ ಸುಲಭ.",en:"Apply for a ration card through Seva Sindhu or a CSC (Food department). Having it makes enrolment easier.",wk:"ಸೇವಾ ಸಿಂಧು / CSC",we:"Seva Sindhu / CSC"},
+work90:{kn:"ನಿಮ್ಮ ಗುತ್ತಿಗೆದಾರ ಅಥವಾ ಮಾಲೀಕರಿಂದ ಉದ್ಯೋಗ ಪ್ರಮಾಣಪತ್ರ (ನಮೂನೆ V) ಕೇಳಿ. ವೇತನ ಚೀಟಿ ಅಥವಾ ಹಾಜರಾತಿ ಪಟ್ಟಿಯ ನಕಲು ಇಟ್ಟುಕೊಳ್ಳಿ. ಕನಿಷ್ಠ 90 ದಿನ ಬೇಕು.",en:"Ask your contractor or employer for an employment certificate (Form V). Keep copies of pay slips or the muster roll. At least 90 days are needed.",wk:"ನಿಮ್ಮ ಗುತ್ತಿಗೆದಾರ / ಮಾಲೀಕ",we:"Your contractor / employer"}};
+/* Steps once you go for a scheme (only from the verified sources in CATALOGUE.md). */
+const STEPS={
+pmv:{kn:["ಹತ್ತಿರದ CSC ಗೆ ಹೋಗಿ. ಆಧಾರ್ (ಬೆರಳಚ್ಚು) ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರ ಕೊಡಿ. ನೋಂದಣಿ ಉಚಿತ.","ಪರಿಶೀಲನೆಯ ಸ್ಥಿತಿ SMS ಮೂಲಕ ಬರುತ್ತದೆ.","ಮೂಲ ತರಬೇತಿ ಮುಗಿಸಿ (5–7 ದಿನ, ದಿನಕ್ಕೆ ₹500).","₹15,000 ಉಪಕರಣ ಇ-ವೋಚರ್‌ನಲ್ಲಿ ಉಪಕರಣ ಖರೀದಿಸಿ.","ತರಬೇತಿ ನಂತರ ₹1 ಲಕ್ಷ ಸಾಲ (ಶೇ.5). ಸರಿಯಾಗಿ ಮರುಪಾವತಿಸಿದರೆ ₹2 ಲಕ್ಷ."],
+ en:["Go to the nearest CSC. Give your Aadhaar (fingerprint) and bank details. Registration is free.","Verification status comes by SMS.","Finish the basic training (5–7 days, ₹500 a day).","Buy tools with the ₹15,000 toolkit e-voucher.","After training, the ₹1 lakh loan (5%). Repay it properly to unlock ₹2 lakh."]},
+kbo:{kn:["ಗುತ್ತಿಗೆದಾರ/ಮಾಲೀಕರಿಂದ ಉದ್ಯೋಗ ಪ್ರಮಾಣಪತ್ರ (ನಮೂನೆ V) ಮತ್ತು 90 ದಿನದ ವೇತನ ಚೀಟಿ ಅಥವಾ ಹಾಜರಾತಿ ಪಟ್ಟಿ ಸಿದ್ಧಪಡಿಸಿ.","ಮಂಡಳಿಯಲ್ಲಿ ನೋಂದಣಿ ಮಾಡಿಸಿ (ಸೇವಾ ಸಿಂಧು ಅಥವಾ ಕಾರ್ಮಿಕ ಇಲಾಖೆ ಕಚೇರಿ).","ನೋಂದಣಿ ನಂತರ ಪಿಂಚಣಿ, ವೈದ್ಯಕೀಯ ನೆರವು ಮತ್ತು ಉಪಕರಣ ಕಿಟ್ ಬಗ್ಗೆ ಮಂಡಳಿಯಲ್ಲಿ ಕೇಳಿ."],
+ en:["Prepare the employment certificate (Form V) and 90 days of pay slips or muster roll from your contractor or employer.","Register with the Board (Seva Sindhu or the Labour department office).","After registering, ask the Board about pension, medical help and the toolkit."]},
+mudra:{kn:["ಸಾಲ ಎಷ್ಟು ಬೇಕು ಮತ್ತು ಯಾವುದಕ್ಕೆ (ಉಪಕರಣ, ಸಾಮಗ್ರಿ, ಅಂಗಡಿ) ಎಂದು ಬರೆದುಕೊಳ್ಳಿ. ₹50,000 ವರೆಗೆ ಶಿಶು ವರ್ಗ.","ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆಗೆ ಹೋಗಿ ‘ಮುದ್ರಾ ಸಾಲ’ ಕೇಳಿ.","ಬ್ಯಾಂಕ್ ಕೇಳುವ ದಾಖಲೆಗಳ ಪಟ್ಟಿ ಬರೆದುಕೊಳ್ಳಿ; ಅದು ಬ್ಯಾಂಕ್‌ಗೆ ತಕ್ಕಂತೆ ಬದಲಾಗುತ್ತದೆ."],
+ en:["Write down how much you need and what for (tools, material, shop). Up to ₹50,000 is the Shishu category.","Go to your bank branch and ask for a ‘Mudra loan’.","Note the documents the bank asks for; they differ by bank."]},
+pmegp:{kn:["ಹೊಸ ಉದ್ಯಮದ ಸರಳ ಯೋಜನಾ ವರದಿ ತಯಾರಿಸಿ: ಏನು ಮಾಡುತ್ತೀರಿ, ಎಷ್ಟು ವೆಚ್ಚ.","kviconline.gov.in ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಅಥವಾ KVIC / KVIB / DIC ಕಚೇರಿಯಲ್ಲಿ ಅರ್ಜಿ ಹಾಕಿ.","ತರಬೇತಿ ಅಗತ್ಯವಿದ್ದರೆ ಪೂರ್ಣಗೊಳಿಸಿ; ಇದು ಹೊಸ ಘಟಕಕ್ಕೆ ಮಾತ್ರ."],
+ en:["Prepare a simple project report: what you will make or do, and the cost.","Apply on the kviconline.gov.in portal or at a KVIC / KVIB / DIC office.","Complete any training asked for. This is for a new unit only."]},
+kmdcse:{kn:["KMDC ಜಿಲ್ಲಾ ಕಚೇರಿ ಅಥವಾ ಸೇವಾ ಸಿಂಧುವಿನಲ್ಲಿ ಈ ವರ್ಷ ಯೋಜನೆ ತೆರೆದಿದೆಯೇ ಎಂದು ಕೇಳಿ.","ಕುಟುಂಬದ ಆದಾಯ ಮತ್ತು ಸಮುದಾಯದ ದಾಖಲೆ ಸಿದ್ಧವಿಡಿ (ಪೂರ್ಣ ಪಟ್ಟಿ ಕಚೇರಿಯಲ್ಲಿ ಕೇಳಿ).","ಬ್ಯಾಂಕ್ ಸಾಲದೊಂದಿಗೆ ಸಬ್ಸಿಡಿಗೆ ಅರ್ಜಿ ಹಾಕಿ."],
+ en:["Ask the KMDC district office or Seva Sindhu whether the scheme is open this year.","Keep family income and community proof ready (ask the office for the full list).","Apply for the subsidy together with a bank loan."]},
+shrama:{kn:["KMDC ಜಿಲ್ಲಾ ಕಚೇರಿ ಅಥವಾ ಸೇವಾ ಸಿಂಧುವಿನಲ್ಲಿ ಯೋಜನೆ ತೆರೆದಿದೆಯೇ ಎಂದು ಕೇಳಿ.","ಅರ್ಜಿ ಹಾಕಿ; ಅಗತ್ಯ ದಾಖಲೆಗಳ ಪಟ್ಟಿಯನ್ನು ಕಚೇರಿಯಲ್ಲಿ ಪಡೆಯಿರಿ.","36 ತಿಂಗಳಲ್ಲಿ 50% ಮರುಪಾವತಿಸಿದರೆ ಉಳಿದದ್ದು ಸಬ್ಸಿಡಿ."],
+ en:["Ask the KMDC district office or Seva Sindhu whether the scheme is open.","Apply, and get the list of required documents from the office.","If you repay 50% within 36 months, the rest becomes a subsidy."]},
+corpask:{kn:["ನಿಮ್ಮ ಸಮುದಾಯದ ನಿಗಮದ ಜಿಲ್ಲಾ ಕಚೇರಿ ಅಥವಾ ಸೇವಾ ಸಿಂಧುವಿನಲ್ಲಿ ಸ್ವಯಂ ಉದ್ಯೋಗ ಯೋಜನೆ ತೆರೆದಿದೆಯೇ ಎಂದು ಕೇಳಿ.","ಯೋಜನೆ ಅಧಿಸೂಚನೆ ಮೂಲಕ ತೆರೆಯುತ್ತದೆ, ಆದ್ದರಿಂದ ದಿನಾಂಕ ಕೇಳಿ."],
+ en:["Ask your community corporation's district office or Seva Sindhu whether a self-employment scheme is open.","Schemes open by notification, so ask for the dates."]},
+rpl:{kn:["ಹತ್ತಿರದ RPL ಶಿಬಿರ ಅಥವಾ ಸ್ಕಿಲ್ ಇಂಡಿಯಾ ತರಬೇತಿ ಕೇಂದ್ರ ಹುಡುಕಿ.","ಆಧಾರ್ ಮತ್ತು ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿದ ಬ್ಯಾಂಕ್ ಖಾತೆ ತನ್ನಿ. ಶುಲ್ಕ ಇಲ್ಲ.","ಪರೀಕ್ಷೆ ಮುಗಿದ ನಂತರ ಸರ್ಕಾರಿ ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯಿರಿ."],
+ en:["Find a nearby RPL camp or Skill India training partner.","Take your Aadhaar and Aadhaar-linked bank account. There is no fee.","After the assessment, collect your government certificate."]},
+cmkky:{kn:["ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ (SDEL ಇಲಾಖೆ) ನಲ್ಲಿ ಉಚಿತ ನೋಂದಣಿ ಮಾಡಿ.","ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಹೊಂದುವ ಕೋರ್ಸ್ ಮತ್ತು ಹತ್ತಿರದ ತರಬೇತಿ ಕೇಂದ್ರ ಆರಿಸಿ."],
+ en:["Register for free on Kaushalya Karnataka (SDEL department).","Pick a course for your trade and a nearby training centre."]}};
+const FIRST={electrician:["kbo","mudra","pmegp"],plumber:["kbo","mudra","pmegp"],mason:["pmv","kbo","mudra","pmegp"],tailor:["pmv","mudra","pmegp"],carpenter:["pmv","mudra","pmegp"]};
+
+/* ---------- parsing ---------- */
+const KD="೦೧೨೩೪೫೬೭೮೯";
+const dig=s=>s.replace(/[೦-೯]/g,x=>KD.indexOf(x));
+const KW={
+tailor:["tailor","ಟೈಲರ್","ಟೇಲರ್","ಟೈಲರ","ಹೊಲಿ","ದರ್ಜಿ","darzi","silai","stitch"],
+carpenter:["carpenter","ಬಡಗಿ","ಕಾರ್ಪೆಂಟರ್","ಮರದ ಕೆಲಸ","badagi","carpentry"],
+mason:["mason","ಮೇಸ್ತ್ರಿ","ಮೇಸ್ತ್ರೀ","ಮೇಸ್ತ್ರಿ","ಗಾರೆ","mestri","masonry"],
+electrician:["electrician","ಎಲೆಕ್ಟ್ರಿಷಿಯನ್","ಎಲೆಕ್ಟ್ರೀಷಿಯನ್","ಎಲೆಕ್ಟ್ರಿಶಿಯನ್","ಎಲೆಕ್ಟ್ರಿಕ್","ವಿದ್ಯುತ್ ಕೆಲಸ","ವೈರಿಂಗ್","wiring","electrical"],
+plumber:["plumber","plumbing","ಪ್ಲಂಬರ್","ಪ್ಲಂಬಿಂಗ್","ಪ್ಲಂಬರ","ನಲ್ಲಿ ಕೆಲಸ","ಪೈಪ್ ಕೆಲಸ","ಪೈಪ್ ಫಿಟ್ಟಿಂಗ್"]};
+const NUMW={"ಒಂದು":1,"ಎರಡು":2,"ಮೂರು":3,"ನಾಲ್ಕು":4,"ಐದು":5,"ಆರು":6,"ಏಳು":7,"ಎಂಟು":8,"ಒಂಬತ್ತು":9,"ಹತ್ತು":10,"ಹನ್ನೊಂದು":11,"ಹನ್ನೆರಡು":12,"ಹದಿಮೂರು":13,"ಹದಿನಾಲ್ಕು":14,"ಹದಿನೈದು":15,"ಹದಿನಾರು":16,"ಹದಿನೇಳು":17,"ಹದಿನೆಂಟು":18,"ಹತ್ತೊಂಬತ್ತು":19,"ಇಪ್ಪತ್ತು":20,"ಇಪ್ಪತ್ತೈದು":25,"ಮೂವತ್ತು":30,"ನಲವತ್ತು":40,"one":1,"two":2,"three":3,"four":4,"five":5,"six":6,"seven":7,"eight":8,"nine":9,"ten":10,"twelve":12,"fifteen":15,"twenty":20};
+const VOWSIGN="ಾಿೀುೂೃೆೇೈೊೋೌ";
+// Kannada negation ends in ...ಲ್ಲ (ಇಲ್ಲ, ಜೋಡಿಸಿಲ್ಲ, ಅಲ್ಲ). Not after ಎ (ಎಲ್ಲ = all) and not with a vowel sign (ಇಲ್ಲಿ = here, ಎಲ್ಲಾ = all).
+const NEG=new RegExp("(?<!ಎ)ಲ್ಲ(?!["+VOWSIGN+"])|ಬೇಡ|\\bno\\b|\\bnot\\b|n't|don't|do not|without|\\bnone\\b","i");
+const YES=/ಹೌದು|ಇದೆ|ಇವೆ|ಯೆಸ್|\byes\b|\bhave\b|\bhai\b|\bhaan\b|ಸರಿ/i;
+const DOCKW={bank:/bank|ಬ್ಯಾಂಕ್|ಬ್ಯಾಂಕು|ಖಾತೆ|account|passbook|ಪಾಸ್‌?ಬುಕ್/i,
+mob:/mobile|ಮೊಬೈಲ್|phone|ಫೋನ್|ಜೋಡ|linked/i,ration:/ration|ಪಡಿತರ|ರೇಷನ್/i};
+
+function hasSensitive(s){const t=dig(s);return /(\d[\s-]?){8,}/.test(t)||/\botp\b|ಒಟಿಪಿ|ಓಟಿಪಿ|ಓ\.?ಟಿ\.?ಪಿ/i.test(t)}
+function findTrade(s){const l=s.toLowerCase();let best=null,at=1e9;
+ for(const k in KW)for(const w of KW[k]){const i=l.indexOf(w.toLowerCase());if(i>=0&&i<at){at=i;best=k}}return best}
+function findAge(t){let m=t.match(/(?:ವಯಸ್ಸು|ವಯಸ್ಸ|age)\s*(?:is|:)?\s*(\d{1,2})/i)||t.match(/(\d{1,2})\s*(?:ವರ್ಷದ\s*ವಯಸ್ಸು|ವರ್ಷ\s*ವಯಸ್ಸು|years?\s*old|yrs?\s*old)/i);
+ return m?+m[1]:null}
+function findYears(t0){let t=t0.replace(/(?:ವಯಸ್ಸು|ವಯಸ್ಸ|age)\s*(?:is|:)?\s*\d{1,2}/ig,"").replace(/\d{1,2}\s*(?:ವರ್ಷದ\s*ವಯಸ್ಸು|ವರ್ಷ\s*ವಯಸ್ಸು|years?\s*old|yrs?\s*old)/ig,"");
+ let m=t.match(/(\d{1,2})\s*(?:ವರ್ಷ|years?|yrs?|saal|sal)/i);if(m&&+m[1]<=60)return+m[1];
+ const keys=Object.keys(NUMW).sort((a,b)=>b.length-a.length);
+ for(const w of keys){const r=new RegExp(w+"\\s*(?:ವರ್ಷ|years?)","i");if(r.test(t))return NUMW[w]}return null}
+function findDocs(s){const out={};
+ for(const c of s.split(/[,.;।\n]|\band\b|ಮತ್ತು|ಆದರೆ|\bbut\b/i)){
+  for(const k in DOCKW)if(DOCKW[k].test(c))out[k]=!NEG.test(c)}
+ return out}
+function parse(raw){const t=dig(raw);const o={};
+ const tr=findTrade(t);if(tr)o.trade=tr;
+ const a=findAge(t);if(a&&a>=14&&a<=80)o.age=a;
+ const y=findYears(t);if(y!==null)o.yrs=y;
+ Object.assign(o,findDocs(t));return o}
+const GOALKW={loan:["ಸಾಲ","loan","ಲೋನ್"],tools:["ಉಪಕರಣ","tool","ಟೂಲ್","ಕಿಟ್","kit","ಯಂತ್ರ","ಮಷೀನ್","machine"],training:["ತರಬೇತಿ","training","ಪ್ರಮಾಣಪತ್ರ","certificate","skill"],welfare:["ಪಿಂಚಣಿ","pension","ವೈದ್ಯಕೀಯ","ಕಲ್ಯಾಣ","welfare","ವಿಮೆ","insurance"],shop:["ಅಂಗಡಿ","shop","ಹೊಸ ಉದ್ಯಮ","ಘಟಕ","business","startup"],any:["ಗೊತ್ತಿಲ್ಲ","ಎಲ್ಲಾ","everything","not sure","any"]};
+function findGoal(raw){const l=raw.toLowerCase();let best=null,at=1e9;for(const k in GOALKW)for(const w of GOALKW[k]){const i=l.indexOf(w.toLowerCase());if(i>=0&&i<at){at=i;best=k}}return best}
+function yesno(raw){const t=dig(raw);if(NEG.test(t))return false;if(YES.test(t))return true;return null}
+
+/* ---------- state ---------- */
+let L="kn",REC=null,fails=0,voices=[];
+let S={trade:"",yrs:"",age:"",bank:undefined,mob:undefined,ration:undefined,work90:undefined,prevloan:undefined,goal:undefined,cat:0};
+const CONSTR=["mason","electrician","plumber"],PMVT=["tailor","carpenter","mason"];
+let Q=null;      // current question key or null
+let SHOWN=false; // results visible
+const D=()=>TXT[L];
+
+function loadVoices(){try{voices=speechSynthesis.getVoices()||[]}catch(e){voices=[]}}
+if(window.speechSynthesis){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+function hasVoice(){return voices.some(v=>v.lang.toLowerCase().replace("_","-").startsWith(L==="kn"?"kn":"en"))}
+function speak(s,quiet){if(!window.speechSynthesis||!s)return;
+ if(L==="kn"&&!hasVoice()){if(!quiet&&!$("alert").querySelector(".nov"))$("alert").insertAdjacentHTML("beforeend",`<div class="note nov">${D().novoice}</div>`);return}
+ try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang=L==="kn"?"kn-IN":"en-IN";
+  const v=voices.find(v=>v.lang.toLowerCase().replace("_","-").startsWith(L==="kn"?"kn":"en"));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+
+/* ---------- speech recognition ---------- */
+function listen(){
+ const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!SR){$("alert").innerHTML=`<div class="msg">${D().nomic}</div>`;return}
+ if(location.protocol==="file:"){$("alert").innerHTML=`<div class="msg">${L==="kn"?"ಮೈಕ್‌ಗೆ ಪುಟವನ್ನು http://localhost:8000 ಅಥವಾ https ಲಿಂಕ್ ಮೂಲಕ ತೆರೆಯಿರಿ.":"Open this page through http://localhost:8000 or an https link for the microphone to work."}</div>`;return}
+ if(REC){try{REC.stop()}catch(e){}return}
+ try{speechSynthesis&&speechSynthesis.cancel()}catch(e){}
+ const r=new SR();REC=r;r.lang=L==="kn"?"kn-IN":"en-IN";r.interimResults=true;r.continuous=false;r.maxAlternatives=1;
+ let got=false;
+ r.onstart=()=>{$("mic").classList.add("on");$("mic").textContent=D().lis;$("alert").innerHTML=""};
+ r.onresult=e=>{let txt="",fin=false;for(let i=0;i<e.results.length;i++){txt+=e.results[i][0].transcript;if(e.results[i].isFinal)fin=true}
+  if(hasSensitive(txt)){got=true;sensitive();try{r.abort()}catch(_){}return}
+  $("heard").textContent=D().heardp+"“"+txt+"”";
+  if(fin){got=true;fails=0;onSpeech(txt)}};
+ r.onerror=e=>{const c=e&&e.error;
+  if(c==="not-allowed"||c==="service-not-allowed")$("alert").innerHTML=`<div class="msg">${D().denied}</div>`;
+  else if(c==="language-not-supported")$("alert").innerHTML=`<div class="msg">${D().nolang}</div>`;
+  else if(c!=="aborted"){fails++;$("alert").innerHTML=`<div class="msg">${D().err}</div>`}};
+ r.onend=()=>{REC=null;$("mic").classList.remove("on");$("mic").textContent=D().mic;if(!got&&!$("alert").innerHTML)fails++};
+ try{r.start()}catch(e){REC=null}}
+function sensitive(){$("heard").textContent="";$("alert").innerHTML=`<div class="msg">${D().aad}</div>`;$("txt").value="";speak(D().aad)}
+
+/* ---------- flow ---------- */
+function onSpeech(txt){
+ if(hasSensitive(txt)){sensitive();return}
+ $("alert").innerHTML="";$("heard").textContent=D().heardp+"“"+txt+"”";
+ if(Q&&Q!=="trade"&&Q!=="done"){const a=yesno(txt);if(a!==null){S[Q]=a;SHOWN=false;next();return}}
+ if(Q==="trade"){const tr=findTrade(txt);if(tr){S.trade=tr;SHOWN=false;next();return}}
+ if(Q==="goal"){const g=findGoal(txt);if(g){S.goal=g;SHOWN=false;next();return}}
+ const p=parse(txt);let any=false;
+ for(const k in p){S[k]=p[k];any=true}
+ if(!any){$("alert").innerHTML=`<div class="msg">${D().err}</div>`;return}
+ SHOWN=false;next()}
+function question(k){Q=k;const d=D();
+ const t=k==="trade"?d.qtrade:k==="goal"?d.qgoal:d["q"+k];
+ let h=`<div class="panel q"><p class="qt" id="qtext">${t}</p>`;
+ if(k==="trade")h+=`<div class="opts">${ALL.map(x=>`<button data-t="${x}">${d.tr[x]}</button>`).join("")}</div>`;
+ else if(k==="goal")h+=`<div class="opts">${Object.keys(d.goals).map(x=>`<button data-g="${x}">${d.goals[x]}</button>`).join("")}</div>`;
+ else h+=`<div class="opts"><button class="yes" data-a="1">${d.yes}</button><button class="no" data-a="0">${d.no}</button></div>`;
+ h+=`<p class="small">${d.speakans}: ${d.mic}</p></div>`;
+ $("qa").innerHTML=h;
+ $("qa").querySelectorAll("button").forEach(b=>b.onclick=()=>{if(b.dataset.t)S.trade=b.dataset.t;else if(b.dataset.g)S.goal=b.dataset.g;else S[k]=b.dataset.a==="1";SHOWN=false;next()});
+ speak(t,true)}
+function next(){
+ if(!S.trade){question("trade");renderProfile();return}
+ if(S.goal===undefined){question("goal");renderProfile();return}
+ const ks=["bank","mob","ration"].concat(CONSTR.includes(S.trade)?["work90"]:[],PMVT.includes(S.trade)?["prevloan"]:[]);
+ for(const k of ks)if(S[k]===undefined){question(k);renderProfile();return}
+ Q="done";$("qa").innerHTML="";renderProfile();show()}
+
+/* ---------- rendering ---------- */
+function setStatic(){const d=D();$("sub").textContent=d.sub;$("ask").textContent=d.ask;$("eg").textContent=d.eg;
+ $("mic").textContent=REC?d.lis:d.mic;$("txt").placeholder=d.ph;$("send").textContent=d.send;$("foot").textContent=d.foot;$("priv").textContent=d.priv;
+ $("lang").textContent=L==="kn"?"English":"ಕನ್ನಡ";$("install").textContent=d.install;document.documentElement.lang=L;$("rejsum").textContent=d.rejsum}
+function chip(label,v){return `<span class="chip ${v===true?"y":v===false?"n":""}">${v===true?"✓ ":v===false?"✗ ":""}${label}</span>`}
+function renderProfile(){const d=D();if(!S.trade&&S.bank===undefined&&S.mob===undefined&&S.ration===undefined&&S.yrs===""&&S.age===""){$("prof").innerHTML="";return}
+ let c="";if(S.trade)c+=chip(d.tr[S.trade]);if(S.yrs!=="")c+=chip(d.exp+": "+S.yrs+" "+d.yrs);if(S.age!=="")c+=chip(d.age+": "+S.age);
+ c+=chip(d.bank,S.bank)+chip(d.mob,S.mob)+chip(d.ration,S.ration);if(S.goal)c+=chip(d.goal+": "+d.goals[S.goal]);if(S.work90!==undefined)c+=chip(d.work90,S.work90);if(S.prevloan!==undefined)c+=chip(d.prevloan+": "+(S.prevloan?d.yes:d.no));
+ const trOpts=ALL.map(k=>`<option value="${k}" ${S.trade===k?"selected":""}>${d.tr[k]}</option>`).join("");
+ const catOpts=d.cats.map((x,i)=>`<option value="${i}" ${S.cat===i?"selected":""}>${x}</option>`).join("");
+ const ck=(id,v,l)=>`<label><input type="checkbox" id="${id}" ${v?"checked":""}><span>${l}</span></label>`;
+ $("prof").innerHTML=`<div class="panel"><b>${d.hd1}</b><div class="chips">${c}</div>
+ <details><summary>${d.edit}</summary>
+ <div class="row"><label><span>${d.l1}</span><select id="e_trade"><option value="">–</option>${trOpts}</select></label></div>
+ <div class="row"><label><span>${d.l2}</span><input type="number" id="e_yrs" min="0" max="60" value="${S.yrs}"></label><label><span>${d.l3}</span><input type="number" id="e_age" min="14" max="80" value="${S.age}"></label></div>
+ <div class="row">${ck("e_bank",S.bank,d.l4)}${ck("e_mob",S.mob,d.l5)}${ck("e_ration",S.ration,d.l6)}${ck("e_work90",S.work90,d.work90)}${ck("e_prev",S.prevloan,d.prevloan)}</div>
+ <div class="row"><label><span>${d.goal}</span><select id="e_goal">${Object.keys(d.goals).map(x=>`<option value="${x}" ${S.goal===x?"selected":""}>${d.goals[x]}</option>`).join("")}</select></label></div>
+ <div class="row"><label><span>${d.l7}</span><select id="e_cat">${catOpts}</select></label></div>
+ <button class="go" id="e_go">${d.go}</button></details></div>`;
+ $("e_go").onclick=()=>{S.trade=$("e_trade").value;S.yrs=$("e_yrs").value;S.age=$("e_age").value;S.bank=$("e_bank").checked;S.mob=$("e_mob").checked;S.ration=$("e_ration").checked;S.work90=$("e_work90").checked;S.prevloan=$("e_prev").checked;S.goal=$("e_goal").value;S.cat=+$("e_cat").value;
+  if(!S.trade){next();return}Q="done";$("qa").innerHTML="";renderProfile();show()}}
+function pick(){const age=+S.age||0,tr=S.trade;
+ let m=SC.filter(s=>s.t.includes(tr)&&(!s.min||!age||age>=s.min)&&(!s.max||!age||age<=s.max)&&(!s.cat||s.cat.includes(S.cat)));
+ const pr=FIRST[tr]||[];const rank=s=>{const i=pr.indexOf(s.id);return i<0?100+SC.indexOf(s):i};
+ const gm=s=>(S.goal&&S.goal!=="any"&&(GOALS[s.id]||[]).includes(S.goal))?0:1000;
+ return m.sort((a,b)=>(gm(a)+rank(a))-(gm(b)+rank(b)))}
+function docLines(s,d){const f={bank:S.bank,mob:S.mob,ration:S.ration,work90:S.work90};
+ if(s.need){return {known:true,html:s.need.concat(s.opt||[]).map(k=>`<li class="${f[k]?"y":"n"}">${f[k]?"✓":"✗"} ${d[k]}${(s.opt||[]).includes(k)?" ("+(L==="kn"?"ಇದ್ದರೆ":"if available")+")":""}</li>`).join("")}}
+ const lk=(s.likely||[]).map(k=>`<li class="${f[k]?"y":"n"}">${f[k]?"✓":"✗"} ${d[k]} <span class="small">(${d.likely})</span></li>`).join("");
+ return {known:false,html:lk}}
+function verLabel(s,d){return s.v==="official"?d.v_official:s.v==="partial"?d.v_partial:d.v_none}
+function show(){SHOWN=true;const d=D(),m=pick();
+ let h=assistantHTML(m)+`<h2>${d.all}</h2>`;
+ if(!SC[0].t.includes(S.trade))h+=`<div class="msg">${d.nopmv}</div>`;
+ if(!m.length)h+=`<p>${d.none}</p>`;
+ const miss=new Set();
+ m.forEach((s,i)=>{const dl=docLines(s,d);
+  (s.need||[]).forEach(k=>{if(!S[k])miss.add(k)});
+  const src=s.s.length?`<a href="${s.s[0]}" target="_blank" rel="noopener">${d.src}</a> · `:"";
+  h+=`<div class="panel ${i?"":"first"}"><span class="rank">${i+1}</span><b>${s.n}</b><span class="tag">${s.c?"India":"Karnataka"}</span>${i?"":`<span class="tag">${d.start}</span>`}
+  <br>${s[L]}<br><span class="small"><b>${d.why}:</b> ${L==="kn"?s.wk:s.we}</span>
+  <br><span class="small">${L==="kn"?s.rk:s.re}</span>${s.id==="pmv"&&S.prevloan===true?`<div class="msg">${d.prevwarn}</div>`:""}
+  <br><span class="small"><b>${d.apply}:</b> ${L==="kn"?s.ap:s.ae}</span>
+  ${dl.html||!dl.known?`<br><b class="small">${d.docs}</b><ul class="docs">${dl.html}</ul>${dl.known?"":`<span class="small">${d.askdocs}</span>`}`:""}
+  <br><span class="small src">${src}${d.ver}: ${s.d} · ${verLabel(s,d)}</span></div>`});
+ if(m.some(s=>s.id==="pmv")&&m.some(s=>s.id==="mudra"||s.id==="pmegp"))h+=`<div class="note">${d.loan}</div>`;
+ const ml=[...miss].map(k=>d[k]);
+ h+=`<div class="panel">${ml.length?`<b>${d.missing}:</b> ${ml.join(", ")}`:d.allgood}</div>`;
+ h+=`<div class="row"><button class="alt" id="ra">🔊 ${d.readaloud}</button><input type="text" id="sheetname" placeholder="${d.name}"></div><button class="go" id="pr">🖨 ${d.print}</button>`;
+ $("out").innerHTML=h;
+ $("pr").onclick=()=>{buildSheet(m);window.print()};
+ $("ra").onclick=()=>speak(spokenPlan(m));
+ speak(spokenPlan(m),true);
+ $("out").scrollIntoView({behavior:"smooth",block:"start"})}
+function planFor(m){const d=D(),f={bank:S.bank,mob:S.mob,ration:S.ration,work90:S.work90};
+ const top=m[0];const strong=[],lag=[],steps=[];
+ if(!top)return{strong,lag,steps,top:null,ready:null};
+ // strengths
+ strong.push(`${d.trades_ok}: ${m.length}`);
+ if(S.yrs!==""&&+S.yrs>=1)strong.push(d.exp_ok+` (${S.yrs} ${d.yrs})`);
+ ["bank","mob","ration","work90"].forEach(k=>{if(f[k]===true&&(m.some(s=>(s.need||[]).concat(s.opt||[],s.likely||[]).includes(k))))strong.push(d[k])});
+ // gaps: documents needed or usually needed by the schemes shown
+ const wanted=[];m.slice(0,3).forEach(s=>(s.need||[]).concat(s.likely||[]).forEach(k=>{if(!wanted.includes(k))wanted.push(k)}));
+ const missing=wanted.filter(k=>f[k]===false||(f[k]===undefined&&k!=="ration"));
+ missing.forEach(k=>lag.push(d[k]));
+ if(!SC[0].t.includes(S.trade))lag.push(d.nopmvlag);
+ if(S.prevloan===true&&PMVT.includes(S.trade))lag.push(d.prevwarn);
+ const age=+S.age||0;if(age){const out=SC.filter(s=>s.t.includes(S.trade)&&((s.min&&age<s.min)||(s.max&&age>s.max))).map(s=>s.n);if(out.length)lag.push(d.agelimit+": "+out.join(", "))}
+ // plan: fix gaps first, then the top scheme, then what comes next
+ missing.forEach(k=>{const h=DOCHELP[k];if(!h)return;steps.push({t:d.getit+": "+d[k],b:h[L],w:h[L==="kn"?"wk":"we"],g:true})});
+ (STEPS[top.id]?STEPS[top.id][L]:[]).forEach((x,i)=>steps.push({t:i===0?top.n:"",b:x,w:i===0?(L==="kn"?top.ap:top.ae):""}));
+ if(m[1])steps.push({t:d.next+": "+m[1].n,b:(L==="kn"?m[1].kn:m[1].en),w:(L==="kn"?m[1].ap:m[1].ae)});
+ // readiness for the top scheme
+ const need=(top.need||[]);const have=need.filter(k=>f[k]===true).length;
+ return{strong,lag,steps,top,ready:need.length?{have,of:need.length}:null}}
+function assistantHTML(m){const d=D(),p=planFor(m);if(!p.top)return"";
+ const li=a=>a.map(x=>`<li>${x}</li>`).join("");
+ let h=`<div class="panel asst"><h2>${d.asst}</h2>
+ <p><b>${d.goFor}:</b> ${p.top.n}<br><span class="small">${L==="kn"?p.top.wk:p.top.we}</span></p>`;
+ if(p.ready)h+=`<div class="small">${d.ready}: ${p.ready.have} / ${p.ready.of}</div><div class="bar2"><i style="width:${Math.round(100*p.ready.have/p.ready.of)}%"></i></div>`;
+ h+=`<div class="cols"><div class="okbox"><b>✓ ${d.strong}</b><ul>${li(p.strong)}</ul></div>
+ <div class="lagbox"><b>✗ ${d.lag}</b>${p.lag.length?`<ul>${li(p.lag)}</ul>`:`<div>${d.nolag}</div>`}</div></div>
+ <h2>${d.plan}</h2>`;
+ let n=0;p.steps.forEach(s=>{n++;h+=`<div class="step"><span class="n">${n}</span><div>${s.t?`<b>${s.t}</b>`:""}${s.b}${s.w?`<div class="where">📍 ${d.where}: ${s.w}${s.g?` · <i>${d.general}</i>`:""}</div>`:""}</div></div>`});
+ return h+"</div>"}
+function spokenPlan(m){const d=D(),p=planFor(m);if(!p.top)return d.none;
+ const f1=p.steps[0];
+ if(L==="kn")return "ನಿಮಗೆ ಮೊದಲು "+p.top.n+". "+(p.lag.length?"ಇನ್ನೂ ಬೇಕಾದದ್ದು: "+p.lag.slice(0,2).join(", ")+". ":"ದಾಖಲೆಗಳು ಸಿದ್ಧ. ")+"ಮೊದಲ ಹೆಜ್ಜೆ: "+f1.b+" "+d.foot.split(".")[0]+".";
+ return "Go for "+p.top.n+" first. "+(p.lag.length?"Still needed: "+p.lag.slice(0,2).join(", ")+". ":"Your documents are ready. ")+"First step: "+f1.b+" "+d.foot.split(".")[0]+"."}
+function spoken(m){if(!m.length)return D().none;const s=m[0],d=D();
+ return (L==="kn"?"ನಿಮಗೆ ಮೊದಲು ":"Start with ")+s.n+". "+s[L]+". "+d.foot.split(".")[0]+"."}
+function buildSheet(m){const d=D(),f={bank:S.bank,mob:S.mob,ration:S.ration};
+ const nm=$("sheetname")?$("sheetname").value:"";const dt=new Date().toLocaleDateString(L==="kn"?"kn-IN":"en-IN");
+ let h=`<h1>Hunar se Udyam: ${d.sheetT}</h1><p>${d.date}: ${dt} &nbsp; ${nm?esc(nm):"______________"}</p>
+ <p><b>${d.tr[S.trade]}</b>${S.yrs!==""?" · "+d.exp+": "+esc(S.yrs)+" "+d.yrs:""}${S.age!==""?" · "+d.age+": "+esc(S.age):""}<br>
+ ${[["bank"],["mob"],["ration"]].map(([k])=>(f[k]?"✓ ":"✗ ")+d[k]).join(" &nbsp; ")}</p><h2>${d.order}</h2>`;
+ m.forEach((s,i)=>{const dl=docLines(s,d);
+  h+=`<div class="item"><b>${i+1}. ${s.n}</b> (${s.c?"India":"Karnataka"})<br>${s[L]}<br>${d.apply}: ${L==="kn"?s.ap:s.ae}
+  ${dl.html?`<ul class="docs">${dl.html}</ul>`:""}${dl.known?"":`<div>${d.askdocs}</div>`}
+  <div style="font-size:.85em">${d.ver}: ${s.d} · ${verLabel(s,d)}${s.s[0]?" · "+esc(s.s[0]):""}</div></div>`});
+ if(S.prevloan===true&&m.some(x=>x.id==="pmv"))h+=`<p><b>${d.prevwarn}</b></p>`;
+ {const pl=planFor(m);h+=`<h2>${d.lag}</h2>`+(pl.lag.length?"<ul>"+pl.lag.map(x=>"<li>"+x+"</li>").join("")+"</ul>":`<p>${d.nolag}</p>`);
+ h+=`<h2>${d.plan}</h2>`+pl.steps.map((x,i)=>`<div class="item"><b>${i+1}. ${x.t||""}</b> ${x.b}${x.w?`<br>${d.where}: ${x.w}`:""}</div>`).join("")}
+ h+=`<p style="font-size:.9em">${d.foot}</p>`;
+ $("sheet").innerHTML=h}
+
+/* ---------- rejection helper (deterministic, no AI): likely reason, next steps, draft letter ---------- */
+const REJ=[
+{id:"docs",kn:"ದಾಖಲೆ ಕಡಿಮೆ ಇತ್ತು",en:"Documents were missing",
+ stepk:"ಯಾವ ದಾಖಲೆ ಬೇಕಿತ್ತು ಎಂದು ಲಿಖಿತವಾಗಿ ಕೇಳಿ. ಎಲ್ಲಾ ದಾಖಲೆ ಜೋಡಿಸಿ ಪುನಃ ಸಲ್ಲಿಸಿ.",stepe:"Ask in writing which document was missing. Collect all of them and apply again.",
+ rk:"ದಾಖಲೆಗಳು ಅಪೂರ್ಣವಾಗಿದ್ದವು",re:"my documents were incomplete"},
+{id:"wrong",kn:"ತಪ್ಪು ಯೋಜನೆಗೆ ಅರ್ಜಿ ಹಾಕಿದ್ದೆ",en:"I applied to the wrong scheme",
+ stepk:"ಈ ಆ್ಯಪ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಸರಿಯಾದ ಯೋಜನೆ ನೋಡಿ ಮತ್ತು ಅದಕ್ಕೆ ಹೊಸದಾಗಿ ಅರ್ಜಿ ಹಾಕಿ.",stepe:"Check the right scheme for your trade in this app and apply to that one.",
+ rk:"ನಾನು ಬೇರೆ ಯೋಜನೆಗೆ ಅರ್ಜಿ ಹಾಕಿದ್ದೆ",re:"I applied under a different scheme"},
+{id:"elig",kn:"ಅರ್ಹತೆ ಇಲ್ಲ ಎಂದರು",en:"I was told I am not eligible",
+ stepk:"ಯಾವ ನಿಯಮದ ಪ್ರಕಾರ ಅರ್ಹತೆ ಇಲ್ಲ ಎಂದು ಲಿಖಿತವಾಗಿ ಕೇಳಿ. ಆ ನಿಯಮ ನಿಮ್ಮ ಪ್ರಕರಣಕ್ಕೆ ಸರಿಯೇ ಎಂದು CSC ಯಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",stepe:"Ask in writing which rule was applied. Check at the CSC whether that rule really fits your case.",
+ rk:"ಅರ್ಹತೆ ಇಲ್ಲ ಎಂದು ತಿಳಿಸಲಾಗಿದೆ",re:"I was told I am not eligible"},
+{id:"purpose",kn:"ಸಾಲದ ಉದ್ದೇಶ ಸರಿಯಿಲ್ಲ ಎಂದರು",en:"Loan purpose was said to be wrong",
+ stepk:"ಸಾಲ ಯಾವುದಕ್ಕೆ ಬೇಕು ಎಂದು (ಉಪಕರಣ, ಸಾಮಗ್ರಿ, ಅಂಗಡಿ) ಸ್ಪಷ್ಟವಾಗಿ ಬರೆದು ಪುನಃ ಅರ್ಜಿ ಹಾಕಿ.",stepe:"Write clearly what the loan is for (tools, material, shop) and apply again.",
+ rk:"ಸಾಲದ ಉದ್ದೇಶ ಸ್ಪಷ್ಟವಿಲ್ಲ ಎಂದು ತಿಳಿಸಲಾಗಿದೆ",re:"the loan purpose was said to be unclear"},
+{id:"unknown",kn:"ಕಾರಣ ಗೊತ್ತಿಲ್ಲ",en:"I was not told the reason",
+ stepk:"ತಿರಸ್ಕಾರದ ಕಾರಣವನ್ನು ಲಿಖಿತವಾಗಿ ಕೊಡುವಂತೆ ಕೇಳಿ.",stepe:"Ask them to give the reason for rejection in writing.",
+ rk:"ತಿರಸ್ಕಾರದ ಕಾರಣ ನನಗೆ ತಿಳಿಸಿಲ್ಲ",re:"the reason was not told to me"}];
+function renderRej(sel){const d=D();
+ let h=`<p><b>${d.rejq}</b></p><div class="opts">${REJ.map(r=>`<button data-r="${r.id}" class="alt">${r[L]}</button>`).join("")}</div>`;
+ if(sel){const r=REJ.find(x=>x.id===sel);
+  const letK=`ಗೆ,\nವ್ಯವಸ್ಥಾಪಕರು / CSC ಅಧಿಕಾರಿ,\n\nವಿಷಯ: ಅರ್ಜಿಯ ಪುನರ್ ಪರಿಶೀಲನೆಗೆ ಮನವಿ\nಯೋಜನೆ: ______  ಅರ್ಜಿ ಸಂಖ್ಯೆ: ______\n\nನಮಸ್ಕಾರ. ನನ್ನ ಅರ್ಜಿಯನ್ನು ತಿರಸ್ಕರಿಸಲಾಗಿದೆ. ಕಾರಣ: ${r.rk}. ದಯವಿಟ್ಟು ತಿರಸ್ಕಾರದ ಕಾರಣವನ್ನು ಲಿಖಿತವಾಗಿ ತಿಳಿಸಿ, ಬೇಕಾದ ದಾಖಲೆಗಳನ್ನು ಸಲ್ಲಿಸಲು ಅವಕಾಶ ನೀಡಿ, ಅರ್ಜಿಯನ್ನು ಪುನಃ ಪರಿಶೀಲಿಸಬೇಕೆಂದು ವಿನಂತಿಸುತ್ತೇನೆ.\n\nಧನ್ಯವಾದಗಳು.\nಹೆಸರು: ______  ಸಹಿ: ______  ದಿನಾಂಕ: ______`;
+  const letE=`To,\nThe Manager / CSC Officer,\n\nSubject: Request to review my application\nScheme: ______  Application no.: ______\n\nSir/Madam, my application was rejected. Reason given: ${r.re}. Please give me the reason in writing, allow me to submit the required documents, and review my application again.\n\nThank you.\nName: ______  Signature: ______  Date: ______`;
+  h+=`<div class="note">${L==="kn"?r.stepk:r.stepe}</div><p>${d.rejdraft}</p><textarea id="letter" aria-label="draft">${esc(L==="kn"?letK:letE)}</textarea>
+  <div class="row"><button class="alt" id="cp">${d.copy}</button></div><p class="small">${d.rejnote}</p>`}
+ $("rej").innerHTML=h;
+ $("rej").querySelectorAll("button[data-r]").forEach(b=>b.onclick=()=>renderRej(b.dataset.r));
+ if($("cp"))$("cp").onclick=()=>{const t=$("letter");t.select();try{navigator.clipboard.writeText(t.value)}catch(e){document.execCommand("copy")}}}
+
+/* ---------- voice check ---------- */
+function diag(){loadVoices();const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ const kn=voices.filter(v=>v.lang.toLowerCase().replace("_","-").startsWith("kn")).map(v=>v.name+" ("+v.lang+")");
+ const en=voices.filter(v=>v.lang.toLowerCase().startsWith("en")).length;
+ const secure=location.protocol==="https:"||location.hostname==="localhost"||location.hostname==="127.0.0.1";
+ $("diag").innerHTML=[
+  "Page address: "+esc(location.protocol+"//"+(location.hostname||"(file)"))+(secure?" : OK for the microphone":" : NOT OK. Open through https (GitHub Pages) or http://localhost:8000"),
+  "Speech recognition in this browser: "+(SR?"yes":"NO (use Chrome or Edge)"),
+  "Kannada voices for reading aloud: "+(kn.length?esc(kn.join(", ")):"NONE on this device (the app stays silent in Kannada and shows the text)"),
+  "English voices: "+en+" · total voices: "+voices.length,
+  "Language now: "+L].map(x=>"<div>"+x+"</div>").join("")}
+$("diagbtn").onclick=diag;
+
+/* ---------- installable app (PWA) ---------- */
+let DEF=null;
+window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();DEF=e;$("install").hidden=false});
+window.addEventListener("appinstalled",()=>{DEF=null;$("install").hidden=true});
+$("install").onclick=async()=>{if(!DEF)return;DEF.prompt();try{await DEF.userChoice}catch(e){}DEF=null;$("install").hidden=true};
+if("serviceWorker" in navigator&&(location.protocol==="https:"||location.hostname==="localhost"||location.hostname==="127.0.0.1")){
+ window.addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))}
+
+/* ---------- wiring ---------- */
+function rerender(){setStatic();renderProfile();if(Q&&Q!=="done")question(Q);if(SHOWN)show();renderRej()}
+$("mic").onclick=listen;
+$("lang").onclick=()=>{L=L==="kn"?"en":"kn";try{speechSynthesis&&speechSynthesis.cancel()}catch(e){};rerender()};
+$("send").onclick=()=>{const s=$("txt").value.trim();if(s){onSpeech(s);$("txt").value=""}};
+$("txt").addEventListener("keydown",e=>{if(e.key==="Enter")$("send").click()});
+setStatic();renderRej();
+window.HUE={findGoal,plan:()=>planFor(pick()),parse,yesno,findTrade,hasSensitive,pick,S:()=>S,setS:o=>Object.assign(S,o),onSpeech};
+</script></body></html>
