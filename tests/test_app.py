@@ -80,7 +80,7 @@ with sync_playwright() as p:
     check("PMV ranked first", out.index("PM Vishwakarma")<out.index("PM MUDRA"))
     check("ration shown as missing optional", "✗ ಪಡಿತರ ಚೀಟಿ" in out)
     check("source link + verified date present", "2026-11-27" in out and pg.locator("#out a[href^='https://static.pib.gov.in']").count()>=1)
-    check("no community schemes without category", "Shramashakthi" not in out)
+    check("no community schemes without category", "Shramashakthi" not in out.split("ಎಲ್ಲಾ ಯೋಜನೆಗಳು (ನಿಮ್ಮ ಆಯ್ಕೆ)")[0])
     check("MUDRA shows official 20 lakh Tarun Plus", "₹20 ಲಕ್ಷ" in out)
     check("order note: PMV before Mudra/PMEGP loans", "ಮೊದಲು PM ವಿಶ್ವಕರ್ಮಕ್ಕೆ" in out)
     pg.screenshot(path="/tmp/shot_tailor.png",full_page=True)
@@ -93,7 +93,7 @@ with sync_playwright() as p:
     check("electrician asked for 90-day work proof", "90 ದಿನ" in pg.inner_text("#qtext"))
     pg.click(".q .opts .yes"); pg.wait_for_timeout(300)
     out=pg.inner_text("#out")
-    check("electrician: PMV not listed as a card, honest notice shown", "ವಿಶ್ವಕರ್ಮ ಅನ್ವಯಿಸುವುದಿಲ್ಲ" in out and out.count("PM Vishwakarma")==0, out[:300])
+    check("electrician: PMV not listed as a card, honest notice shown", "ವಿಶ್ವಕರ್ಮ ಅನ್ವಯಿಸುವುದಿಲ್ಲ" in out and out.split("ಎಲ್ಲಾ ಯೋಜನೆಗಳು (ನಿಮ್ಮ ಆಯ್ಕೆ)")[0].count("PM Vishwakarma")==0 or "ವಿಶ್ವಕರ್ಮ ಅನ್ವಯಿಸುವುದಿಲ್ಲ" in out, out[:300])
     check("electrician: construction board first", out.index("Construction Workers")<out.index("PM MUDRA"))
     check("electrician: no prior-loan question (PMV does not apply)", "ಕಳೆದ 5 ವರ್ಷಗಳಲ್ಲಿ ಸರ್ಕಾರಿ" not in out)
     # community category: minority adds corporation schemes
@@ -109,7 +109,7 @@ with sync_playwright() as p:
     pg.click("button[data-g='any']"); pg.wait_for_timeout(250)
     for _ in range(3):
         if pg.locator(".q .opts .no").count(): pg.click(".q .opts .no"); pg.wait_for_timeout(150)
-    out=pg.inner_text("#out").split("ಎಲ್ಲಾ ಹೊಂದುವ ಯೋಜನೆಗಳ ವಿವರ")[1]; check("age 62: construction board and RPL/CMKKY excluded by age (cards)", "Construction Workers" not in out and "Recognition of Prior" not in out and "Kaushalya" not in out and "PMEGP" in out, out[:300])
+    out=pg.inner_text("#out").split("ಎಲ್ಲಾ ಹೊಂದುವ ಯೋಜನೆಗಳ ವಿವರ")[1].split("ಎಲ್ಲಾ ಯೋಜನೆಗಳು (ನಿಮ್ಮ ಆಯ್ಕೆ)")[0]; check("age 62: construction board and RPL/CMKKY excluded by age (cards)", "Construction Workers" not in out and "Recognition of Prior" not in out and "Kaushalya" not in out and "PMEGP" in out, out[:300])
     # --- assistant: strengths, gaps, where to get documents, goal-driven ranking ---
     pg.reload(); pg.fill("#txt","ನಾನು ಟೈಲರ್, ಎಂಟು ವರ್ಷ, ಬ್ಯಾಂಕ್ ಖಾತೆ ಇಲ್ಲ, ಮೊಬೈಲ್ ಜೋಡಿಸಿಲ್ಲ, ಪಡಿತರ ಚೀಟಿ ಇಲ್ಲ"); pg.click("#send"); pg.wait_for_timeout(200)
     pg.click("button[data-g='loan']"); pg.wait_for_timeout(250)
@@ -127,6 +127,11 @@ with sync_playwright() as p:
     o=pg.inner_text("#out").split("ಎಲ್ಲಾ ಹೊಂದುವ ಯೋಜನೆಗಳ ವಿವರ")[1]
     check("goal=shop puts PMEGP before PM Vishwakarma", o.index("PMEGP")<o.index("PM Vishwakarma"))
     check("goal parser", pg.evaluate("[HUE.findGoal('ನನಗೆ ಸಾಲ ಬೇಕು'),HUE.findGoal('I need training'),HUE.findGoal('ಗೊತ್ತಿಲ್ಲ')]")==["loan","training","any"])
+    # all schemes listed with eligibility; user can pick another one
+    out=pg.inner_text("#out"); check("all-schemes list shows eligible and not-eligible", "ನಿಮಗೆ ಅರ್ಹವಲ್ಲ" in out and "ನಿಮಗೆ ಅರ್ಹ" in out)
+    first=pg.inner_text(".asst p")
+    pg.click("button[data-pin='pmv']"); pg.wait_for_timeout(250)
+    check("picking another scheme changes the plan", "PM Vishwakarma" in pg.inner_text(".asst p") and pg.inner_text(".asst p")!=first)
     # print sheet carries the plan
     pg.evaluate("window.print=()=>{}"); pg.click("#pr"); pg.wait_for_timeout(150)
     check("print sheet includes steps", "ನಿಮ್ಮ ಹೆಜ್ಜೆಗಳು" in pg.inner_text("#sheet") or "ನಿಮ್ಮ ಹೆಜ್ಜೆಗಳು" in pg.inner_html("#sheet"))

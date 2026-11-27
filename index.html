@@ -102,7 +102,8 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 
 /* ---------- text (Kannada first, English second). Kannada strings need native-speaker review. ---------- */
 const TXT={
-kn:{sub:"ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಸರ್ಕಾರಿ ಯೋಜನೆ",install:"ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ",qgoal:"ನಿಮಗೆ ಈಗ ಏನು ಬೇಕು?",
+kn:{sub:"ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಸರ್ಕಾರಿ ಯೋಜನೆ",install:"ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ",allT:"ಎಲ್ಲಾ ಯೋಜನೆಗಳು (ನಿಮ್ಮ ಆಯ್ಕೆ)",elig:"ನಿಮಗೆ ಅರ್ಹ",noelig:"ನಿಮಗೆ ಅರ್ಹವಲ್ಲ",goThis:"ಇದನ್ನೇ ಆರಿಸಿ",pinned:"ನೀವು ಆರಿಸಿದ ಯೋಜನೆ",unpin:"ಶಿಫಾರಸಿಗೆ ಹಿಂತಿರುಗಿ",
+rTrade:"ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಅಲ್ಲ",rAgeMin:"ವಯಸ್ಸು ಕಡಿಮೆ",rAgeMax:"ವಯಸ್ಸಿನ ಮಿತಿ ಮೀರಿದೆ",rCat:"ಸಮುದಾಯ ವರ್ಗಕ್ಕೆ ಮಾತ್ರ",qgoal:"ನಿಮಗೆ ಈಗ ಏನು ಬೇಕು?",
 goals:{loan:"ಸಾಲ",tools:"ಉಪಕರಣ / ಯಂತ್ರ",training:"ತರಬೇತಿ / ಪ್ರಮಾಣಪತ್ರ",welfare:"ಪಿಂಚಣಿ / ಕಲ್ಯಾಣ ನೆರವು",shop:"ಹೊಸ ಅಂಗಡಿ / ಘಟಕ",any:"ಗೊತ್ತಿಲ್ಲ, ಎಲ್ಲಾ ತೋರಿಸಿ"},goal:"ನಿಮ್ಮ ಗುರಿ",
 asst:"ನಿಮ್ಮ ಸಹಾಯಕ",goFor:"ನೀವು ಮೊದಲು ಹೋಗಬೇಕಾದದ್ದು",strong:"ನಿಮ್ಮ ಬಲ (ಸಿದ್ಧವಾಗಿರುವುದು)",lag:"ಇನ್ನೂ ಸರಿಪಡಿಸಬೇಕಾದದ್ದು",plan:"ನಿಮ್ಮ ಹೆಜ್ಜೆಗಳು (ಈ ಕ್ರಮದಲ್ಲಿ)",all:"ಎಲ್ಲಾ ಹೊಂದುವ ಯೋಜನೆಗಳ ವಿವರ",
 ready:"ಸಿದ್ಧತೆ",general:"ಸಾಮಾನ್ಯ ಮಾರ್ಗದರ್ಶನ; ಖಚಿತಪಡಿಸಿ",getit:"ಪಡೆಯಿರಿ",where:"ಎಲ್ಲಿ",next:"ಅದರ ನಂತರ",nolag:"ಈಗ ಯಾವುದೇ ದಾಖಲೆ ಕೊರತೆ ಇಲ್ಲ.",
@@ -134,7 +135,8 @@ bank:"ಬ್ಯಾಂಕ್ ಖಾತೆ",mob:"ಆಧಾರ್‌ಗೆ ಜೋ�
 rejsum:"ಅರ್ಜಿ ತಿರಸ್ಕಾರವಾಯಿತೇ? ಕಾರಣ ತಿಳಿಯಿರಿ ಮತ್ತು ಮನವಿ ಪತ್ರ ಮಾಡಿ",rejq:"ತಿರಸ್ಕಾರದ ಕಾರಣ ಏನು?",
 rejdraft:"ಮನವಿ ಪತ್ರದ ಕರಡು (ಬ್ಯಾಂಕ್ / CSC ಗೆ). ಖಾಲಿ ಜಾಗ ತುಂಬಿ, ಓದಿ ಸರಿಪಡಿಸಿ.",rejnote:"ಇದು ಕರಡು ಮಾತ್ರ. ಬ್ಯಾಂಕ್ ಅಥವಾ ನಿಗಮ ಅರ್ಜಿ ಒಪ್ಪುತ್ತದೆ ಎಂಬ ಖಾತರಿ ಇಲ್ಲ.",copy:"ನಕಲಿಸಿ",
 sheetT:"CSC ಗಾಗಿ ಸಾರಾಂಶ",name:"ಹೆಸರು (ಬೇಕಾದರೆ)",date:"ದಿನಾಂಕ"},
-en:{sub:"Government schemes for your work",install:"Install app",qgoal:"What do you need most right now?",
+en:{sub:"Government schemes for your work",install:"Install app",allT:"All schemes (your choice)",elig:"Eligible for you",noelig:"Not eligible",goThis:"Go for this one",pinned:"The scheme you chose",unpin:"Back to my recommendation",
+rTrade:"Not for your trade",rAgeMin:"Below minimum age",rAgeMax:"Above the age limit",rCat:"For a specific community only",qgoal:"What do you need most right now?",
 goals:{loan:"A loan",tools:"Tools / machines",training:"Training / certificate",welfare:"Pension / welfare help",shop:"A new shop / unit",any:"Not sure, show everything"},goal:"Your goal",
 asst:"Your assistant",goFor:"What to go for first",strong:"What you have going for you",lag:"What to fix first",plan:"Your steps (in this order)",all:"Details of every scheme that fits",
 ready:"Readiness",general:"General guidance; please confirm",getit:"Get",where:"Where",next:"After that",nolag:"No missing documents right now.",
@@ -299,7 +301,7 @@ function yesno(raw){const t=dig(raw);if(NEG.test(t))return false;if(YES.test(t))
 
 /* ---------- state ---------- */
 let L="kn",REC=null,fails=0,voices=[];
-let S={trade:"",yrs:"",age:"",bank:undefined,mob:undefined,ration:undefined,work90:undefined,prevloan:undefined,goal:undefined,cat:0};
+let S={trade:"",yrs:"",age:"",bank:undefined,mob:undefined,ration:undefined,work90:undefined,prevloan:undefined,goal:undefined,pin:undefined,cat:0};
 const CONSTR=["mason","electrician","plumber"],PMVT=["tailor","carpenter","mason"];
 let Q=null;      // current question key or null
 let SHOWN=false; // results visible
@@ -388,7 +390,10 @@ function pick(){const age=+S.age||0,tr=S.trade;
  let m=SC.filter(s=>s.t.includes(tr)&&(!s.min||!age||age>=s.min)&&(!s.max||!age||age<=s.max)&&(!s.cat||s.cat.includes(S.cat)));
  const pr=FIRST[tr]||[];const rank=s=>{const i=pr.indexOf(s.id);return i<0?100+SC.indexOf(s):i};
  const gm=s=>(S.goal&&S.goal!=="any"&&(GOALS[s.id]||[]).includes(S.goal))?0:1000;
- return m.sort((a,b)=>(gm(a)+rank(a))-(gm(b)+rank(b)))}
+ m.sort((a,b)=>(gm(a)+rank(a))-(gm(b)+rank(b)));
+ if(S.pin){const i=m.findIndex(x=>x.id===S.pin);if(i>0)m.unshift(m.splice(i,1)[0])}
+ return m}
+function whyNot(x){const a=+S.age||0;if(!x.t.includes(S.trade))return "rTrade";if(x.min&&a&&a<x.min)return "rAgeMin";if(x.max&&a&&a>x.max)return "rAgeMax";if(x.cat&&!x.cat.includes(S.cat))return "rCat";return null}
 function docLines(s,d){const f={bank:S.bank,mob:S.mob,ration:S.ration,work90:S.work90};
  if(s.need){return {known:true,html:s.need.concat(s.opt||[]).map(k=>`<li class="${f[k]?"y":"n"}">${f[k]?"✓":"✗"} ${d[k]}${(s.opt||[]).includes(k)?" ("+(L==="kn"?"ಇದ್ದರೆ":"if available")+")":""}</li>`).join("")}}
  const lk=(s.likely||[]).map(k=>`<li class="${f[k]?"y":"n"}">${f[k]?"✓":"✗"} ${d[k]} <span class="small">(${d.likely})</span></li>`).join("");
@@ -412,7 +417,9 @@ function show(){SHOWN=true;const d=D(),m=pick();
  const ml=[...miss].map(k=>d[k]);
  h+=`<div class="panel">${ml.length?`<b>${d.missing}:</b> ${ml.join(", ")}`:d.allgood}</div>`;
  h+=`<div class="row"><button class="alt" id="ra">🔊 ${d.readaloud}</button><input type="text" id="sheetname" placeholder="${d.name}"></div><button class="go" id="pr">🖨 ${d.print}</button>`;
+h+=`<h2>${d.allT}</h2>`+SC.map(x=>{const w=whyNot(x),ok=!w;return `<div class="panel" style="opacity:${ok?1:.75}"><b>${x.n}</b> <span class="tag">${ok?"✓ "+d.elig:"✗ "+d.noelig}</span><br>${x[L]}<br><span class="small">${ok?(L==="kn"?x.rk:x.re):d[w]}</span>${ok&&(!m[0]||m[0].id!==x.id)?`<br><button class="alt" data-pin="${x.id}">${d.goThis}</button>`:""}</div>`}).join("")+(S.pin?`<button class="alt" data-pin="">${d.unpin}</button>`:"");
  $("out").innerHTML=h;
+ $("out").querySelectorAll("[data-pin]").forEach(b=>b.onclick=()=>{S.pin=b.dataset.pin||undefined;show();window.scrollTo(0,0)});
  $("pr").onclick=()=>{buildSheet(m);window.print()};
  $("ra").onclick=()=>speak(spokenPlan(m));
  speak(spokenPlan(m),true);
