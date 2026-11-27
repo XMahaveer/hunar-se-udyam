@@ -60,6 +60,11 @@ textarea{width:100%;min-height:150px;border:1px solid var(--line);background:var
 .step{display:flex;gap:10px;margin:10px 0}.step .n{flex:none;width:2em;height:2em;border-radius:50%;background:var(--ink);color:var(--bg);text-align:center;line-height:2em;font-weight:700}
 .step b{display:block}.where{font-size:.88rem;opacity:.92}
 .bar2{height:10px;border-radius:6px;background:var(--line);overflow:hidden;margin:6px 0}.bar2>i{display:block;height:100%;background:var(--ok)}
+#chat{display:flex;flex-direction:column;gap:8px;margin:8px 0}
+.bub{max-width:88%;padding:9px 13px;border-radius:16px;font-size:1rem;line-height:1.4}
+.bub.bot{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px}
+.bub.me{align-self:flex-end;background:var(--ink);color:var(--bg);border-bottom-right-radius:4px}
+.bub.bot::before{content:"🤝 ";}
 #sheet{display:none}
 @media print{
  body>main>*:not(#sheet){display:none!important}
@@ -82,6 +87,7 @@ textarea{width:100%;min-height:150px;border:1px solid var(--line);background:var
 <div class="row"><input type="text" id="txt" autocomplete="off"><button class="alt" id="send"></button></div>
 </section>
 
+<section id="chat" aria-live="polite"></section>
 <section id="qa"></section>
 <section id="prof"></section>
 <section id="out"></section>
@@ -306,14 +312,20 @@ const CONSTR=["mason","electrician","plumber"],PMVT=["tailor","carpenter","mason
 let Q=null;      // current question key or null
 let SHOWN=false; // results visible
 const D=()=>TXT[L];
+let LOGC=[];
+function bub(who,t){if(!t)return;LOGC.push({who,t});const c=document.getElementById("chat");if(c){const e=document.createElement("div");e.className="bub "+who;e.textContent=t;c.appendChild(e)}}
+function ans(label){const qt=document.getElementById("qtext");if(qt)bub("bot",qt.textContent);bub("me",label)}
 
 function loadVoices(){try{voices=speechSynthesis.getVoices()||[]}catch(e){voices=[]}}
 if(window.speechSynthesis){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+function bestVoice(){const lang=L==="kn"?"kn":"en";const c=voices.filter(v=>v.lang.toLowerCase().replace("_","-").startsWith(lang));
+ const score=v=>(/natural|neural/i.test(v.name)?4:0)+(/online/i.test(v.name)?2:0)+(/google/i.test(v.name)?2:0)+(v.localService===false?1:0);
+ return c.sort((a,b)=>score(b)-score(a))[0]||null}
 function hasVoice(){return voices.some(v=>v.lang.toLowerCase().replace("_","-").startsWith(L==="kn"?"kn":"en"))}
 function speak(s,quiet){if(!window.speechSynthesis||!s)return;
  if(L==="kn"&&!hasVoice()){if(!quiet&&!$("alert").querySelector(".nov"))$("alert").insertAdjacentHTML("beforeend",`<div class="note nov">${D().novoice}</div>`);return}
  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(s);u.lang=L==="kn"?"kn-IN":"en-IN";
-  const v=voices.find(v=>v.lang.toLowerCase().replace("_","-").startsWith(L==="kn"?"kn":"en"));if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+  const v=bestVoice();if(v)u.voice=v;u.rate=0.92;speechSynthesis.speak(u)}catch(e){}}
 
 /* ---------- speech recognition ---------- */
 function listen(){
@@ -341,11 +353,11 @@ function sensitive(){$("heard").textContent="";$("alert").innerHTML=`<div class=
 function onSpeech(txt){
  if(hasSensitive(txt)){sensitive();return}
  $("alert").innerHTML="";$("heard").textContent=D().heardp+"“"+txt+"”";
- if(Q&&Q!=="trade"&&Q!=="done"){const a=yesno(txt);if(a!==null){S[Q]=a;SHOWN=false;next();return}}
- if(Q==="trade"){const tr=findTrade(txt);if(tr){S.trade=tr;SHOWN=false;next();return}
+ if(Q&&Q!=="trade"&&Q!=="done"){const a=yesno(txt);if(a!==null){ans(txt);S[Q]=a;SHOWN=false;next();return}}
+ if(Q==="trade"){const tr=findTrade(txt);if(tr){ans(txt);S.trade=tr;SHOWN=false;next();return}
   $("alert").innerHTML=`<div class="msg">${D().notrade}</div>`;return}
- if(Q==="goal"){const g=findGoal(txt);if(g){S.goal=g;SHOWN=false;next();return}}
- const p=parse(txt);let any=false;
+ if(Q==="goal"){const g=findGoal(txt);if(g){ans(txt);S.goal=g;SHOWN=false;next();return}}
+ const p=parse(txt);let any=false;if(Object.keys(p).length){bub("me",txt)}
  for(const k in p){S[k]=p[k];any=true}
  if(!any){$("alert").innerHTML=`<div class="msg">${D().err}</div>`;return}
  SHOWN=false;next()}
@@ -357,7 +369,7 @@ function question(k){Q=k;const d=D();
  else h+=`<div class="opts"><button class="yes" data-a="1">${d.yes}</button><button class="no" data-a="0">${d.no}</button></div>`;
  h+=`<p class="small">${d.speakans}: ${d.mic}</p></div>`;
  $("qa").innerHTML=h;
- $("qa").querySelectorAll("button").forEach(b=>b.onclick=()=>{if(b.dataset.t)S.trade=b.dataset.t;else if(b.dataset.g)S.goal=b.dataset.g;else S[k]=b.dataset.a==="1";SHOWN=false;next()});
+ $("qa").querySelectorAll("button").forEach(b=>b.onclick=()=>{ans(b.textContent);if(b.dataset.t)S.trade=b.dataset.t;else if(b.dataset.g)S.goal=b.dataset.g;else S[k]=b.dataset.a==="1";SHOWN=false;next()});
  speak(t,true)}
 function next(){
  if(!S.trade){question("trade");renderProfile();return}

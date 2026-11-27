@@ -130,6 +130,11 @@ with sync_playwright() as p:
     # trade name variants (carpenter, mason etc.), including Hindi and common spellings
     T=pg.evaluate("['ಬಡಿಗೇರ','badiya','बढ़ई','ನಾನು ಬಡಗಿ','ಗೌಂಡಿ','राजमिस्त्री','electrician','plumber','tailor','Taylor','ಮರಗೆಲಸ'].map(x=>HUE.findTrade(x))")
     check("trade variants recognised", T==["carpenter","carpenter","carpenter","carpenter","mason","mason","electrician","plumber","tailor","tailor","carpenter"], T)
+    # conversation log shows questions and answers as bubbles
+    check("chat bubbles appear", pg.locator("#chat .bub.me").count()>=2 and pg.locator("#chat .bub.bot").count()>=2, pg.locator("#chat .bub").count())
+    # best-voice picker prefers natural/online/google voices
+    bv=pg.evaluate("(()=>{voices=[{name:'Basic',lang:'kn-IN',localService:true},{name:'Microsoft Sapna Online (Natural) - Kannada (India)',lang:'kn-IN',localService:false},{name:'Google ಕನ್ನಡ',lang:'kn-IN',localService:false}];return bestVoice().name})()")
+    check("best Kannada voice chosen", "Natural" in bv, bv)
     # all schemes listed with eligibility; user can pick another one
     out=pg.inner_text("#out"); check("all-schemes list shows eligible and not-eligible", "ನಿಮಗೆ ಅರ್ಹವಲ್ಲ" in out and "ನಿಮಗೆ ಅರ್ಹ" in out)
     first=pg.inner_text(".asst p")
