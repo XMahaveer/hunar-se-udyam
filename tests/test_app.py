@@ -127,6 +127,9 @@ with sync_playwright() as p:
     o=pg.inner_text("#out").split("ಎಲ್ಲಾ ಹೊಂದುವ ಯೋಜನೆಗಳ ವಿವರ")[1]
     check("goal=shop puts PMEGP before PM Vishwakarma", o.index("PMEGP")<o.index("PM Vishwakarma"))
     check("goal parser", pg.evaluate("[HUE.findGoal('ನನಗೆ ಸಾಲ ಬೇಕು'),HUE.findGoal('I need training'),HUE.findGoal('ಗೊತ್ತಿಲ್ಲ')]")==["loan","training","any"])
+    # trade name variants (carpenter, mason etc.), including Hindi and common spellings
+    T=pg.evaluate("['ಬಡಿಗೇರ','badiya','बढ़ई','ನಾನು ಬಡಗಿ','ಗೌಂಡಿ','राजमिस्त्री','electrician','plumber','tailor','Taylor','ಮರಗೆಲಸ'].map(x=>HUE.findTrade(x))")
+    check("trade variants recognised", T==["carpenter","carpenter","carpenter","carpenter","mason","mason","electrician","plumber","tailor","tailor","carpenter"], T)
     # all schemes listed with eligibility; user can pick another one
     out=pg.inner_text("#out"); check("all-schemes list shows eligible and not-eligible", "ನಿಮಗೆ ಅರ್ಹವಲ್ಲ" in out and "ನಿಮಗೆ ಅರ್ಹ" in out)
     first=pg.inner_text(".asst p")

@@ -102,7 +102,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 
 /* ---------- text (Kannada first, English second). Kannada strings need native-speaker review. ---------- */
 const TXT={
-kn:{sub:"ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಸರ್ಕಾರಿ ಯೋಜನೆ",install:"ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ",allT:"ಎಲ್ಲಾ ಯೋಜನೆಗಳು (ನಿಮ್ಮ ಆಯ್ಕೆ)",elig:"ನಿಮಗೆ ಅರ್ಹ",noelig:"ನಿಮಗೆ ಅರ್ಹವಲ್ಲ",goThis:"ಇದನ್ನೇ ಆರಿಸಿ",pinned:"ನೀವು ಆರಿಸಿದ ಯೋಜನೆ",unpin:"ಶಿಫಾರಸಿಗೆ ಹಿಂತಿರುಗಿ",
+kn:{sub:"ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಸರ್ಕಾರಿ ಯೋಜನೆ",install:"ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ",notrade:"ಈ ಕೆಲಸ ನನಗೆ ಅರ್ಥವಾಗಲಿಲ್ಲ. ಈಗ ಈ 5 ಕೆಲಸಗಳಿಗೆ ಮಾತ್ರ ಮಾರ್ಗದರ್ಶನ ಇದೆ: ಟೈಲರ್, ಬಡಗಿ, ಮೇಸ್ತ್ರಿ, ಎಲೆಕ್ಟ್ರಿಷಿಯನ್, ಪ್ಲಂಬರ್. ಕೆಳಗಿನ ಬಟನ್ ಒತ್ತಿ ಅಥವಾ ಪುನಃ ಹೇಳಿ.",allT:"ಎಲ್ಲಾ ಯೋಜನೆಗಳು (ನಿಮ್ಮ ಆಯ್ಕೆ)",elig:"ನಿಮಗೆ ಅರ್ಹ",noelig:"ನಿಮಗೆ ಅರ್ಹವಲ್ಲ",goThis:"ಇದನ್ನೇ ಆರಿಸಿ",pinned:"ನೀವು ಆರಿಸಿದ ಯೋಜನೆ",unpin:"ಶಿಫಾರಸಿಗೆ ಹಿಂತಿರುಗಿ",
 rTrade:"ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಅಲ್ಲ",rAgeMin:"ವಯಸ್ಸು ಕಡಿಮೆ",rAgeMax:"ವಯಸ್ಸಿನ ಮಿತಿ ಮೀರಿದೆ",rCat:"ಸಮುದಾಯ ವರ್ಗಕ್ಕೆ ಮಾತ್ರ",qgoal:"ನಿಮಗೆ ಈಗ ಏನು ಬೇಕು?",
 goals:{loan:"ಸಾಲ",tools:"ಉಪಕರಣ / ಯಂತ್ರ",training:"ತರಬೇತಿ / ಪ್ರಮಾಣಪತ್ರ",welfare:"ಪಿಂಚಣಿ / ಕಲ್ಯಾಣ ನೆರವು",shop:"ಹೊಸ ಅಂಗಡಿ / ಘಟಕ",any:"ಗೊತ್ತಿಲ್ಲ, ಎಲ್ಲಾ ತೋರಿಸಿ"},goal:"ನಿಮ್ಮ ಗುರಿ",
 asst:"ನಿಮ್ಮ ಸಹಾಯಕ",goFor:"ನೀವು ಮೊದಲು ಹೋಗಬೇಕಾದದ್ದು",strong:"ನಿಮ್ಮ ಬಲ (ಸಿದ್ಧವಾಗಿರುವುದು)",lag:"ಇನ್ನೂ ಸರಿಪಡಿಸಬೇಕಾದದ್ದು",plan:"ನಿಮ್ಮ ಹೆಜ್ಜೆಗಳು (ಈ ಕ್ರಮದಲ್ಲಿ)",all:"ಎಲ್ಲಾ ಹೊಂದುವ ಯೋಜನೆಗಳ ವಿವರ",
@@ -135,7 +135,7 @@ bank:"ಬ್ಯಾಂಕ್ ಖಾತೆ",mob:"ಆಧಾರ್‌ಗೆ ಜೋ�
 rejsum:"ಅರ್ಜಿ ತಿರಸ್ಕಾರವಾಯಿತೇ? ಕಾರಣ ತಿಳಿಯಿರಿ ಮತ್ತು ಮನವಿ ಪತ್ರ ಮಾಡಿ",rejq:"ತಿರಸ್ಕಾರದ ಕಾರಣ ಏನು?",
 rejdraft:"ಮನವಿ ಪತ್ರದ ಕರಡು (ಬ್ಯಾಂಕ್ / CSC ಗೆ). ಖಾಲಿ ಜಾಗ ತುಂಬಿ, ಓದಿ ಸರಿಪಡಿಸಿ.",rejnote:"ಇದು ಕರಡು ಮಾತ್ರ. ಬ್ಯಾಂಕ್ ಅಥವಾ ನಿಗಮ ಅರ್ಜಿ ಒಪ್ಪುತ್ತದೆ ಎಂಬ ಖಾತರಿ ಇಲ್ಲ.",copy:"ನಕಲಿಸಿ",
 sheetT:"CSC ಗಾಗಿ ಸಾರಾಂಶ",name:"ಹೆಸರು (ಬೇಕಾದರೆ)",date:"ದಿನಾಂಕ"},
-en:{sub:"Government schemes for your work",install:"Install app",allT:"All schemes (your choice)",elig:"Eligible for you",noelig:"Not eligible",goThis:"Go for this one",pinned:"The scheme you chose",unpin:"Back to my recommendation",
+en:{sub:"Government schemes for your work",install:"Install app",notrade:"I did not catch the trade. Right now I can guide these 5: tailor, carpenter, mason, electrician, plumber. Tap a button below or say it again.",allT:"All schemes (your choice)",elig:"Eligible for you",noelig:"Not eligible",goThis:"Go for this one",pinned:"The scheme you chose",unpin:"Back to my recommendation",
 rTrade:"Not for your trade",rAgeMin:"Below minimum age",rAgeMax:"Above the age limit",rCat:"For a specific community only",qgoal:"What do you need most right now?",
 goals:{loan:"A loan",tools:"Tools / machines",training:"Training / certificate",welfare:"Pension / welfare help",shop:"A new shop / unit",any:"Not sure, show everything"},goal:"Your goal",
 asst:"Your assistant",goFor:"What to go for first",strong:"What you have going for you",lag:"What to fix first",plan:"Your steps (in this order)",all:"Details of every scheme that fits",
@@ -264,11 +264,11 @@ const FIRST={electrician:["kbo","mudra","pmegp"],plumber:["kbo","mudra","pmegp"]
 const KD="೦೧೨೩೪೫೬೭೮೯";
 const dig=s=>s.replace(/[೦-೯]/g,x=>KD.indexOf(x));
 const KW={
-tailor:["tailor","ಟೈಲರ್","ಟೇಲರ್","ಟೈಲರ","ಹೊಲಿ","ದರ್ಜಿ","darzi","silai","stitch"],
-carpenter:["carpenter","ಬಡಗಿ","ಕಾರ್ಪೆಂಟರ್","ಮರದ ಕೆಲಸ","badagi","carpentry"],
-mason:["mason","ಮೇಸ್ತ್ರಿ","ಮೇಸ್ತ್ರೀ","ಮೇಸ್ತ್ರಿ","ಗಾರೆ","mestri","masonry"],
-electrician:["electrician","ಎಲೆಕ್ಟ್ರಿಷಿಯನ್","ಎಲೆಕ್ಟ್ರೀಷಿಯನ್","ಎಲೆಕ್ಟ್ರಿಶಿಯನ್","ಎಲೆಕ್ಟ್ರಿಕ್","ವಿದ್ಯುತ್ ಕೆಲಸ","ವೈರಿಂಗ್","wiring","electrical"],
-plumber:["plumber","plumbing","ಪ್ಲಂಬರ್","ಪ್ಲಂಬಿಂಗ್","ಪ್ಲಂಬರ","ನಲ್ಲಿ ಕೆಲಸ","ಪೈಪ್ ಕೆಲಸ","ಪೈಪ್ ಫಿಟ್ಟಿಂಗ್"]};
+tailor:["tailor","taylor","tailer","ಟೈಲರ್","ಟೈಲರ್","ಟೈಲರ್","ಟೈಲರ","ಟೈಲರ್","ಟೇಲರ್","ಟೇಲರ","ಟೈಲರ್ ಕೆಲಸ","ಸ್ಟಿಚಿಂಗ್","ಸೀರೆ ಹೊಲಿ","दर्जी","सिलाई","टेलर","ಹೊಲಿಗೆ","ಟೇಲರ್","ಟೈಲರ","ಹೊಲಿ","ದರ್ಜಿ","darzi","silai","stitch"],
+carpenter:["carpenter","carpentar","carpenters","badhai","badiga","badigeru","badiya","badiyaa","ಬಡಿಗ","ಬಡಗ","ಬಡಿಗೇರ","ಬಡಿಗೇರ್","ಬಡಿಯ","ಬಡಗಿ","ಕಾರ್ಪೆಂಟರ","ಮರಗೆಲಸ","ಮರದ ಕೆಲಸ","बढ़ई","बढई","कारपेंटर","ಬಡಗಿ","ಕಾರ್ಪೆಂಟರ್","ಮರದ ಕೆಲಸ","badagi","carpentry"],
+mason:["mason","mistri","mistry","maistry","ಮೇಸ್ತ್ರಿ","ಮೇಸ್ತ್ರಿ","ಮೇಸ್ತ್ರಿ","ಮೇಸ್ತ್ರೀ","ಮೇಸ್ತ್ರಿ","ಗೌಂಡಿ","ಕಟ್ಟಡ ಕೆಲಸ","ಕಟ್ಟಡ ಕಾರ್ಮಿಕ","राजमिस्त्री","मिस्त्री","ಮೇಸ್ತ್ರಿ","ಮೇಸ್ತ್ರೀ","ಮೇಸ್ತ್ರಿ","ಗಾರೆ","mestri","masonry"],
+electrician:["electrician","electrition","electric","बिजली","इलेक्ट्रीशियन","ಎಲೆಕ್ಟ್ರಿಷನ್","ಇಲೆಕ್ಟ್ರಿಷಿಯನ್","ಕರೆಂಟ್ ಕೆಲಸ","ಎಲೆಕ್ಟ್ರಿಷಿಯನ್","ಎಲೆಕ್ಟ್ರೀಷಿಯನ್","ಎಲೆಕ್ಟ್ರಿಶಿಯನ್","ಎಲೆಕ್ಟ್ರಿಕ್","ವಿದ್ಯುತ್ ಕೆಲಸ","ವೈರಿಂಗ್","wiring","electrical"],
+plumber:["plumber","plumer","प्लंबर","ಪ್ಲಂಬರ್","ನಲ್ಲಿ ರಿಪೇರಿ","plumbing","ಪ್ಲಂಬರ್","ಪ್ಲಂಬಿಂಗ್","ಪ್ಲಂಬರ","ನಲ್ಲಿ ಕೆಲಸ","ಪೈಪ್ ಕೆಲಸ","ಪೈಪ್ ಫಿಟ್ಟಿಂಗ್"]};
 const NUMW={"ಒಂದು":1,"ಎರಡು":2,"ಮೂರು":3,"ನಾಲ್ಕು":4,"ಐದು":5,"ಆರು":6,"ಏಳು":7,"ಎಂಟು":8,"ಒಂಬತ್ತು":9,"ಹತ್ತು":10,"ಹನ್ನೊಂದು":11,"ಹನ್ನೆರಡು":12,"ಹದಿಮೂರು":13,"ಹದಿನಾಲ್ಕು":14,"ಹದಿನೈದು":15,"ಹದಿನಾರು":16,"ಹದಿನೇಳು":17,"ಹದಿನೆಂಟು":18,"ಹತ್ತೊಂಬತ್ತು":19,"ಇಪ್ಪತ್ತು":20,"ಇಪ್ಪತ್ತೈದು":25,"ಮೂವತ್ತು":30,"ನಲವತ್ತು":40,"one":1,"two":2,"three":3,"four":4,"five":5,"six":6,"seven":7,"eight":8,"nine":9,"ten":10,"twelve":12,"fifteen":15,"twenty":20};
 const VOWSIGN="ಾಿೀುೂೃೆೇೈೊೋೌ";
 // Kannada negation ends in ...ಲ್ಲ (ಇಲ್ಲ, ಜೋಡಿಸಿಲ್ಲ, ಅಲ್ಲ). Not after ಎ (ಎಲ್ಲ = all) and not with a vowel sign (ಇಲ್ಲಿ = here, ಎಲ್ಲಾ = all).
@@ -342,7 +342,8 @@ function onSpeech(txt){
  if(hasSensitive(txt)){sensitive();return}
  $("alert").innerHTML="";$("heard").textContent=D().heardp+"“"+txt+"”";
  if(Q&&Q!=="trade"&&Q!=="done"){const a=yesno(txt);if(a!==null){S[Q]=a;SHOWN=false;next();return}}
- if(Q==="trade"){const tr=findTrade(txt);if(tr){S.trade=tr;SHOWN=false;next();return}}
+ if(Q==="trade"){const tr=findTrade(txt);if(tr){S.trade=tr;SHOWN=false;next();return}
+  $("alert").innerHTML=`<div class="msg">${D().notrade}</div>`;return}
  if(Q==="goal"){const g=findGoal(txt);if(g){S.goal=g;SHOWN=false;next();return}}
  const p=parse(txt);let any=false;
  for(const k in p){S[k]=p[k];any=true}
