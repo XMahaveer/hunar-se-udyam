@@ -47,3 +47,6 @@ Say: "ನಾನು ಟೈಲರ್, ಎಂಟು ವರ್ಷದಿಂದ ಹೊ
 
 ## Tests
 `python tests/test_app.py` runs the browser checks (parsing, voice flow with a mocked microphone, ranking, eligibility rules, privacy guard, print layout, rejection helper, installable-app manifest, offline mode). Needs Playwright and Chrome; edit the Chrome path at the top of the script if yours differs.
+
+
+Docker proof and how to verify: see [DOCKER_PROOF.md](DOCKER_PROOF.md).
