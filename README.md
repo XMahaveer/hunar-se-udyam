@@ -4,6 +4,12 @@ A Kannada-first voice guide for skilled workers in Karnataka. A tailor, carpente
 
 Built for the Scaler x Wispr Flow "India Runs on Voice" hackathon, Round 2. **This extends my Round 1 idea.**
 
+## Run with Docker (one command)
+```
+docker compose up
+```
+Then open http://localhost:8080 (localhost allows the microphone). No other steps, no keys, no database. Live version: https://xmahaveer.github.io/hunar-se-udyam/
+
 ## Install it as an app (Android)
 Open the live link in Chrome on your phone, tap **Install app** (or the browser menu, then *Add to Home screen*). It gets a home-screen icon, opens full screen like an app, and works offline after the first visit (speech recognition itself still needs a connection in Chrome).
 
