@@ -29,6 +29,16 @@ with sync_playwright() as p:
     pg.on("pageerror",lambda e:errs.append(str(e)))
     pg.on("console",lambda m: errs.append(m.text) if (m.type=="error" and "404" not in m.text) else None)
     pg.add_init_script(MOCK)
+    AUTO=[True]
+    _click=pg.click
+    def _wc(sel,*a,**k):
+        r=_click(sel,*a,**k)
+        if AUTO[0]:
+            pg.wait_for_timeout(200)
+            pg.evaluate("(()=>{let n=0;while(n++<4&&(Q==='woman'||Q==='cat'||Q==='age')){if(Q==='woman')S.woman=false;else if(Q==='cat'){S.cat=0;S.catA=true;S.catUnk=true}else S.ageA=true;SHOWN=false;next()}})()")
+            pg.wait_for_timeout(150)
+        return r
+    pg.click=_wc
     pg.goto(APP)
     # --- parser unit tests ---
     P=lambda s: pg.evaluate("s=>HUE.parse(s)",s)
@@ -63,6 +73,7 @@ with sync_playwright() as p:
     check("yes/no", Y("ಹೌದು") is True and Y("ಇಲ್ಲ") is False and Y("yes") is True and Y("no") is False and Y("ಇಲ್ಲಿ") is None)
 
     # --- full voice flow: tailor, follow-up questions ---
+    AUTO[0]=False
     pg.evaluate("window.__say='ನಾನು ಟೈಲರ್, ಎಂಟು ವರ್ಷದಿಂದ ಹೊಲಿಯುತ್ತಿದ್ದೇನೆ, ಬ್ಯಾಂಕ್ ಖಾತೆ ಇದೆ'")
     pg.click("#mic"); pg.wait_for_timeout(300)
     q=pg.inner_text("#qtext")
@@ -74,8 +85,15 @@ with sync_playwright() as p:
     q=pg.inner_text("#qtext"); check("asks ration next", "ಪಡಿತರ" in q, q)
     pg.evaluate("window.__say='ಇಲ್ಲ'"); pg.click("#mic"); pg.wait_for_timeout(300)
     q=pg.inner_text("#qtext"); check("asks 5-year prior loan question (PMV trade)", "5 ವರ್ಷ" in q, q)
-    pg.evaluate("window.__say='ಇಲ್ಲ'"); pg.click("#mic"); pg.wait_for_timeout(400)
+    pg.evaluate("window.__say='ಇಲ್ಲ'"); pg.click("#mic"); pg.wait_for_timeout(300)
+    q=pg.inner_text("#qtext"); check("asks woman question", "ಮಹಿಳೆ" in q, q)
+    pg.evaluate("window.__say='ಇಲ್ಲ'"); pg.click("#mic"); pg.wait_for_timeout(300)
+    q=pg.inner_text("#qtext"); check("asks community question", "ಸಮುದಾಯ" in q, q)
+    pg.evaluate("window.__say='ನಾನು ಹೇಳುವುದಿಲ್ಲ'"); pg.click("#mic"); pg.wait_for_timeout(300)
+    q=pg.inner_text("#qtext"); check("asks age question", "ವಯಸ್ಸು" in q, q)
+    pg.evaluate("window.__say='ಮೂವತ್ತು ವರ್ಷ'"); pg.click("#mic"); pg.wait_for_timeout(400)
     out=pg.inner_text("#out")
+    AUTO[0]=True
     check("results shown", "PM Vishwakarma" in out and "PM MUDRA" in out, out[:200])
     check("PMV ranked first", out.index("PM Vishwakarma")<out.index("PM MUDRA"))
     check("ration shown as missing optional", "✗ ಪಡಿತರ ಚೀಟಿ" in out)

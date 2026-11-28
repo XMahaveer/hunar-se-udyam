@@ -3,13 +3,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hunar se Udyam | ಹುನರ್ ಸೇ ಉದ್ಯಮ</title>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#1f2a6b">
+<meta name="theme-color" content="#0f2a6b">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="description" content="Kannada-first voice guide: which government schemes fit a skilled worker in Karnataka, which documents are missing, and a one-page summary for the CSC.">
 <style>
-:root{--bg:#f4f6fb;--fg:#161a33;--card:#fff;--ink:#1f2a6b;--gold:#e0a100;--ok:#1b7a3d;--bad:#b3261e;--line:#cfd5e6;--soft:#e9edf8}
+:root{--bg:#f3f5fa;--fg:#14203f;--card:#fff;--ink:#14337a;--gold:#d4a63a;--ok:#1b7a3d;--bad:#b3261e;--line:#cfd5e6;--soft:#e9edf8}
 @media(prefers-color-scheme:dark){:root{--bg:#10142b;--fg:#eef0fa;--card:#1a1f40;--ink:#9fb0ff;--gold:#f2b705;--ok:#6fd39a;--bad:#ff8f86;--line:#34407a;--soft:#232a55}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.55 "Noto Sans Kannada","Nirmala UI","Tunga",system-ui,sans-serif}
@@ -65,6 +65,19 @@ textarea{width:100%;min-height:150px;border:1px solid var(--line);background:var
 .bub.bot{align-self:flex-start;background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px}
 .bub.me{align-self:flex-end;background:var(--ink);color:var(--bg);border-bottom-right-radius:4px}
 .bub.bot::before{content:"🤝 ";}
+
+.top{margin:-14px -16px 12px;padding:14px 16px 16px;background:linear-gradient(135deg,#0f2a6b,#1f4fa3);color:#fff;border-radius:0 0 22px 22px;box-shadow:0 4px 14px rgba(15,42,107,.25)}
+.brand{display:flex;align-items:center;gap:12px}.brand img{width:46px;height:auto;flex:none}
+.top h1{color:#fff;margin:0;font-size:1.4rem;line-height:1.2}.top .sub{color:#e8c766;font-size:.92rem}
+.top .lang{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35);color:#fff}
+#stage{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px 12px 14px;margin:8px 0;box-shadow:0 2px 10px rgba(20,51,122,.08)}
+.mic{background:radial-gradient(circle at 35% 30%,#f2d27a,#d4a63a 60%,#b98a22);box-shadow:0 0 0 10px color-mix(in srgb,var(--gold) 22%,transparent),0 6px 16px rgba(185,138,34,.45)}
+.panel{border-radius:16px;box-shadow:0 1px 6px rgba(20,51,122,.07)}
+.q{border:2px solid var(--gold)}
+.opts button:hover,.opts button:focus-visible{background:var(--soft)}
+.tag{background:var(--soft);border-color:transparent}
+.credit{display:flex;align-items:center;justify-content:center;gap:8px;margin:22px 0 4px;font-size:.85rem;opacity:.85}.credit img{width:24px}
+.skip{border:0;background:none;color:var(--ink);text-decoration:underline;min-height:44px;font-size:.95rem}
 #sheet{display:none}
 @media print{
  body>main>*:not(#sheet){display:none!important}
@@ -76,7 +89,7 @@ textarea{width:100%;min-height:150px;border:1px solid var(--line);background:var
  .y,.n{color:#000}
 }
 </style></head><body><main>
-<div class="bar"><div><h1>Hunar se Udyam</h1><p class="sub" id="sub"></p></div><div class="row" style="justify-content:flex-end"><button class="lang" id="install" hidden></button><button class="lang" id="lang"></button></div></div>
+<div class="top"><div class="bar"><div class="brand"><img src="xbl-mark.png" alt="Xenith Brand Labs" width="46" height="43"><div><h1>Hunar se Udyam</h1><p class="sub" id="sub"></p></div><div class="row" style="justify-content:flex-end"><button class="lang" id="install" hidden></button><button class="lang" id="lang"></button></div></div></div></div>
 
 <section id="stage">
 <p class="ask" id="ask"></p>
@@ -97,6 +110,7 @@ textarea{width:100%;min-height:150px;border:1px solid var(--line);background:var
 </section>
 <p class="small" id="foot"></p>
 <p class="small" id="priv"></p>
+<div class="credit"><img src="xbl-mark.png" alt=""><span>Built by Mahaveer R. Savanur, Xenith Brand Labs (xenithbrandlabs.com)</span></div>
 <details class="panel"><summary>Voice check (for testers)</summary><div id="diag" class="small"></div><button class="alt" id="diagbtn">Run voice check</button></details>
 
 <section id="sheet"></section>
@@ -117,7 +131,7 @@ agelimit:"ವಯಸ್ಸಿನ ಮಿತಿಯಿಂದ ಅರ್ಹವಲ್�
 eg:"ಉದಾಹರಣೆ: “ನಾನು ಟೈಲರ್, ಎಂಟು ವರ್ಷದಿಂದ ಹೊಲಿಯುತ್ತಿದ್ದೇನೆ, ಬ್ಯಾಂಕ್ ಖಾತೆ ಇದೆ”",
 mic:"ಮಾತನಾಡಿ",lis:"ಕೇಳುತ್ತಿದ್ದೇನೆ… ನಿಲ್ಲಿಸಲು ಒತ್ತಿ",send:"ಕಳುಹಿಸಿ",ph:"ಅಥವಾ ಇಲ್ಲಿ ಬರೆಯಿರಿ",heardp:"ನಾನು ಕೇಳಿದ್ದು: ",
 yes:"ಹೌದು",no:"ಇಲ್ಲ",speakans:"ಮಾತಿನಲ್ಲಿ ಉತ್ತರಿಸಿ",
-qtrade:"ನಿಮ್ಮ ಕೆಲಸ ಯಾವುದು?",qbank:"ನಿಮ್ಮ ಬಳಿ ಬ್ಯಾಂಕ್ ಖಾತೆ ಇದೆಯೇ?",qmob:"ನಿಮ್ಮ ಆಧಾರ್‌ಗೆ ಮೊಬೈಲ್ ನಂಬರ್ ಜೋಡಿಸಲಾಗಿದೆಯೇ?",qration:"ನಿಮ್ಮ ಬಳಿ ಪಡಿತರ ಚೀಟಿ ಇದೆಯೇ?",qwork90:"ಕಳೆದ 12 ತಿಂಗಳಲ್ಲಿ ಕನಿಷ್ಠ 90 ದಿನ ಕಟ್ಟಡ ಕೆಲಸ ಮಾಡಿದ ಪುರಾವೆ (ಪ್ರಮಾಣಪತ್ರ, ವೇತನ ಚೀಟಿ ಅಥವಾ ಹಾಜರಾತಿ ಪಟ್ಟಿ) ಇದೆಯೇ?",qprevloan:"ಕಳೆದ 5 ವರ್ಷಗಳಲ್ಲಿ ಸರ್ಕಾರಿ ಸ್ವಯಂ ಉದ್ಯೋಗ ಸಾಲ (ಮುದ್ರಾ, PMEGP ಮುಂತಾದವು) ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?",work90:"90 ದಿನ ಕೆಲಸದ ಪುರಾವೆ",prevloan:"ಕಳೆದ 5 ವರ್ಷದಲ್ಲಿ ಸರ್ಕಾರಿ ಸಾಲ",prevwarn:"ಕಳೆದ 5 ವರ್ಷಗಳಲ್ಲಿ ಇಂತಹ ಸಾಲ ತೆಗೆದುಕೊಂಡಿದ್ದರೆ PM ವಿಶ್ವಕರ್ಮಕ್ಕೆ ಅರ್ಹತೆ ಇಲ್ಲದಿರಬಹುದು. CSC ಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.",
+qtrade:"ನಿಮ್ಮ ಕೆಲಸ ಯಾವುದು?",qwoman:"ನೀವು ಮಹಿಳೆಯೇ?",qcat:"ನಿಮ್ಮ ಸಮುದಾಯ ಯಾವುದು? (ಹೇಳದಿದ್ದರೂ ಆಗುತ್ತದೆ)",qage:"ನಿಮ್ಮ ವಯಸ್ಸು ಎಷ್ಟು?",skip:"ಬಿಟ್ಟುಬಿಡಿ",ok:"ಸರಿ",catpriv:"ಈ ಉತ್ತರ ಈ ಫೋನ್‌ನಲ್ಲೇ ಇರುತ್ತದೆ.",qbank:"ನಿಮ್ಮ ಬಳಿ ಬ್ಯಾಂಕ್ ಖಾತೆ ಇದೆಯೇ?",qmob:"ನಿಮ್ಮ ಆಧಾರ್‌ಗೆ ಮೊಬೈಲ್ ನಂಬರ್ ಜೋಡಿಸಲಾಗಿದೆಯೇ?",qration:"ನಿಮ್ಮ ಬಳಿ ಪಡಿತರ ಚೀಟಿ ಇದೆಯೇ?",qwork90:"ಕಳೆದ 12 ತಿಂಗಳಲ್ಲಿ ಕನಿಷ್ಠ 90 ದಿನ ಕಟ್ಟಡ ಕೆಲಸ ಮಾಡಿದ ಪುರಾವೆ (ಪ್ರಮಾಣಪತ್ರ, ವೇತನ ಚೀಟಿ ಅಥವಾ ಹಾಜರಾತಿ ಪಟ್ಟಿ) ಇದೆಯೇ?",qprevloan:"ಕಳೆದ 5 ವರ್ಷಗಳಲ್ಲಿ ಸರ್ಕಾರಿ ಸ್ವಯಂ ಉದ್ಯೋಗ ಸಾಲ (ಮುದ್ರಾ, PMEGP ಮುಂತಾದವು) ತೆಗೆದುಕೊಂಡಿದ್ದೀರಾ?",work90:"90 ದಿನ ಕೆಲಸದ ಪುರಾವೆ",prevloan:"ಕಳೆದ 5 ವರ್ಷದಲ್ಲಿ ಸರ್ಕಾರಿ ಸಾಲ",prevwarn:"ಕಳೆದ 5 ವರ್ಷಗಳಲ್ಲಿ ಇಂತಹ ಸಾಲ ತೆಗೆದುಕೊಂಡಿದ್ದರೆ PM ವಿಶ್ವಕರ್ಮಕ್ಕೆ ಅರ್ಹತೆ ಇಲ್ಲದಿರಬಹುದು. CSC ಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.",
 hd1:"ನಾನು ಅರ್ಥಮಾಡಿಕೊಂಡದ್ದು",edit:"ಸರಿಪಡಿಸಿ",l1:"ಕೆಲಸ",l2:"ಅನುಭವ (ವರ್ಷ)",l3:"ವಯಸ್ಸು",l4:"ಬ್ಯಾಂಕ್ ಖಾತೆ",l5:"ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿದ ಮೊಬೈಲ್",l6:"ಪಡಿತರ ಚೀಟಿ",l7:"ಸಮುದಾಯ (ಬೇಕಾದರೆ ಮಾತ್ರ, ಉಳಿಸುವುದಿಲ್ಲ)",
 cats:["ಹೇಳುವುದಿಲ್ಲ","SC/ST","OBC","ಅಲ್ಪಸಂಖ್ಯಾತ"],go:"ಯೋಜನೆಗಳನ್ನು ಹುಡುಕಿ",
 exp:"ಅನುಭವ",age:"ವಯಸ್ಸು",yrs:"ವರ್ಷ",
@@ -150,7 +164,7 @@ agelimit:"Schemes closed to you by age limit",nopmvlag:"Your trade is not on the
 eg:"Example: “I am a tailor, 8 years of experience, I have a bank account”",
 mic:"Speak",lis:"Listening… tap to stop",send:"Send",ph:"or type here",heardp:"I heard: ",
 yes:"Yes",no:"No",speakans:"Answer by voice",
-qtrade:"What is your trade?",qbank:"Do you have a bank account?",qmob:"Is a mobile number linked to your Aadhaar?",qration:"Do you have a ration card?",qwork90:"Do you have proof of at least 90 days of construction work in the last 12 months (certificate, pay slip or muster roll)?",qprevloan:"In the last 5 years, did you take a government self-employment loan (Mudra, PMEGP etc.)?",work90:"Proof of 90 days' work",prevloan:"Government loan in last 5 years",prevwarn:"If you took such a loan in the last 5 years, you may not be eligible for PM Vishwakarma. Please confirm at the CSC.",
+qtrade:"What is your trade?",qwoman:"Are you a woman?",qcat:"Which community do you belong to? (you can skip)",qage:"How old are you?",skip:"Skip",ok:"OK",catpriv:"This answer stays on this phone.",qbank:"Do you have a bank account?",qmob:"Is a mobile number linked to your Aadhaar?",qration:"Do you have a ration card?",qwork90:"Do you have proof of at least 90 days of construction work in the last 12 months (certificate, pay slip or muster roll)?",qprevloan:"In the last 5 years, did you take a government self-employment loan (Mudra, PMEGP etc.)?",work90:"Proof of 90 days' work",prevloan:"Government loan in last 5 years",prevwarn:"If you took such a loan in the last 5 years, you may not be eligible for PM Vishwakarma. Please confirm at the CSC.",
 hd1:"What I understood",edit:"Correct",l1:"Trade",l2:"Years of experience",l3:"Age",l4:"Bank account",l5:"Aadhaar-linked mobile",l6:"Ration card",l7:"Community (only if you want; not stored)",
 cats:["Prefer not to say","SC/ST","OBC","Minority"],go:"Find schemes",
 exp:"Experience",age:"Age",yrs:"yrs",
@@ -475,11 +489,12 @@ function parse(raw){const t=dig(raw);const o={};
  Object.assign(o,findDocs(t));return o}
 const GOALKW={loan:["ಸಾಲ","loan","ಲೋನ್"],tools:["ಉಪಕರಣ","tool","ಟೂಲ್","ಕಿಟ್","kit","ಯಂತ್ರ","ಮಷೀನ್","machine"],training:["ತರಬೇತಿ","training","ಪ್ರಮಾಣಪತ್ರ","certificate","skill"],welfare:["ಪಿಂಚಣಿ","pension","ವೈದ್ಯಕೀಯ","ಕಲ್ಯಾಣ","welfare","ವಿಮೆ","insurance"],shop:["ಅಂಗಡಿ","shop","ಹೊಸ ಉದ್ಯಮ","ಘಟಕ","business","startup"],any:["ಗೊತ್ತಿಲ್ಲ","ಎಲ್ಲಾ","everything","not sure","any"]};
 function findGoal(raw){const l=raw.toLowerCase();let best=null,at=1e9;for(const k in GOALKW)for(const w of GOALKW[k]){const i=l.indexOf(w.toLowerCase());if(i>=0&&i<at){at=i;best=k}}return best}
+function numIn(raw){const t=dig(raw);const m=t.match(/\d{1,2}/);if(m)return +m[0];for(const w of Object.keys(NUMW).sort((a,b)=>b.length-a.length))if(t.includes(w))return NUMW[w];return 0}
 function yesno(raw){const t=dig(raw);if(NEG.test(t))return false;if(YES.test(t))return true;return null}
 
 /* ---------- state ---------- */
 let L="kn",REC=null,fails=0,voices=[];
-let S={trade:"",yrs:"",age:"",bank:undefined,mob:undefined,ration:undefined,work90:undefined,prevloan:undefined,goal:undefined,pin:undefined,woman:undefined,cat:0};
+let S={trade:"",yrs:"",age:"",bank:undefined,mob:undefined,ration:undefined,work90:undefined,prevloan:undefined,goal:undefined,pin:undefined,woman:undefined,cat:0,catA:false,catUnk:false,ageA:false};
 const CONSTR=["mason","electrician","plumber"],PMVT=["tailor","carpenter","mason"];
 let Q=null;      // current question key or null
 let SHOWN=false; // results visible
@@ -526,29 +541,39 @@ function sensitive(){$("heard").textContent="";$("alert").innerHTML=`<div class=
 function onSpeech(txt){
  if(hasSensitive(txt)){sensitive();return}
  $("alert").innerHTML="";$("heard").textContent=D().heardp+"“"+txt+"”";
- if(Q&&Q!=="trade"&&Q!=="done"){const a=yesno(txt);if(a!==null){ans(txt);S[Q]=a;SHOWN=false;next();return}}
+ if(Q&&Q!=="trade"&&Q!=="done"&&Q!=="goal"&&Q!=="cat"&&Q!=="age"){const a=yesno(txt);if(a!==null){ans(txt);S[Q]=a;SHOWN=false;next();return}}
  if(Q==="trade"){const tr=findTrade(txt);if(tr){ans(txt);S.trade=tr;SHOWN=false;next();return}
   $("alert").innerHTML=`<div class="msg">${D().notrade}</div>`;return}
+ if(Q==="cat"){const c=/ಎಸ್\.?ಸಿ|ಎಸ್\.?ಟಿ|ದಲಿತ|ಪರಿಶಿಷ್ಟ|\bsc\b|\bst\b/i.test(txt)?1:/ಒಬಿಸಿ|ಹಿಂದುಳಿದ|\bobc\b|backward/i.test(txt)?2:/ಅಲ್ಪಸಂಖ್ಯಾತ|ಮುಸ್ಲಿಂ|ಕ್ರಿಶ್ಚಿಯನ್|ಜೈನ|minority|muslim|christian|jain|sikh/i.test(txt)?3:/ಹೇಳು|ಬಿಡಿ|ಇಲ್ಲ|skip|none|no/i.test(txt)?0:null;
+  if(c!==null){ans(txt);S.cat=c;S.catA=true;S.catUnk=c===0;SHOWN=false;next();return}}
+ if(Q==="age"){const a=findAge(dig(txt))||numIn(txt);if(a>=14&&a<=80){ans(txt);S.age=a;S.ageA=true;SHOWN=false;next();return}if(/ಬಿಡಿ|skip/i.test(txt)){ans(txt);S.ageA=true;SHOWN=false;next();return}}
  if(Q==="goal"){const g=findGoal(txt);if(g){ans(txt);S.goal=g;SHOWN=false;next();return}}
  const p=parse(txt);let any=false;if(Object.keys(p).length){bub("me",txt)}
  for(const k in p){S[k]=p[k];any=true}
  if(!any){$("alert").innerHTML=`<div class="msg">${D().err}</div>`;return}
  SHOWN=false;next()}
 function question(k){Q=k;const d=D();
- const t=k==="trade"?d.qtrade:k==="goal"?d.qgoal:d["q"+k];
+ const t=k==="trade"?d.qtrade:k==="goal"?d.qgoal:d["q"+k];const SK=`<button class="skip" data-skip="1">${d.skip}</button>`;
  let h=`<div class="panel q"><p class="qt" id="qtext">${t}</p>`;
  if(k==="trade")h+=`<div class="opts">${ALL.map(x=>`<button data-t="${x}">${d.tr[x]}</button>`).join("")}</div>`;
  else if(k==="goal")h+=`<div class="opts">${Object.keys(d.goals).map(x=>`<button data-g="${x}">${d.goals[x]}</button>`).join("")}</div>`;
+ else if(k==="cat")h+=`<div class="opts">${[1,2,3,0].map(i=>`<button data-c="${i}">${d.cats[i]}</button>`).join("")}</div><p class="small">${d.catpriv}</p>`;
+ else if(k==="age")h+=`<div class="row"><input type="number" id="ageq" min="14" max="80" inputmode="numeric"><button class="alt" id="ageok">${d.ok}</button>${SK}</div>`;
+ else if(k==="woman")h+=`<div class="opts"><button class="yes" data-a="1">${d.yes}</button><button class="no" data-a="0">${d.no}</button></div>`;
  else h+=`<div class="opts"><button class="yes" data-a="1">${d.yes}</button><button class="no" data-a="0">${d.no}</button></div>`;
  h+=`<p class="small">${d.speakans}: ${d.mic}</p></div>`;
  $("qa").innerHTML=h;
- $("qa").querySelectorAll("button").forEach(b=>b.onclick=()=>{ans(b.textContent);if(b.dataset.t)S.trade=b.dataset.t;else if(b.dataset.g)S.goal=b.dataset.g;else S[k]=b.dataset.a==="1";SHOWN=false;next()});
+ if(k==="age"){$("ageok").onclick=()=>{const v=+$("ageq").value;if(v>=14&&v<=80){ans(String(v));S.age=v;S.ageA=true;SHOWN=false;next()}};$("qa").querySelector(".skip").onclick=()=>{ans(d.skip);S.ageA=true;SHOWN=false;next()}}
+ else $("qa").querySelectorAll("button").forEach(b=>b.onclick=()=>{ans(b.textContent);if(b.dataset.t)S.trade=b.dataset.t;else if(b.dataset.g)S.goal=b.dataset.g;else if(b.dataset.c!==undefined){S.cat=+b.dataset.c;S.catA=true;S.catUnk=S.cat===0}else S[k]=b.dataset.a==="1";SHOWN=false;next()});
  speak(t,true)}
 function next(){
  if(!S.trade){question("trade");renderProfile();return}
  if(S.goal===undefined){question("goal");renderProfile();return}
  const ks=["bank","mob","ration"].concat(CONSTR.includes(S.trade)?["work90"]:[],PMVT.includes(S.trade)?["prevloan"]:[]);
  for(const k of ks)if(S[k]===undefined){question(k);renderProfile();return}
+ if(S.woman===undefined){question("woman");renderProfile();return}
+ if(!S.catA){question("cat");renderProfile();return}
+ if(!S.ageA&&S.age===""){question("age");renderProfile();return}
  Q="done";$("qa").innerHTML="";renderProfile();show()}
 
 /* ---------- rendering ---------- */
