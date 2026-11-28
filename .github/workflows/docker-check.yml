@@ -1,0 +1,17 @@
+name: docker-compose-check
+on: [push, workflow_dispatch]
+jobs:
+  up:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: docker compose up (no extra steps)
+        run: docker compose up -d --build --wait --wait-timeout 90
+      - name: App answers
+        run: |
+          curl -fsS http://localhost:8088/ | grep -q "Hunar se Udyam"
+          curl -fsS http://localhost:8088/manifest.webmanifest | grep -q "Hunar"
+          curl -fsS -o /dev/null http://localhost:8088/sw.js
+          curl -fsSI http://localhost:8088/ | grep -i "content-type: text/html"
+      - run: docker compose logs
+        if: always()
