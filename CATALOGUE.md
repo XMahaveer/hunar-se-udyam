@@ -16,3 +16,8 @@ Checked 27 Nov 2026 against government sources (PIB, Ministry sites, Karnataka c
 Not covered yet: Udyam registration, Stand-Up India, PM SVANidhi, Udyogini (women), SC/ST corporation scheme details, KSFC.
 
 Decisions about the data are in the planning repo's DECISIONS.md (D-017, D-020, D-021).
+
+## Added 2026-11-28
+- **Udyam Registration** (verification: partial). Official portal: https://udyamregistration.gov.in/UdyamRegistration.aspx. Portal confirms an Aadhaar number is required. "Free" and "no document upload" come from secondary guides, so the card tells workers to use only the official portal.
+- **Stand-Up India** (verification: official). myScheme and PIB: loans of Rs 10 lakh to Rs 1 crore for SC/ST and/or women borrowers aged 18+, new (greenfield) enterprises only. The app checks the SC/ST category only; it does not ask gender, so women are told to ask the bank.
+- **Udyogini (KSWDC)**: researched, NOT added. Published sources disagree on income ceiling, age limit and subsidy rate (for example age 18 to 55 in one source, 18 to 45 in another). Needs confirmation at the KSWDC district office and a gender question in the app.

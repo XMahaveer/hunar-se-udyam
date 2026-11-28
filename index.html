@@ -236,8 +236,23 @@ const SC=[
  rk:"ವಯಸ್ಸು 18–35.",re:"Age 18–35.",
  wk:"ಕೌಶಲ್ಯ ಹೆಚ್ಚಿಸಲು ಉಚಿತ ತರಬೇತಿ.",we:"Free training to upgrade your skill.",
  ap:"ಕೌಶಲ್ಯ ಕರ್ನಾಟಕ (SDEL ಇಲಾಖೆ)",ae:"Kaushalya Karnataka (SDEL department)",s:["https://bangalorerural.nic.in/?p=32807"]}
+,
+{id:"udyam",c:1,n:"Udyam Registration",t:ALL,need:null,likely:["mob"],v:"partial",d:"2026-11-28",
+ kn:"ಉಚಿತ ಆನ್‌ಲೈನ್ ಉದ್ಯಮ ನೋಂದಣಿ (MSME ಮಾನ್ಯತೆ). ಆಧಾರ್ ಸಂಖ್ಯೆ ಬೇಕು; ಬ್ಯಾಂಕ್ ಸಾಲ ಮತ್ತು ಇತರ ಯೋಜನೆಗಳಿಗೆ ಉಪಯೋಗ",
+ en:"Free online business registration (MSME recognition). Aadhaar number needed; helps with bank loans and other schemes",
+ rk:"ಅಧಿಕೃತ ಪೋರ್ಟಲ್ udyamregistration.gov.in ನಲ್ಲಿ ಮಾತ್ರ ಉಚಿತ. ಹಣ ಕೇಳುವ ಏಜೆಂಟರನ್ನು ನಂಬಬೇಡಿ.",re:"Free only on the official portal udyamregistration.gov.in. Do not pay agents who ask for money.",
+ wk:"ನಿಮ್ಮದೇ ಕೆಲಸ ನಡೆಸುವವರಿಗೆ ಉಪಯುಕ್ತ ದಾಖಲೆ; ಸಾಲ ಅರ್ಜಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ.",we:"A useful record for anyone running their own work; helps loan applications.",
+ ap:"udyamregistration.gov.in ಅಥವಾ ಹತ್ತಿರದ CSC",ae:"udyamregistration.gov.in or the nearest CSC",
+ s:["https://udyamregistration.gov.in/UdyamRegistration.aspx"]},
+{id:"standup",c:1,n:"Stand-Up India",t:ALL,min:18,cat:[1],need:null,likely:["bank"],v:"official",d:"2026-11-28",
+ kn:"ಹೊಸ ಉದ್ಯಮ ಆರಂಭಿಸಲು SC/ST ಅಥವಾ ಮಹಿಳಾ ಉದ್ಯಮಿಗೆ ಬ್ಯಾಂಕ್ ಸಾಲ ₹10 ಲಕ್ಷದಿಂದ ₹1 ಕೋಟಿ",
+ en:"Bank loan of ₹10 lakh to ₹1 crore for an SC/ST or woman entrepreneur starting a new enterprise",
+ rk:"ಹೊಸ ಉದ್ಯಮಕ್ಕೆ ಮಾತ್ರ (ಮೊದಲ ಬಾರಿ). 18 ವರ್ಷ ಮೇಲ್ಪಟ್ಟವರು. ಈ ಆ್ಯಪ್ SC/ST ವರ್ಗವನ್ನು ಮಾತ್ರ ಪರಿಶೀಲಿಸುತ್ತದೆ; ಮಹಿಳೆಯರೂ ಅರ್ಹರು, ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಕೇಳಿ.",re:"New enterprise only (first-time venture). Age 18 or more. This app checks only the SC/ST category; women are also eligible, so ask the bank.",
+ wk:"ದೊಡ್ಡ ಹೊಸ ಉದ್ಯಮಕ್ಕೆ ಸಾಲ ಬೇಕಾದರೆ ಮಾತ್ರ; ಸಣ್ಣ ಸಾಲಕ್ಕೆ ಮುದ್ರಾ ಅಥವಾ PM ವಿಶ್ವಕರ್ಮ ಸೂಕ್ತ.",we:"Only if you need a large loan for a new enterprise; Mudra or PM Vishwakarma suit smaller loans.",
+ ap:"ಬ್ಯಾಂಕ್ ಶಾಖೆ, ಅಥವಾ standupmitra.in ಪೋರ್ಟಲ್",ae:"A bank branch, or the standupmitra.in portal",
+ s:["https://myscheme.gov.in/schemes/sui","https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc20224535601.pdf"]}
 ];
-const GOALS={pmv:["tools","loan","training"],kbo:["welfare","tools"],mudra:["loan","shop"],pmegp:["shop","loan"],kmdcse:["loan","shop"],shrama:["loan"],corpask:["loan","shop"],rpl:["training"],cmkky:["training"]};
+const GOALS={udyam:["shop","loan"],standup:["loan","shop"],pmv:["tools","loan","training"],kbo:["welfare","tools"],mudra:["loan","shop"],pmegp:["shop","loan"],kmdcse:["loan","shop"],shrama:["loan"],corpask:["loan","shop"],rpl:["training"],cmkky:["training"]};
 /* How to get a missing document, and from where. General guidance (not scheme rules): always flagged "confirm". */
 const DOCHELP={
 bank:{kn:"ಯಾವುದೇ ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿಯಲ್ಲಿ ಉಳಿತಾಯ ಖಾತೆ ತೆರೆಯಿರಿ (ಜನ್ ಧನ್ ಖಾತೆ ಕೇಳಿ). ಆಧಾರ್ ಮತ್ತು ಫೋಟೋ ತನ್ನಿ. ಖಾತೆಯನ್ನು ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿ.",en:"Open a savings account at any bank branch or post office (ask for a Jan Dhan account). Take your Aadhaar and a photo. Link the account to your Aadhaar.",wk:"ಬ್ಯಾಂಕ್ ಶಾಖೆ / ಅಂಚೆ ಕಚೇರಿ",we:"Bank branch / post office"},
@@ -246,6 +261,10 @@ ration:{kn:"ಆಹಾರ ಇಲಾಖೆಯ ಪಡಿತರ ಚೀಟಿಗೆ �
 work90:{kn:"ನಿಮ್ಮ ಗುತ್ತಿಗೆದಾರ ಅಥವಾ ಮಾಲೀಕರಿಂದ ಉದ್ಯೋಗ ಪ್ರಮಾಣಪತ್ರ (ನಮೂನೆ V) ಕೇಳಿ. ವೇತನ ಚೀಟಿ ಅಥವಾ ಹಾಜರಾತಿ ಪಟ್ಟಿಯ ನಕಲು ಇಟ್ಟುಕೊಳ್ಳಿ. ಕನಿಷ್ಠ 90 ದಿನ ಬೇಕು.",en:"Ask your contractor or employer for an employment certificate (Form V). Keep copies of pay slips or the muster roll. At least 90 days are needed.",wk:"ನಿಮ್ಮ ಗುತ್ತಿಗೆದಾರ / ಮಾಲೀಕ",we:"Your contractor / employer"}};
 /* Steps once you go for a scheme (only from the verified sources in CATALOGUE.md). */
 const STEPS={
+udyam:{kn:["ಆಧಾರ್ ಜೋಡಿಸಿದ ಮೊಬೈಲ್ ಹತ್ತಿರ ಇಟ್ಟುಕೊಳ್ಳಿ; OTP ಬರುತ್ತದೆ (ಇದನ್ನು ಬೇರೆಯವರಿಗೆ ಹೇಳಬೇಡಿ).","udyamregistration.gov.in ನಲ್ಲಿ ಹೊಸ ನೋಂದಣಿ ಆರಿಸಿ ಅಥವಾ CSC ಗೆ ಹೋಗಿ. ನೋಂದಣಿ ಉಚಿತ.","ಸಿಕ್ಕ ಉದ್ಯಮ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಬ್ಯಾಂಕ್ ಸಾಲ ಅರ್ಜಿಗೆ ಜೋಡಿಸಿ."],
+ en:["Keep your Aadhaar-linked mobile with you; an OTP will come (never tell it to anyone else).","Choose new registration on udyamregistration.gov.in, or go to a CSC. Registration is free.","Attach the certificate you get to your bank loan application."]},
+standup:{kn:["ಹೊಸ ಉದ್ಯಮದ ಸರಳ ಯೋಜನಾ ವರದಿ ತಯಾರಿಸಿ: ಏನು ಮಾಡುತ್ತೀರಿ, ಎಷ್ಟು ವೆಚ್ಚ.","ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆಯಲ್ಲಿ ಅಥವಾ standupmitra.in ನಲ್ಲಿ ಅರ್ಜಿ ಹಾಕಿ.","ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಬ್ಯಾಂಕ್ ಕೇಳುವ ಇತರ ದಾಖಲೆಗಳನ್ನು ಕೇಳಿ ತಿಳಿದುಕೊಳ್ಳಿ."],
+ en:["Prepare a simple project report for the new enterprise: what you will do and the cost.","Apply at your bank branch or on standupmitra.in.","Ask the bank for the full document list, including your caste certificate."]},
 pmv:{kn:["ಹತ್ತಿರದ CSC ಗೆ ಹೋಗಿ. ಆಧಾರ್ (ಬೆರಳಚ್ಚು) ಮತ್ತು ಬ್ಯಾಂಕ್ ವಿವರ ಕೊಡಿ. ನೋಂದಣಿ ಉಚಿತ.","ಪರಿಶೀಲನೆಯ ಸ್ಥಿತಿ SMS ಮೂಲಕ ಬರುತ್ತದೆ.","ಮೂಲ ತರಬೇತಿ ಮುಗಿಸಿ (5–7 ದಿನ, ದಿನಕ್ಕೆ ₹500).","₹15,000 ಉಪಕರಣ ಇ-ವೋಚರ್‌ನಲ್ಲಿ ಉಪಕರಣ ಖರೀದಿಸಿ.","ತರಬೇತಿ ನಂತರ ₹1 ಲಕ್ಷ ಸಾಲ (ಶೇ.5). ಸರಿಯಾಗಿ ಮರುಪಾವತಿಸಿದರೆ ₹2 ಲಕ್ಷ."],
  en:["Go to the nearest CSC. Give your Aadhaar (fingerprint) and bank details. Registration is free.","Verification status comes by SMS.","Finish the basic training (5–7 days, ₹500 a day).","Buy tools with the ₹15,000 toolkit e-voucher.","After training, the ₹1 lakh loan (5%). Repay it properly to unlock ₹2 lakh."]},
 kbo:{kn:["ಗುತ್ತಿಗೆದಾರ/ಮಾಲೀಕರಿಂದ ಉದ್ಯೋಗ ಪ್ರಮಾಣಪತ್ರ (ನಮೂನೆ V) ಮತ್ತು 90 ದಿನದ ವೇತನ ಚೀಟಿ ಅಥವಾ ಹಾಜರಾತಿ ಪಟ್ಟಿ ಸಿದ್ಧಪಡಿಸಿ.","ಮಂಡಳಿಯಲ್ಲಿ ನೋಂದಣಿ ಮಾಡಿಸಿ (ಸೇವಾ ಸಿಂಧು ಅಥವಾ ಕಾರ್ಮಿಕ ಇಲಾಖೆ ಕಚೇರಿ).","ನೋಂದಣಿ ನಂತರ ಪಿಂಚಣಿ, ವೈದ್ಯಕೀಯ ನೆರವು ಮತ್ತು ಉಪಕರಣ ಕಿಟ್ ಬಗ್ಗೆ ಮಂಡಳಿಯಲ್ಲಿ ಕೇಳಿ."],
