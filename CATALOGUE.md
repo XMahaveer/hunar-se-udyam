@@ -21,3 +21,11 @@ Decisions about the data are in the planning repo's DECISIONS.md (D-017, D-020, 
 - **Udyam Registration** (verification: partial). Official portal: https://udyamregistration.gov.in/UdyamRegistration.aspx. Portal confirms an Aadhaar number is required. "Free" and "no document upload" come from secondary guides, so the card tells workers to use only the official portal.
 - **Stand-Up India** (verification: official). myScheme and PIB: loans of Rs 10 lakh to Rs 1 crore for SC/ST and/or women borrowers aged 18+, new (greenfield) enterprises only. The app checks the SC/ST category only; it does not ask gender, so women are told to ask the bank.
 - **Udyogini (KSWDC)**: researched, NOT added. Published sources disagree on income ceiling, age limit and subsidy rate (for example age 18 to 55 in one source, 18 to 45 in another). Needs confirmation at the KSWDC district office and a gender question in the app.
+
+## Added 2026-11-28 (broad sweep: central, Karnataka state, non-government)
+Verification: official = confirmed on a government page; partial = only secondary sources or figures differ between sources; none = existence confirmed, rules not checked (card says ask the office).
+- Central: e-Shram (official), PM-SYM (official), Atal Pension (official), PMSBY/PMJJBY (official), PM-JAY / Arogya Karnataka (partial, eligibility depends on household records), CGTMSE (partial, ceiling changing, ask bank), PMKVY 4.0 (partial, availability to confirm), NAPS (partial).
+- Karnataka: Unorganised Workers Social Security Board (none, sector-wise schemes), Ambedkar Corporation (partial), Devaraj Urs Corporation (partial), Panchavrutthi for Vishwakarma artisans (partial, carpenter only), KSFC interest subsidy (partial), Udyogini (partial, sources disagree on age, income, subsidy), GTTC free training for SC/ST (partial), KMDC community training (partial).
+- Non-government / semi-government: RUDSETI (trust, partial), RSETI (bank-run, MoRD funded, official), Jan Shikshan Sansthan (NGO-run, partial, not in every district).
+- Not added: KVIB/KVIC loans (PMEGP already covers), Prerana and leather-artisan schemes (not relevant to the five trades), minority-only Shrama Shakthi already present as shrama.
+- Rule: every card shows source links and "ask the office" where rules are unverified. Amounts quoted only where a source states them.

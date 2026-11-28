@@ -109,7 +109,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
 /* ---------- text (Kannada first, English second). Kannada strings need native-speaker review. ---------- */
 const TXT={
 kn:{sub:"ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಸರ್ಕಾರಿ ಯೋಜನೆ",install:"ಆ್ಯಪ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ",notrade:"ಈ ಕೆಲಸ ನನಗೆ ಅರ್ಥವಾಗಲಿಲ್ಲ. ಈಗ ಈ 5 ಕೆಲಸಗಳಿಗೆ ಮಾತ್ರ ಮಾರ್ಗದರ್ಶನ ಇದೆ: ಟೈಲರ್, ಬಡಗಿ, ಮೇಸ್ತ್ರಿ, ಎಲೆಕ್ಟ್ರಿಷಿಯನ್, ಪ್ಲಂಬರ್. ಕೆಳಗಿನ ಬಟನ್ ಒತ್ತಿ ಅಥವಾ ಪುನಃ ಹೇಳಿ.",allT:"ಎಲ್ಲಾ ಯೋಜನೆಗಳು (ನಿಮ್ಮ ಆಯ್ಕೆ)",elig:"ನಿಮಗೆ ಅರ್ಹ",noelig:"ನಿಮಗೆ ಅರ್ಹವಲ್ಲ",goThis:"ಇದನ್ನೇ ಆರಿಸಿ",pinned:"ನೀವು ಆರಿಸಿದ ಯೋಜನೆ",unpin:"ಶಿಫಾರಸಿಗೆ ಹಿಂತಿರುಗಿ",
-rTrade:"ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಅಲ್ಲ",rAgeMin:"ವಯಸ್ಸು ಕಡಿಮೆ",rAgeMax:"ವಯಸ್ಸಿನ ಮಿತಿ ಮೀರಿದೆ",rCat:"ಸಮುದಾಯ ವರ್ಗಕ್ಕೆ ಮಾತ್ರ",qgoal:"ನಿಮಗೆ ಈಗ ಏನು ಬೇಕು?",
+rTrade:"ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಅಲ್ಲ",rAgeMin:"ವಯಸ್ಸು ಕಡಿಮೆ",rAgeMax:"ವಯಸ್ಸಿನ ಮಿತಿ ಮೀರಿದೆ",rCat:"ಸಮುದಾಯ ವರ್ಗಕ್ಕೆ ಮಾತ್ರ",rWomen:"ಮಹಿಳೆಯರಿಗೆ ಮಾತ್ರ",womanL:"ನಾನು ಮಹಿಳೆ",qgoal:"ನಿಮಗೆ ಈಗ ಏನು ಬೇಕು?",
 goals:{loan:"ಸಾಲ",tools:"ಉಪಕರಣ / ಯಂತ್ರ",training:"ತರಬೇತಿ / ಪ್ರಮಾಣಪತ್ರ",welfare:"ಪಿಂಚಣಿ / ಕಲ್ಯಾಣ ನೆರವು",shop:"ಹೊಸ ಅಂಗಡಿ / ಘಟಕ",any:"ಗೊತ್ತಿಲ್ಲ, ಎಲ್ಲಾ ತೋರಿಸಿ"},goal:"ನಿಮ್ಮ ಗುರಿ",
 asst:"ನಿಮ್ಮ ಸಹಾಯಕ",goFor:"ನೀವು ಮೊದಲು ಹೋಗಬೇಕಾದದ್ದು",strong:"ನಿಮ್ಮ ಬಲ (ಸಿದ್ಧವಾಗಿರುವುದು)",lag:"ಇನ್ನೂ ಸರಿಪಡಿಸಬೇಕಾದದ್ದು",plan:"ನಿಮ್ಮ ಹೆಜ್ಜೆಗಳು (ಈ ಕ್ರಮದಲ್ಲಿ)",all:"ಎಲ್ಲಾ ಹೊಂದುವ ಯೋಜನೆಗಳ ವಿವರ",
 ready:"ಸಿದ್ಧತೆ",general:"ಸಾಮಾನ್ಯ ಮಾರ್ಗದರ್ಶನ; ಖಚಿತಪಡಿಸಿ",getit:"ಪಡೆಯಿರಿ",where:"ಎಲ್ಲಿ",next:"ಅದರ ನಂತರ",nolag:"ಈಗ ಯಾವುದೇ ದಾಖಲೆ ಕೊರತೆ ಇಲ್ಲ.",
@@ -142,7 +142,7 @@ rejsum:"ಅರ್ಜಿ ತಿರಸ್ಕಾರವಾಯಿತೇ? ಕಾರಣ
 rejdraft:"ಮನವಿ ಪತ್ರದ ಕರಡು (ಬ್ಯಾಂಕ್ / CSC ಗೆ). ಖಾಲಿ ಜಾಗ ತುಂಬಿ, ಓದಿ ಸರಿಪಡಿಸಿ.",rejnote:"ಇದು ಕರಡು ಮಾತ್ರ. ಬ್ಯಾಂಕ್ ಅಥವಾ ನಿಗಮ ಅರ್ಜಿ ಒಪ್ಪುತ್ತದೆ ಎಂಬ ಖಾತರಿ ಇಲ್ಲ.",copy:"ನಕಲಿಸಿ",
 sheetT:"CSC ಗಾಗಿ ಸಾರಾಂಶ",name:"ಹೆಸರು (ಬೇಕಾದರೆ)",date:"ದಿನಾಂಕ"},
 en:{sub:"Government schemes for your work",install:"Install app",notrade:"I did not catch the trade. Right now I can guide these 5: tailor, carpenter, mason, electrician, plumber. Tap a button below or say it again.",allT:"All schemes (your choice)",elig:"Eligible for you",noelig:"Not eligible",goThis:"Go for this one",pinned:"The scheme you chose",unpin:"Back to my recommendation",
-rTrade:"Not for your trade",rAgeMin:"Below minimum age",rAgeMax:"Above the age limit",rCat:"For a specific community only",qgoal:"What do you need most right now?",
+rTrade:"Not for your trade",rAgeMin:"Below minimum age",rAgeMax:"Above the age limit",rCat:"For a specific community only",rWomen:"For women only",womanL:"I am a woman",qgoal:"What do you need most right now?",
 goals:{loan:"A loan",tools:"Tools / machines",training:"Training / certificate",welfare:"Pension / welfare help",shop:"A new shop / unit",any:"Not sure, show everything"},goal:"Your goal",
 asst:"Your assistant",goFor:"What to go for first",strong:"What you have going for you",lag:"What to fix first",plan:"Your steps (in this order)",all:"Details of every scheme that fits",
 ready:"Readiness",general:"General guidance; please confirm",getit:"Get",where:"Where",next:"After that",nolag:"No missing documents right now.",
@@ -244,15 +244,129 @@ const SC=[
  wk:"ನಿಮ್ಮದೇ ಕೆಲಸ ನಡೆಸುವವರಿಗೆ ಉಪಯುಕ್ತ ದಾಖಲೆ; ಸಾಲ ಅರ್ಜಿಗೆ ಸಹಾಯ ಮಾಡುತ್ತದೆ.",we:"A useful record for anyone running their own work; helps loan applications.",
  ap:"udyamregistration.gov.in ಅಥವಾ ಹತ್ತಿರದ CSC",ae:"udyamregistration.gov.in or the nearest CSC",
  s:["https://udyamregistration.gov.in/UdyamRegistration.aspx"]},
-{id:"standup",c:1,n:"Stand-Up India",t:ALL,min:18,cat:[1],need:null,likely:["bank"],v:"official",d:"2026-11-28",
+{id:"standup",c:1,n:"Stand-Up India",t:ALL,min:18,cat:[1],femOr:1,need:null,likely:["bank"],v:"official",d:"2026-11-28",
  kn:"ಹೊಸ ಉದ್ಯಮ ಆರಂಭಿಸಲು SC/ST ಅಥವಾ ಮಹಿಳಾ ಉದ್ಯಮಿಗೆ ಬ್ಯಾಂಕ್ ಸಾಲ ₹10 ಲಕ್ಷದಿಂದ ₹1 ಕೋಟಿ",
  en:"Bank loan of ₹10 lakh to ₹1 crore for an SC/ST or woman entrepreneur starting a new enterprise",
- rk:"ಹೊಸ ಉದ್ಯಮಕ್ಕೆ ಮಾತ್ರ (ಮೊದಲ ಬಾರಿ). 18 ವರ್ಷ ಮೇಲ್ಪಟ್ಟವರು. ಈ ಆ್ಯಪ್ SC/ST ವರ್ಗವನ್ನು ಮಾತ್ರ ಪರಿಶೀಲಿಸುತ್ತದೆ; ಮಹಿಳೆಯರೂ ಅರ್ಹರು, ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಕೇಳಿ.",re:"New enterprise only (first-time venture). Age 18 or more. This app checks only the SC/ST category; women are also eligible, so ask the bank.",
+ rk:"ಹೊಸ ಉದ್ಯಮಕ್ಕೆ ಮಾತ್ರ (ಮೊದಲ ಬಾರಿ). 18 ವರ್ಷ ಮೇಲ್ಪಟ್ಟವರು. SC/ST ಅಥವಾ ಮಹಿಳೆಯರಿಗೆ.",re:"New enterprise only (first-time venture). Age 18 or more. For SC/ST applicants or women.",
  wk:"ದೊಡ್ಡ ಹೊಸ ಉದ್ಯಮಕ್ಕೆ ಸಾಲ ಬೇಕಾದರೆ ಮಾತ್ರ; ಸಣ್ಣ ಸಾಲಕ್ಕೆ ಮುದ್ರಾ ಅಥವಾ PM ವಿಶ್ವಕರ್ಮ ಸೂಕ್ತ.",we:"Only if you need a large loan for a new enterprise; Mudra or PM Vishwakarma suit smaller loans.",
  ap:"ಬ್ಯಾಂಕ್ ಶಾಖೆ, ಅಥವಾ standupmitra.in ಪೋರ್ಟಲ್",ae:"A bank branch, or the standupmitra.in portal",
- s:["https://myscheme.gov.in/schemes/sui","https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc20224535601.pdf"]}
+ s:["https://myscheme.gov.in/schemes/sui","https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/apr/doc20224535601.pdf"]},
+{id:"eshram",c:1,n:"e-Shram registration (accident insurance)",t:ALL,min:16,max:59,need:["mob", "bank"],v:"official",d:"2026-11-28",
+ kn:"ಅಸಂಘಟಿತ ಕಾರ್ಮಿಕರ ಉಚಿತ ನೋಂದಣಿ. ನೋಂದಾಯಿತರಿಗೆ ಅಪಘಾತ ವಿಮೆ: ಮರಣ ಅಥವಾ ಪೂರ್ಣ ಅಂಗವೈಕಲ್ಯಕ್ಕೆ ₹2 ಲಕ್ಷ, ಭಾಗಶಃ ಅಂಗವೈಕಲ್ಯಕ್ಕೆ ₹1 ಲಕ್ಷ",en:"Free registration for unorganised workers. Registered workers get accident insurance: ₹2 lakh for death or permanent disability, ₹1 lakh for partial disability",
+ rk:"16 ರಿಂದ 59 ವರ್ಷ, ಅಸಂಘಟಿತ ವಲಯದ ಕೆಲಸಗಾರರು. EPFO, ESIC ಅಥವಾ NPS ಸದಸ್ಯರಲ್ಲದವರು. ಆಧಾರ್, ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿದ ಮೊಬೈಲ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆ ಬೇಕು.",re:"Age 16 to 59, working in the unorganised sector, not a member of EPFO, ESIC or NPS. Needs Aadhaar, an Aadhaar-linked mobile and a bank account.",
+ wk:"ಎಲ್ಲರಿಗೂ ಮೊದಲು ಮಾಡಬಹುದಾದ ಸುಲಭ ಹೆಜ್ಜೆ; ಇತರ ಕಲ್ಯಾಣ ಯೋಜನೆಗಳಿಗೆ ದಾರಿ.",we:"An easy first step for everyone; opens the way to other welfare schemes.",
+ ap:"eshram.gov.in, ಹತ್ತಿರದ CSC ಅಥವಾ UMANG ಆ್ಯಪ್",ae:"eshram.gov.in, the nearest CSC or the UMANG app",
+ s:["https://labour.gov.in/sites/default/files/pib2086193.pdf", "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/aug/doc_9692_20260825_14270901.pdf"]},
+{id:"pmsym",c:1,n:"PM Shram Yogi Maan-dhan (pension)",t:ALL,min:18,max:40,need:["bank"],v:"official",d:"2026-11-28",
+ kn:"60 ವರ್ಷದ ನಂತರ ತಿಂಗಳಿಗೆ ಕನಿಷ್ಠ ₹3,000 ಪಿಂಚಣಿ. ನೀವು ತಿಂಗಳಿಗೆ ಸ್ವಲ್ಪ ಕಟ್ಟಬೇಕು, ಸರ್ಕಾರ ಅಷ್ಟೇ ಹಾಕುತ್ತದೆ",en:"A minimum pension of ₹3,000 a month after age 60. You pay a small monthly amount and the government matches it",
+ rk:"ಸೇರುವ ವಯಸ್ಸು 18 ರಿಂದ 40. ತಿಂಗಳ ಆದಾಯ ₹15,000 ಅಥವಾ ಕಡಿಮೆ. EPF, NPS, ESIC ಸದಸ್ಯರಲ್ಲ, ಆದಾಯ ತೆರಿಗೆ ಕಟ್ಟುವವರಲ್ಲ.",re:"Joining age 18 to 40. Monthly income ₹15,000 or less. Not a member of EPF, NPS or ESIC and not an income tax payer.",
+ wk:"ವೃದ್ಧಾಪ್ಯಕ್ಕೆ ಭದ್ರತೆ. ಚಿಕ್ಕ ವಯಸ್ಸಿನಲ್ಲಿ ಸೇರಿದರೆ ಕಂತು ಕಡಿಮೆ.",we:"Old-age security. The earlier you join, the smaller the instalment.",
+ ap:"ಹತ್ತಿರದ CSC",ae:"The nearest CSC",
+ s:["https://labour.gov.in/pm-sym", "https://labour.gov.in/brief-pm-sym"]},
+{id:"apy",c:1,n:"Atal Pension Yojana",t:ALL,min:18,max:40,need:["bank"],v:"official",d:"2026-11-28",
+ kn:"60 ವರ್ಷದ ನಂತರ ತಿಂಗಳಿಗೆ ₹1,000 ರಿಂದ ₹5,000 ಖಾತರಿ ಪಿಂಚಣಿ (ನೀವು ಆರಿಸಿದ ಮೊತ್ತ ಮತ್ತು ಕಂತಿನ ಪ್ರಕಾರ)",en:"A guaranteed pension of ₹1,000 to ₹5,000 a month after age 60, depending on the amount you choose and your contribution",
+ rk:"ಸೇರುವ ವಯಸ್ಸು 18 ರಿಂದ 40. ಉಳಿತಾಯ ಖಾತೆ ಬೇಕು. 1 ಅಕ್ಟೋಬರ್ 2022 ರಿಂದ ಆದಾಯ ತೆರಿಗೆ ಕಟ್ಟುವವರು ಸೇರುವಂತಿಲ್ಲ.",re:"Joining age 18 to 40. A savings bank account is needed. From 1 October 2022, income tax payers cannot join.",
+ wk:"PM-SYM ಗೆ ಅರ್ಹರಲ್ಲದವರಿಗೆ (ಆದಾಯ ಹೆಚ್ಚು) ಪರ್ಯಾಯ ಪಿಂಚಣಿ.",we:"An alternative pension if you do not qualify for PM-SYM.",
+ ap:"ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",ae:"Your bank or post office",
+ s:["https://pfrda.org.in/web/pfrda/schemes/atal-pension-yojana-apy", "https://financialservices.gov.in/atal-pension-yojana-apy"]},
+{id:"jansuraksha",c:1,n:"PM Suraksha Bima and PM Jeevan Jyoti Bima",t:ALL,min:18,max:70,need:["bank"],v:"official",d:"2026-11-28",
+ kn:"ಬಹಳ ಕಡಿಮೆ ವಾರ್ಷಿಕ ಕಂತಿನ ವಿಮೆ: ಅಪಘಾತಕ್ಕೆ ₹2 ಲಕ್ಷ (PMSBY) ಮತ್ತು ಯಾವುದೇ ಕಾರಣದ ಮರಣಕ್ಕೆ ₹2 ಲಕ್ಷ (PMJJBY)",en:"Very low yearly premium insurance: ₹2 lakh for accidents (PMSBY) and ₹2 lakh for death from any cause (PMJJBY)",
+ rk:"PMSBY: 18 ರಿಂದ 70 ವರ್ಷ. PMJJBY: 18 ರಿಂದ 50 ವರ್ಷ. ಉಳಿತಾಯ ಖಾತೆ ಬೇಕು; ಕಂತು ಖಾತೆಯಿಂದ ತಾನೇ ಕಡಿತ. ಪ್ರಸ್ತುತ ಕಂತಿನ ಮೊತ್ತವನ್ನು ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಕೇಳಿ.",re:"PMSBY: age 18 to 70. PMJJBY: age 18 to 50. A savings account is needed; the premium is auto-debited. Ask your bank for the current premium.",
+ wk:"ಕುಟುಂಬಕ್ಕೆ ರಕ್ಷಣೆ. ಬ್ಯಾಂಕ್ ಖಾತೆ ಇದ್ದರೆ ಒಂದೇ ಫಾರ್ಮ್‌ನಲ್ಲಿ ಸೇರಬಹುದು.",we:"Protection for your family. With a bank account you can join with one form.",
+ ap:"ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿ",ae:"Your bank branch or post office",
+ s:["https://financialservices.gov.in/pmjjby", "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2022/may/doc202251154901.pdf", "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/may/doc202359196601.pdf"]},
+{id:"pmjay",c:1,n:"Ayushman Bharat PM-JAY / Arogya Karnataka",t:ALL,need:null,v:"partial",d:"2026-11-28",
+ kn:"ಅರ್ಹ ಕುಟುಂಬಕ್ಕೆ ವರ್ಷಕ್ಕೆ ₹5 ಲಕ್ಷದವರೆಗೆ ನಗದುರಹಿತ ಆಸ್ಪತ್ರೆ ಚಿಕಿತ್ಸೆ. ಕರ್ನಾಟಕದಲ್ಲಿ ಇದು ಆರೋಗ್ಯ ಕರ್ನಾಟಕದೊಂದಿಗೆ ಸೇರಿದೆ",en:"Cashless hospital treatment up to ₹5 lakh a year for an eligible family. In Karnataka it is combined with Arogya Karnataka",
+ rk:"ಅರ್ಹತೆ ಸರ್ಕಾರದ ಮನೆ ಪಟ್ಟಿಯ ಮೇಲೆ ಅವಲಂಬಿತ; ನಿಮ್ಮ ಕುಟುಂಬ ಅರ್ಹವೇ ಎಂದು CSC ಅಥವಾ ಆಸ್ಪತ್ರೆಯ ಆರೋಗ್ಯ ಮಿತ್ರದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ.",re:"Eligibility depends on government household records; check at a CSC or the Arogya Mitra desk of an empanelled hospital whether your family qualifies.",
+ wk:"ಆಸ್ಪತ್ರೆ ವೆಚ್ಚ ಒಂದು ದೊಡ್ಡ ಅಪಾಯ; ಇದು ಅದರಿಂದ ರಕ್ಷಣೆ.",we:"Hospital bills are a major risk; this protects against them.",
+ ap:"ಹತ್ತಿರದ CSC ಅಥವಾ ಪಟ್ಟಿಯಲ್ಲಿರುವ ಆಸ್ಪತ್ರೆ",ae:"The nearest CSC or an empanelled hospital",
+ s:["https://rsdebate.nic.in/bitstream/123456789/758850/1/PQ_267_11022025_U894_p344_p346.pdf", "https://www.policybazaar.com/health-insurance/govt-scheme/ayushman-bharat-yojana/karnataka/"]},
+{id:"cgtmse",c:1,n:"CGTMSE (loan guarantee, no collateral)",t:ALL,need:null,likely:["bank"],v:"partial",d:"2026-11-28",
+ kn:"ಬ್ಯಾಂಕ್ ಸಾಲಕ್ಕೆ ಜಾಮೀನು ಅಥವಾ ಆಸ್ತಿ ಅಡಮಾನ ಬೇಡ; ಸರ್ಕಾರ-ಸಂಬಂಧಿತ ಗ್ಯಾರಂಟಿ ನಿಧಿ ಬ್ಯಾಂಕಿಗೆ ರಕ್ಷಣೆ ನೀಡುತ್ತದೆ",en:"A bank loan without collateral or a third-party guarantor; a government-backed guarantee fund protects the bank",
+ rk:"ಇದನ್ನು ನೀವು ನೇರವಾಗಿ ಅರ್ಜಿ ಹಾಕುವುದಿಲ್ಲ. ಸಾಲ ಕೇಳುವಾಗ ‘ಈ ಸಾಲ CGTMSE ಅಡಿ ಬರುತ್ತದೆಯೇ’ ಎಂದು ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಕೇಳಿ. ಗರಿಷ್ಠ ಮಿತಿ ಬದಲಾಗುತ್ತಿದೆ; ಬ್ಯಾಂಕ್ ಈಗಿನ ಮಿತಿ ಹೇಳುತ್ತದೆ.",re:"You do not apply to it directly. When asking for a loan, ask the bank 'is this loan covered under CGTMSE?'. The limit has been changing; the bank will tell you the current one.",
+ wk:"ಆಸ್ತಿ ಇಲ್ಲದ ಕೆಲಸಗಾರರಿಗೆ ಬ್ಯಾಂಕ್ ಸಾಲ ಸಿಗುವ ಅವಕಾಶ ಹೆಚ್ಚಿಸುತ್ತದೆ.",we:"Raises your chance of a bank loan if you have no property to pledge.",
+ ap:"ನಿಮ್ಮ ಬ್ಯಾಂಕ್ (ಸಾಲ ಕೇಳುವಾಗ)",ae:"Your bank (when asking for a loan)",
+ s:["https://dcmsme.gov.in/CLCS_TUS_Scheme/Credit_Guarantee_Scheme/Scheme_Guidelines.aspx"]},
+{id:"pmkvy",c:1,n:"PMKVY 4.0 (free skill training)",t:ALL,min:15,max:45,need:null,v:"partial",d:"2026-11-28",
+ kn:"ಉಚಿತ ಅಲ್ಪಾವಧಿ ಕೌಶಲ್ಯ ತರಬೇತಿ, ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಪ್ರಮಾಣಪತ್ರ",en:"Free short-term skill training, assessment and certificate",
+ rk:"ಆಧಾರ್ ಬೇಕು. ವಯಸ್ಸು ಸುಮಾರು 15 ರಿಂದ 45 (ಕೋರ್ಸ್ ಪ್ರಕಾರ ಬದಲಾಗುತ್ತದೆ). ಈ ಯೋಜನೆಯ ಕಾಲಾವಧಿ ಮತ್ತು ಲಭ್ಯತೆಯನ್ನು ತರಬೇತಿ ಕೇಂದ್ರದಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.",re:"Aadhaar needed. Age roughly 15 to 45 (varies by course). Confirm the scheme's running period and availability at the training centre.",
+ wk:"ಅನುಭವ ಇಲ್ಲದವರಿಗೆ ಮೊದಲಿನಿಂದ ಕಲಿಯಲು; ಅನುಭವ ಇದ್ದರೆ RPL ಉತ್ತಮ.",we:"For learning from scratch; if you already have experience, RPL fits better.",
+ ap:"Skill India Digital ಪೋರ್ಟಲ್ ಅಥವಾ ಹತ್ತಿರದ ತರಬೇತಿ ಕೇಂದ್ರ",ae:"The Skill India Digital portal or a nearby training centre",
+ s:["https://nsdcindia.org/products/pradhan-mantri-kaushal-vikas-yojana", "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2291102", "https://www.nielit.gov.in/hi/node/19508"]},
+{id:"naps",c:1,n:"Apprenticeship (NAPS)",t:ALL,need:null,v:"partial",d:"2026-11-28",
+ kn:"ಮಾಲೀಕರ ಬಳಿ ಕೆಲಸ ಮಾಡುತ್ತಾ ಕಲಿಯಿರಿ; ಸರ್ಕಾರ ಮಾಲೀಕರಿಗೆ ಸ್ಟೈಪೆಂಡ್‌ನ ಒಂದು ಭಾಗ ನೀಡುತ್ತದೆ (25%, ತಿಂಗಳಿಗೆ ₹1,500 ವರೆಗೆ)",en:"Learn on the job with an employer; the government repays part of the stipend to the employer (25%, up to ₹1,500 a month)",
+ rk:"apprenticeshipindia.gov.in ನಲ್ಲಿ ನೋಂದಣಿ. ಸ್ಟೈಪೆಂಡ್ ಸಹಾಯ ನೋಂದಣಿಯ ಸಮಯದ ವಯಸ್ಸಿನ ಮಿತಿಗೆ ಒಳಪಡಬಹುದು; ನಿಯಮ ಖಚಿತಪಡಿಸಿ.",re:"Register on apprenticeshipindia.gov.in. Stipend support may depend on an age limit at registration; confirm the rule.",
+ wk:"ಹೊಸದಾಗಿ ಕೆಲಸ ಕಲಿಯುವವರಿಗೆ ಅನುಭವ ಮತ್ತು ಆದಾಯ ಎರಡೂ ಸಿಗುತ್ತದೆ.",we:"Gives experience and income together to people learning a trade.",
+ ap:"apprenticeshipindia.gov.in",ae:"apprenticeshipindia.gov.in",
+ s:["https://msde.gov.in/schemes-initiatives/apprenticeship-training/naps", "https://myscheme.gov.in/schemes/naps", "https://dsde.uk.gov.in/?p=6696"]},
+{id:"kuwssb",c:0,n:"Karnataka Unorganised Workers Social Security Board",t:ALL,need:null,v:"none",d:"2026-11-28",
+ kn:"ರಾಜ್ಯದ ಅಸಂಘಟಿತ ಕಾರ್ಮಿಕ ಸಾಮಾಜಿಕ ಭದ್ರತಾ ಮಂಡಳಿ; ಸೇವಾ ಸಿಂಧು ಮೂಲಕ ನೋಂದಣಿ. ಯೋಜನೆಗಳು ವಲಯವಾರು ಇವೆ",en:"The state's social security board for unorganised workers; registration through Seva Sindhu. Its schemes are sector by sector",
+ rk:"ಯಾವ ಯೋಜನೆ ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಅನ್ವಯಿಸುತ್ತದೆ ಎಂದು ಮಂಡಳಿ ಅಥವಾ ಕಾರ್ಮಿಕ ಇಲಾಖೆಯಲ್ಲಿ ಕೇಳಿ. ಈ ಆ್ಯಪ್ ನಿಯಮಗಳನ್ನು ಪರಿಶೀಲಿಸಿಲ್ಲ.",re:"Ask the Board or the Labour Department which schemes apply to your trade. This app has not verified the rules.",
+ wk:"e-Shram ಜೊತೆ ರಾಜ್ಯ ಮಟ್ಟದ ನೋಂದಣಿಯೂ ಮಾಡಿಸಿದರೆ ಹೆಚ್ಚಿನ ಯೋಜನೆಗಳ ಬಾಗಿಲು ತೆರೆಯುತ್ತದೆ.",we:"Registering at state level as well as on e-Shram opens more schemes.",
+ ap:"ಸೇವಾ ಸಿಂಧು ಅಥವಾ ಕಾರ್ಮಿಕ ಇಲಾಖೆ ಕಚೇರಿ",ae:"Seva Sindhu or the Labour Department office",
+ s:["https://starofmysore.com/?p=486198", "https://indiatogether.org/ss-workers-poverty"]},
+{id:"ambedkar",c:0,n:"Dr B R Ambedkar Development Corporation (SC)",t:ALL,min:18,cat:[1],need:null,v:"partial",d:"2026-11-28",
+ kn:"ಪರಿಶಿಷ್ಟ ಜಾತಿಯವರಿಗೆ ಸ್ವಯಂ ಉದ್ಯೋಗಕ್ಕೆ ಸಬ್ಸಿಡಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಸಾಲ. ₹1 ಲಕ್ಷ ಘಟಕ ವೆಚ್ಚದವರೆಗೆ ಗರಿಷ್ಠ ₹50,000 ಸಬ್ಸಿಡಿ",en:"Subsidy plus bank loan for self-employment for Scheduled Caste applicants. Up to a ₹1 lakh unit cost, subsidy at most ₹50,000",
+ rk:"ಪರಿಶಿಷ್ಟ ಜಾತಿ, ಕರ್ನಾಟಕ ನಿವಾಸಿ. ಯೋಜನೆಗಳು ಪ್ರತಿ ವರ್ಷ ಅಧಿಸೂಚನೆಯ ಮೂಲಕ ತೆರೆಯುತ್ತವೆ; ದಿನಾಂಕ ಮತ್ತು ಆದಾಯ ಮಿತಿ ಕಚೇರಿಯಲ್ಲಿ ಕೇಳಿ.",re:"Scheduled Caste, Karnataka resident. Schemes open each year by notification; ask the office for dates and the income limit.",
+ wk:"ನಿಮ್ಮ ಸಮುದಾಯಕ್ಕೆ ಮೀಸಲಾದ ಸಬ್ಸಿಡಿ; ಬ್ಯಾಂಕ್ ಸಾಲದ ಹೊರೆ ಕಡಿಮೆ ಮಾಡುತ್ತದೆ.",we:"A subsidy reserved for your community; lowers the burden of the bank loan.",
+ ap:"ಜಿಲ್ಲಾ / ತಾಲ್ಲೂಕು ಡಾ. ಬಿ.ಆರ್. ಅಂಬೇಡ್ಕರ್ ಅಭಿವೃದ್ಧಿ ನಿಗಮ ಕಚೇರಿ ಅಥವಾ ಸೇವಾ ಸಿಂಧು",ae:"District or taluk office of the Ambedkar Development Corporation, or Seva Sindhu",
+ s:["https://tumkur.nic.in/?p=25736", "https://tumkur.nic.in/en/dr-b-r-ambedkar-development-corporation-limited/"]},
+{id:"devraj",c:0,n:"D. Devaraj Urs Backward Classes Development Corporation",t:ALL,min:18,cat:[2],need:null,v:"partial",d:"2026-11-28",
+ kn:"ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಸ್ವಯಂ ಉದ್ಯೋಗ ಸಾಲ (ಘಟಕ ವೆಚ್ಚ ₹5 ಲಕ್ಷದವರೆಗೆ), ಸೂಕ್ಷ್ಮ ಸಾಲ, ಸಾಂಪ್ರದಾಯಿಕ ಕಸುಬುದಾರರಿಗೆ ನೆರವು",en:"Self-employment loans for backward classes (unit cost up to ₹5 lakh), micro credit, and help for traditional craftspeople",
+ rk:"ಹಿಂದುಳಿದ ವರ್ಗ, ಕರ್ನಾಟಕ ನಿವಾಸಿ. ವಿಶ್ವಕರ್ಮ ಸಮುದಾಯ ಮತ್ತು ಧಾರ್ಮಿಕ ಅಲ್ಪಸಂಖ್ಯಾತರಿಗೆ ಬೇರೆ ನಿಗಮಗಳಿವೆ. ಅರ್ಜಿ ದಿನಾಂಕ ಮತ್ತು ಆದಾಯ ಮಿತಿ ಕಚೇರಿಯಲ್ಲಿ ಕೇಳಿ.",re:"Backward class, Karnataka resident. Vishwakarma communities and religious minorities have their own corporations. Ask the office for dates and the income limit.",
+ wk:"ಹಿಂದುಳಿದ ವರ್ಗದವರಿಗೆ ರಾಜ್ಯದ ಪ್ರಮುಖ ಸ್ವಯಂ ಉದ್ಯೋಗ ಸಾಲ ಮಾರ್ಗ.",we:"The main state self-employment loan route for backward classes.",
+ ap:"ಜಿಲ್ಲಾ ವ್ಯವಸ್ಥಾಪಕರ ಕಚೇರಿ ಅಥವಾ ಸೇವಾ ಸಿಂಧು",ae:"The District Manager's office or Seva Sindhu",
+ s:["https://tumkur.nic.in/?p=25727", "https://starofmysore.com/?p=112396"]},
+{id:"kvcdc",c:0,n:"Panchavrutthi (Karnataka Vishwakarma Communities Corporation)",t:["carpenter"],min:18,max:55,cat:[2],need:null,v:"partial",d:"2026-11-28",
+ kn:"ಸಾಂಪ್ರದಾಯಿಕ ಕಸುಬುದಾರರಿಗೆ ಉಪಕರಣ ಖರೀದಿಗೆ ನೆರವು: ₹80,000 ಸಾಲ ಮತ್ತು ₹20,000 ಸಬ್ಸಿಡಿ (ಒಟ್ಟು ₹1 ಲಕ್ಷ)",en:"Help for traditional artisans to buy tools: ₹80,000 loan and ₹20,000 subsidy (₹1 lakh in all)",
+ rk:"ವಿಶ್ವಕರ್ಮ ಸಮುದಾಯ, ಕರ್ನಾಟಕ ನಿವಾಸಿ, 18 ರಿಂದ 55 ವರ್ಷ. ಮರಗೆಲಸ ಇದರಲ್ಲಿ ಸೇರಿದೆ. ಮೊತ್ತಗಳನ್ನು ನಿಗಮದಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.",re:"Vishwakarma community, Karnataka resident, age 18 to 55. Woodwork is covered. Confirm the amounts with the corporation.",
+ wk:"ಬಡಗಿಗಳಿಗೆ ಉಪಕರಣ ಖರೀದಿಗೆ ನೇರ ನೆರವು.",we:"Direct help for carpenters to buy tools.",
+ ap:"ಕರ್ನಾಟಕ ವಿಶ್ವಕರ್ಮ ಸಮುದಾಯ ಅಭಿವೃದ್ಧಿ ನಿಗಮದ ಜಿಲ್ಲಾ ಕಚೇರಿ",ae:"District office of the Karnataka Vishwakarma Communities Development Corporation",
+ s:["https://myscheme.gov.in/hi/schemes/fataps", "https://sarkariyojana.com/scheme/financial-assistance-to-traditional-artisans-panchavrutthi-scheme/"]},
+{id:"ksfc",c:0,n:"KSFC interest subsidy for SC/ST entrepreneurs",t:ALL,min:18,cat:[1],need:null,likely:["bank"],v:"partial",d:"2026-11-28",
+ kn:"KSFC ಮಂಜೂರು ಮಾಡಿದ ಸಾಲದ ಮೇಲೆ ಪರಿಶಿಷ್ಟ ಜಾತಿ/ಪಂಗಡದ ಉದ್ಯಮಿಗಳಿಗೆ ಬಡ್ಡಿ ಸಬ್ಸಿಡಿ",en:"Interest subsidy for SC/ST entrepreneurs on loans sanctioned by KSFC",
+ rk:"SC/ST ಉದ್ಯಮಿ. ಸಾಲ ಮಿತಿ ಮತ್ತು ದರಗಳನ್ನು KSFC ಶಾಖೆಯಲ್ಲಿ ಕೇಳಿ.",re:"SC/ST entrepreneur. Ask the KSFC branch for the loan limit and rates.",
+ wk:"ದೊಡ್ಡ ಘಟಕ ಆರಂಭಿಸುವವರಿಗೆ ಮಾತ್ರ ಸೂಕ್ತ.",we:"Suits only those starting a larger unit.",
+ ap:"ಹತ್ತಿರದ KSFC ಶಾಖೆ",ae:"The nearest KSFC branch",
+ s:["https://myscheme.gov.in/schemes/issscste"]},
+{id:"udyogini",c:0,n:"Udyogini (Karnataka State Women's Development Corporation)",t:ALL,min:18,fem:1,need:null,v:"partial",d:"2026-11-28",
+ kn:"ಮಹಿಳೆಯರ ಸ್ವಯಂ ಉದ್ಯೋಗಕ್ಕೆ ಬ್ಯಾಂಕ್ ಸಾಲದ ಮೇಲೆ ಸಬ್ಸಿಡಿ. ಘಟಕ ವೆಚ್ಚ ಸುಮಾರು ₹1 ರಿಂದ ₹3 ಲಕ್ಷ",en:"Subsidy on a bank loan for women's self-employment. Unit cost roughly ₹1 to ₹3 lakh",
+ rk:"ಮಹಿಳೆ, ಕರ್ನಾಟಕ ಖಾಯಂ ನಿವಾಸಿ. ವಯಸ್ಸು, ಆದಾಯ ಮತ್ತು ಸಬ್ಸಿಡಿ ಪ್ರಮಾಣ ಮೂಲಗಳಲ್ಲಿ ಬೇರೆ ಬೇರೆ ಇದೆ; ನಿಗಮದ ಜಿಲ್ಲಾ ಕಚೇರಿಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿ.",re:"Woman, permanent resident of Karnataka. Age, income and subsidy rate differ between sources; confirm at the corporation's district office.",
+ wk:"ಮಹಿಳಾ ಉದ್ಯಮಿಗಳಿಗೆ ಜಾಮೀನು ರಹಿತ ಸಬ್ಸಿಡಿ ಸಾಲ.",we:"A subsidised loan for women entrepreneurs without collateral.",
+ ap:"ಕರ್ನಾಟಕ ರಾಜ್ಯ ಮಹಿಳಾ ಅಭಿವೃದ್ಧಿ ನಿಗಮದ ಜಿಲ್ಲಾ ಕಚೇರಿ",ae:"District office of the Karnataka State Women's Development Corporation",
+ s:["https://myscheme.gov.in/schemes/us", "https://en.vikaspedia.in/viewcontent/schemesall/state-specific-schemes/welfare-schemes-of-karnataka/udyogini-scheme?lgn=en"]},
+{id:"rudseti",c:0,tg:"Trust",n:"RUDSETI (free residential training)",t:["tailor","electrician"],min:18,max:45,need:null,v:"partial",d:"2026-11-28",
+ kn:"ಉಚಿತ ವಸತಿ ಸಹಿತ ಸ್ವಯಂ ಉದ್ಯೋಗ ತರಬೇತಿ: ಉದಾಹರಣೆಗೆ ಟೈಲರಿಂಗ್, ಎಲೆಕ್ಟ್ರಿಕಲ್ ಮೋಟಾರ್ ರಿವೈಂಡಿಂಗ್. ತರಬೇತಿ ನಂತರ ಬ್ಯಾಂಕ್ ಸಾಲಕ್ಕೆ ಸಹಾಯ",en:"Free residential self-employment training, for example tailoring and electrical motor rewinding. Help with a bank loan after training",
+ rk:"18 ರಿಂದ 45 ವರ್ಷ, ಕನ್ನಡ ಓದಲು ಬರೆಯಲು ಬರಬೇಕು. ಗ್ರಾಮೀಣ ಮತ್ತು BPL ಕಾರ್ಡ್ ಇರುವವರಿಗೆ ಆದ್ಯತೆ. ಕೋರ್ಸ್‌ಗಳು ಸಂಸ್ಥೆಗೆ ತಕ್ಕಂತೆ ಬದಲಾಗುತ್ತವೆ.",re:"Age 18 to 45, able to read and write Kannada. Rural applicants and BPL card holders get preference. Courses differ by institute.",
+ wk:"ಟ್ರಸ್ಟ್ ನಡೆಸುವ ಉಚಿತ ತರಬೇತಿ; ಸರ್ಕಾರಿ ಯೋಜನೆ ಅಲ್ಲ.",we:"Free training run by a trust, not a government scheme.",
+ ap:"ನಿಮ್ಮ ಜಿಲ್ಲೆಯ RUDSETI ಸಂಸ್ಥೆ",ae:"The RUDSETI institute in your district",
+ s:["https://www.deccanherald.com/india/karnataka/free-poultry-farming-training-4033423", "https://www.deccanherald.com/india/karnataka/womens-skill-training-at-rudseti-1033290.html"]},
+{id:"rseti",c:1,tg:"Bank",n:"RSETI (bank-run free training)",t:ALL,min:18,max:45,need:null,v:"official",d:"2026-11-28",
+ kn:"ಬ್ಯಾಂಕ್‌ಗಳು ನಡೆಸುವ, ಸರ್ಕಾರ ಹಣ ನೀಡುವ ಉಚಿತ ಸ್ವಯಂ ಉದ್ಯೋಗ ತರಬೇತಿ ಮತ್ತು ಬ್ಯಾಂಕ್ ಸಾಲ ಸಂಪರ್ಕ",en:"Free self-employment training run by banks and funded by the government, with help getting a bank loan",
+ rk:"ನಿರುದ್ಯೋಗಿ ಗ್ರಾಮೀಣ ಯುವಕರು, 18 ರಿಂದ 45 ವರ್ಷ. ಕೋರ್ಸ್‌ಗಳು ಜಿಲ್ಲೆಗೆ ಅನುಗುಣವಾಗಿ ಇರುತ್ತವೆ.",re:"Unemployed rural youth, age 18 to 45. Courses depend on the district.",
+ wk:"ತರಬೇತಿ ಜೊತೆಗೆ ಸಾಲ ಸಂಪರ್ಕವೂ ಸಿಗುತ್ತದೆ.",we:"Gives loan linkage along with the training.",
+ ap:"ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಪ್ರಮುಖ ಬ್ಯಾಂಕ್‌ನ RSETI",ae:"The RSETI of your district's lead bank",
+ s:["https://pib.gov.in/PressReleasePage.aspx?PRID=1804674", "https://eparlib.nic.in/bitstream/123456789/2978432/1/AU1331_8GTCxZ.pdf"]},
+{id:"jss",c:1,tg:"NGO",n:"Jan Shikshan Sansthan (JSS)",t:["tailor","electrician"],need:null,v:"partial",d:"2026-11-28",
+ kn:"ಕಡಿಮೆ ಅಥವಾ ಉಚಿತ ಕೌಶಲ್ಯ ಕೋರ್ಸ್‌ಗಳು (ಟೈಲರಿಂಗ್, ಎಲೆಕ್ಟ್ರಿಕಲ್ ಇತ್ಯಾದಿ), ಎನ್‌ಜಿಒಗಳು ನಡೆಸುತ್ತವೆ, ಸರ್ಕಾರ ಹಣ ನೀಡುತ್ತದೆ",en:"Low-cost or free skill courses (tailoring, electrical and more), run by NGOs and funded by the government",
+ rk:"ಶಾಲೆ ಬಿಟ್ಟವರು, ಅಕ್ಷರಸ್ಥರಲ್ಲದವರು, ಅಥವಾ ಹಿಂದುಳಿದ ಸಮುದಾಯದವರಿಗೆ ಉದ್ದೇಶಿತ. ಎಲ್ಲಾ ಜಿಲ್ಲೆಗಳಲ್ಲಿ ಇರುವುದಿಲ್ಲ; ನಿಮ್ಮ ಜಿಲ್ಲೆಯಲ್ಲಿ ಇದೆಯೇ ಎಂದು ಕೇಳಿ.",re:"Aimed at school dropouts, non-literate people and disadvantaged communities. Not in every district; ask whether one exists in yours.",
+ wk:"ಶಾಲಾ ಶಿಕ್ಷಣ ಇಲ್ಲದವರಿಗೂ ಸಿಗುವ ತರಬೇತಿ.",we:"Training that does not need formal schooling.",
+ ap:"ನಿಮ್ಮ ಜಿಲ್ಲೆಯ JSS (ಇದ್ದರೆ)",ae:"The JSS in your district, if there is one",
+ s:["https://en.vikaspedia.in/viewcontent/social-welfare/skill-development/schemes-for-skill-development/short-term-training/jan-shikshan-sansthan?lgn=en"]},
+{id:"gttc",c:0,n:"GTTC free technical training (SC/ST)",t:["electrician"],min:16,max:45,cat:[1],need:null,v:"partial",d:"2026-11-28",
+ kn:"SC/ST ವರ್ಗದವರಿಗೆ ಉಚಿತ ಉದ್ಯೋಗ ತರಬೇತಿ, ಎಲೆಕ್ಟ್ರಿಷಿಯನ್ ಕೋರ್ಸ್ ಸೇರಿ (SSLC ಅಥವಾ ITI)",en:"Free job-oriented training for SC/ST residents, including an Electrician course (SSLC or ITI)",
+ rk:"SC/ST, ಕರ್ನಾಟಕ ನಿವಾಸಿ, 16 ರಿಂದ 45 ವರ್ಷ. ಅರ್ಜಿ ಕರೆಗಳು ವರ್ಷದಲ್ಲಿ ಕೆಲವು ಬಾರಿ ಬರುತ್ತವೆ.",re:"SC/ST, Karnataka resident, age 16 to 45. Application calls come out a few times a year.",
+ wk:"ಎಲೆಕ್ಟ್ರಿಷಿಯನ್‌ಗಳಿಗೆ ಉಚಿತ ತಾಂತ್ರಿಕ ತರಬೇತಿ.",we:"Free technical training for electricians.",
+ ap:"GTTC ಅಥವಾ ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆಯ ಜಿಲ್ಲಾ ಕಚೇರಿ",ae:"GTTC or the district Social Welfare office",
+ s:["https://starofmysore.com/?p=402250"]},
+{id:"cbts",c:0,n:"Community Based Training (KMDC, minorities)",t:ALL,min:18,cat:[3],need:null,v:"partial",d:"2026-11-28",
+ kn:"ಧಾರ್ಮಿಕ ಅಲ್ಪಸಂಖ್ಯಾತರಿಗೆ ಕರ್ನಾಟಕ ಅಲ್ಪಸಂಖ್ಯಾತರ ಅಭಿವೃದ್ಧಿ ನಿಗಮದ ಸಮುದಾಯ ಆಧಾರಿತ ತರಬೇತಿ",en:"Community-based training by the Karnataka Minorities Development Corporation for religious minorities",
+ rk:"ಅಲ್ಪಸಂಖ್ಯಾತ ಸಮುದಾಯ, ಕರ್ನಾಟಕ ನಿವಾಸಿ. ಕೋರ್ಸ್ ವಿವರ ಮತ್ತು ದಿನಾಂಕಗಳನ್ನು ನಿಗಮದಲ್ಲಿ ಕೇಳಿ.",re:"Minority community, Karnataka resident. Ask the corporation for course details and dates.",
+ wk:"ಅಲ್ಪಸಂಖ್ಯಾತರಿಗೆ ಸ್ಥಳೀಯ ತರಬೇತಿ ಅವಕಾಶ.",we:"A local training chance for minority applicants.",
+ ap:"KMDC ಜಿಲ್ಲಾ ಕಚೇರಿ (ಸಹಾಯವಾಣಿ 080-22860999)",ae:"KMDC district office (helpline 080-22860999)",
+ s:["https://www.myscheme.gov.in/schemes/cbts", "https://kslsa.kar.nic.in/pdfs/KWS.pdf"]}
 ];
-const GOALS={udyam:["shop","loan"],standup:["loan","shop"],pmv:["tools","loan","training"],kbo:["welfare","tools"],mudra:["loan","shop"],pmegp:["shop","loan"],kmdcse:["loan","shop"],shrama:["loan"],corpask:["loan","shop"],rpl:["training"],cmkky:["training"]};
+const GOALS={udyam:["shop","loan"],eshram:["welfare"],pmsym:["welfare"],apy:["welfare"],jansuraksha:["welfare"],pmjay:["welfare"],cgtmse:["loan"],pmkvy:["training"],naps:["training"],kuwssb:["welfare"],ambedkar:["loan","shop"],devraj:["loan","shop"],kvcdc:["tools","loan"],ksfc:["loan"],udyogini:["loan","shop"],rudseti:["training"],rseti:["training"],jss:["training"],gttc:["training"],cbts:["training"],udyam:["shop","loan"],standup:["loan","shop"],pmv:["tools","loan","training"],kbo:["welfare","tools"],mudra:["loan","shop"],pmegp:["shop","loan"],kmdcse:["loan","shop"],shrama:["loan"],corpask:["loan","shop"],rpl:["training"],cmkky:["training"]};
 /* How to get a missing document, and from where. General guidance (not scheme rules): always flagged "confirm". */
 const DOCHELP={
 bank:{kn:"ಯಾವುದೇ ಬ್ಯಾಂಕ್ ಶಾಖೆ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿಯಲ್ಲಿ ಉಳಿತಾಯ ಖಾತೆ ತೆರೆಯಿರಿ (ಜನ್ ಧನ್ ಖಾತೆ ಕೇಳಿ). ಆಧಾರ್ ಮತ್ತು ಫೋಟೋ ತನ್ನಿ. ಖಾತೆಯನ್ನು ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿ.",en:"Open a savings account at any bank branch or post office (ask for a Jan Dhan account). Take your Aadhaar and a photo. Link the account to your Aadhaar.",wk:"ಬ್ಯಾಂಕ್ ಶಾಖೆ / ಅಂಚೆ ಕಚೇರಿ",we:"Bank branch / post office"},
@@ -261,6 +375,44 @@ ration:{kn:"ಆಹಾರ ಇಲಾಖೆಯ ಪಡಿತರ ಚೀಟಿಗೆ �
 work90:{kn:"ನಿಮ್ಮ ಗುತ್ತಿಗೆದಾರ ಅಥವಾ ಮಾಲೀಕರಿಂದ ಉದ್ಯೋಗ ಪ್ರಮಾಣಪತ್ರ (ನಮೂನೆ V) ಕೇಳಿ. ವೇತನ ಚೀಟಿ ಅಥವಾ ಹಾಜರಾತಿ ಪಟ್ಟಿಯ ನಕಲು ಇಟ್ಟುಕೊಳ್ಳಿ. ಕನಿಷ್ಠ 90 ದಿನ ಬೇಕು.",en:"Ask your contractor or employer for an employment certificate (Form V). Keep copies of pay slips or the muster roll. At least 90 days are needed.",wk:"ನಿಮ್ಮ ಗುತ್ತಿಗೆದಾರ / ಮಾಲೀಕ",we:"Your contractor / employer"}};
 /* Steps once you go for a scheme (only from the verified sources in CATALOGUE.md). */
 const STEPS={
+eshram:{kn:["ಆಧಾರ್, ಆಧಾರ್‌ಗೆ ಜೋಡಿಸಿದ ಮೊಬೈಲ್ ಮತ್ತು ಬ್ಯಾಂಕ್ ಖಾತೆ ವಿವರ ತೆಗೆದುಕೊಳ್ಳಿ.", "eshram.gov.in ನಲ್ಲಿ ಸ್ವಯಂ ನೋಂದಣಿ ಮಾಡಿ ಅಥವಾ CSC ಗೆ ಹೋಗಿ. ನೋಂದಣಿ ಉಚಿತ.", "ನಿಮ್ಮ e-Shram ಕಾರ್ಡ್ ಉಳಿಸಿ; ಇತರ ಯೋಜನೆಗಳಿಗೆ ಬೇಕಾಗುತ್ತದೆ."],
+ en:["Take your Aadhaar, Aadhaar-linked mobile and bank details.", "Register yourself on eshram.gov.in or go to a CSC. Registration is free.", "Keep your e-Shram card; other schemes may ask for it."]},
+pmsym:{kn:["ಆಧಾರ್ ಮತ್ತು ಉಳಿತಾಯ ಖಾತೆ ಸಂಖ್ಯೆಯೊಂದಿಗೆ CSC ಗೆ ಹೋಗಿ.", "ಮೊದಲ ಕಂತನ್ನು ನಗದಾಗಿ ಕೊಡಿ; ನಂತರ ಖಾತೆಯಿಂದ ತಾನೇ ಕಡಿತವಾಗುತ್ತದೆ.", "ಶ್ರಮ ಯೋಗಿ ಕಾರ್ಡ್ ಪಡೆಯಿರಿ."],
+ en:["Go to a CSC with your Aadhaar and savings account number.", "Pay the first instalment in cash; later ones are auto-debited.", "Collect your Shram Yogi card."]},
+apy:{kn:["ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಅಥವಾ ಅಂಚೆ ಕಚೇರಿಗೆ ಹೋಗಿ ‘ಅಟಲ್ ಪಿಂಚಣಿ ಯೋಜನೆ’ ಕೇಳಿ.", "ಬೇಕಾದ ಪಿಂಚಣಿ ಮೊತ್ತ (₹1,000 ರಿಂದ ₹5,000) ಆರಿಸಿ; ಕಂತು ನಿಮ್ಮ ವಯಸ್ಸಿನ ಮೇಲೆ ಅವಲಂಬಿತ.", "ಖಾತೆಯಲ್ಲಿ ಪ್ರತಿ ತಿಂಗಳು ಹಣ ಇರಲಿ; ಕಂತು ತಾನೇ ಕಡಿತವಾಗುತ್ತದೆ."],
+ en:["Go to your bank or post office and ask for the Atal Pension Yojana.", "Pick a pension amount (₹1,000 to ₹5,000); the instalment depends on your age.", "Keep money in the account each month; the instalment is auto-debited."]},
+jansuraksha:{kn:["ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆಯಲ್ಲಿ PMSBY ಮತ್ತು PMJJBY ಫಾರ್ಮ್ ಕೇಳಿ.", "ವಾರ್ಷಿಕ ಕಂತಿನ ಮೊತ್ತವನ್ನು ಕೇಳಿ ಮತ್ತು ಖಾತೆಯಿಂದ ಕಡಿತಕ್ಕೆ ಒಪ್ಪಿಗೆ ನೀಡಿ.", "ವಿಮೆಯ ಪ್ರಮಾಣಪತ್ರ ಉಳಿಸಿ."],
+ en:["Ask your bank branch for the PMSBY and PMJJBY forms.", "Ask the yearly premium and consent to auto-debit.", "Keep the insurance certificate."]},
+pmjay:{kn:["ನಿಮ್ಮ ಕುಟುಂಬ ಅರ್ಹವೇ ಎಂದು CSC ಅಥವಾ ಆಸ್ಪತ್ರೆಯ ಆರೋಗ್ಯ ಮಿತ್ರದಲ್ಲಿ ಪರಿಶೀಲಿಸಿ. ಆಧಾರ್ ತನ್ನಿ.", "ಅರ್ಹರಾದರೆ ಕಾರ್ಡ್ ಮಾಡಿಸಿ ಮತ್ತು ಯಾವ ಆಸ್ಪತ್ರೆಗಳಲ್ಲಿ ಚಿಕಿತ್ಸೆ ಸಿಗುತ್ತದೆ ಎಂದು ಕೇಳಿ."],
+ en:["Check whether your family is eligible at a CSC or an Arogya Mitra desk. Take your Aadhaar.", "If eligible, get the card and ask which hospitals accept it."]},
+cgtmse:{kn:["ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಸಾಲ ಕೇಳುವಾಗ ‘ಜಾಮೀನು ಇಲ್ಲದೆ, CGTMSE ಅಡಿ ಸಾಲ ಸಿಗುತ್ತದೆಯೇ’ ಎಂದು ಕೇಳಿ.", "ಬ್ಯಾಂಕ್ ಹೇಳುವ ದಾಖಲೆ ಮತ್ತು ಈಗಿನ ಮಿತಿಯನ್ನು ಬರೆದುಕೊಳ್ಳಿ."],
+ en:["When asking a bank for a loan, ask 'can I get this without collateral under CGTMSE?'.", "Note the documents the bank asks for and the current limit."]},
+pmkvy:{kn:["ಹತ್ತಿರದ PMKVY ತರಬೇತಿ ಕೇಂದ್ರ ಅಥವಾ Skill India Digital ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಕೋರ್ಸ್ ನೋಡಿ.", "ಆಧಾರ್‌ನೊಂದಿಗೆ ಉಚಿತ ನೋಂದಣಿ ಮಾಡಿ; ಈಗ ಬ್ಯಾಚ್ ಇದೆಯೇ ಎಂದು ಖಚಿತಪಡಿಸಿ.", "ಪರೀಕ್ಷೆ ಮುಗಿದ ನಂತರ ಪ್ರಮಾಣಪತ್ರ ಪಡೆಯಿರಿ."],
+ en:["Look up courses at a nearby PMKVY training centre or on the Skill India Digital portal.", "Register free with your Aadhaar and confirm a batch is running now.", "Collect your certificate after the assessment."]},
+naps:{kn:["apprenticeshipindia.gov.in ನಲ್ಲಿ ಅಭ್ಯರ್ಥಿಯಾಗಿ ನೋಂದಣಿ ಮಾಡಿ.", "ನಿಮ್ಮ ಕೆಲಸದ ಕ್ಷೇತ್ರದ ಮಾಲೀಕರ ಅವಕಾಶಗಳನ್ನು ಹುಡುಕಿ ಅರ್ಜಿ ಹಾಕಿ.", "ಆಯ್ಕೆಯಾದರೆ ಕೆಲಸ ಕಲಿಯುತ್ತಾ ಸ್ಟೈಪೆಂಡ್ ಪಡೆಯಿರಿ."],
+ en:["Register as a candidate on apprenticeshipindia.gov.in.", "Search for employers in your trade and apply.", "If selected, learn on the job and receive a stipend."]},
+kuwssb:{kn:["ಕಾರ್ಮಿಕ ಇಲಾಖೆ ಕಚೇರಿ ಅಥವಾ ಸೇವಾ ಸಿಂಧುವಿನಲ್ಲಿ ಮಂಡಳಿಯ ನೋಂದಣಿ ಬಗ್ಗೆ ಕೇಳಿ.", "ನಿಮ್ಮ ಕೆಲಸಕ್ಕೆ ಯಾವ ಯೋಜನೆ ಅನ್ವಯಿಸುತ್ತದೆ ಎಂದು ತಿಳಿದುಕೊಳ್ಳಿ."],
+ en:["Ask the Labour Department office or Seva Sindhu about registering with the Board.", "Find out which of its schemes apply to your trade."]},
+ambedkar:{kn:["ನಿಮ್ಮ ತಾಲ್ಲೂಕು ಸಮಾಜ ಕಲ್ಯಾಣ ಕಚೇರಿ ಅಥವಾ ಅಂಬೇಡ್ಕರ್ ನಿಗಮದ ಜಿಲ್ಲಾ ಕಚೇರಿಯಲ್ಲಿ ಈ ವರ್ಷದ ಕರೆ ಇದೆಯೇ ಎಂದು ಕೇಳಿ.", "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಸಿದ್ಧವಿಡಿ.", "ಸೇವಾ ಸಿಂಧು ಅಥವಾ ಕಚೇರಿಯಲ್ಲಿ ಅರ್ಜಿ ಹಾಕಿ; ಬ್ಯಾಂಕ್ ಸಾಲ ಸಂಪರ್ಕವಿರುತ್ತದೆ."],
+ en:["Ask the taluk Social Welfare office or the Ambedkar Corporation's district office whether a call is open this year.", "Keep your caste and income certificates ready.", "Apply on Seva Sindhu or at the office; a bank loan is linked."]},
+devraj:{kn:["ಜಿಲ್ಲಾ ವ್ಯವಸ್ಥಾಪಕರ ಕಚೇರಿ ಅಥವಾ ಹಿಂದುಳಿದ ವರ್ಗಗಳ ಕಲ್ಯಾಣ ಇಲಾಖೆಯಲ್ಲಿ ಈ ವರ್ಷದ ಕರೆ ಇದೆಯೇ ಎಂದು ಕೇಳಿ.", "ಜಾತಿ ಮತ್ತು ಆದಾಯ ಪ್ರಮಾಣಪತ್ರ ಸಿದ್ಧವಿಡಿ.", "ಸೇವಾ ಸಿಂಧುವಿನಲ್ಲಿ ಅರ್ಜಿ ಹಾಕಿ."],
+ en:["Ask the District Manager's office or the Backward Classes Welfare department whether a call is open this year.", "Keep your caste and income certificates ready.", "Apply on Seva Sindhu."]},
+kvcdc:{kn:["ನಿಗಮದ ಜಿಲ್ಲಾ ಕಚೇರಿಯಲ್ಲಿ ಅರ್ಜಿ ನಮೂನೆ ಪಡೆಯಿರಿ ಮತ್ತು ಈ ವರ್ಷ ಯೋಜನೆ ತೆರೆದಿದೆಯೇ ಕೇಳಿ.", "ಜಾತಿ, ವಯಸ್ಸು, ನಿವಾಸ ಮತ್ತು ವೃತ್ತಿ ದಾಖಲೆ ಸಿದ್ಧವಿಡಿ.", "ಉಪಕರಣಗಳ ಪಟ್ಟಿ ಮತ್ತು ವೆಚ್ಚ ಬರೆದು ಅರ್ಜಿ ಸಲ್ಲಿಸಿ."],
+ en:["Collect the application form at the corporation's district office and ask whether the scheme is open this year.", "Keep proof of caste, age, residence and your trade ready.", "Write a list of tools with their cost and submit the application."]},
+ksfc:{kn:["ಹತ್ತಿರದ KSFC ಶಾಖೆಯಲ್ಲಿ ಬಡ್ಡಿ ಸಬ್ಸಿಡಿ ಯೋಜನೆ ಮತ್ತು ಸಾಲ ಮಿತಿ ಕೇಳಿ.", "ಯೋಜನಾ ವರದಿ ಮತ್ತು ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಸಿದ್ಧವಿಡಿ."],
+ en:["Ask the nearest KSFC branch about the interest subsidy and the loan limit.", "Keep a project report and caste certificate ready."]},
+udyogini:{kn:["ಜಿಲ್ಲಾ ಮಹಿಳಾ ಅಭಿವೃದ್ಧಿ ನಿಗಮದ ಕಚೇರಿಯಲ್ಲಿ ಅರ್ಜಿ ನಮೂನೆ ಪಡೆಯಿರಿ.", "ವಯಸ್ಸು, ಆದಾಯ, ನಿವಾಸ, ಆಧಾರ್ ಮತ್ತು ಯೋಜನಾ ವರದಿ ಸಿದ್ಧವಿಡಿ.", "ಬ್ಯಾಂಕ್ ಪರಿಶೀಲನೆಯ ನಂತರ ಸಬ್ಸಿಡಿ ಬಿಡುಗಡೆಯಾಗುತ್ತದೆ."],
+ en:["Collect the application form at the district Women's Development Corporation office.", "Keep proof of age, income, residence, Aadhaar and a project report ready.", "After the bank verifies, the subsidy is released."]},
+rudseti:{kn:["ನಿಮ್ಮ ಜಿಲ್ಲೆಯ RUDSETI ಸಂಸ್ಥೆಗೆ ಕರೆ ಮಾಡಿ ಮುಂದಿನ ಬ್ಯಾಚ್ ಬಗ್ಗೆ ಕೇಳಿ.", "ಆಧಾರ್, ಪಡಿತರ ಅಥವಾ BPL ಕಾರ್ಡ್ ಮತ್ತು ಫೋಟೋ ತನ್ನಿ.", "ತರಬೇತಿ ನಂತರ ಬ್ಯಾಂಕ್ ಸಾಲಕ್ಕೆ ಸಹಾಯ ಕೇಳಿ."],
+ en:["Call the RUDSETI institute in your district and ask about the next batch.", "Take your Aadhaar, ration or BPL card and a photo.", "After training, ask for help getting a bank loan."]},
+rseti:{kn:["ನಿಮ್ಮ ಜಿಲ್ಲೆಯ ಪ್ರಮುಖ ಬ್ಯಾಂಕ್‌ನಲ್ಲಿ ಅಥವಾ ಜಿಲ್ಲಾ ಕಚೇರಿಯಲ್ಲಿ RSETI ಎಲ್ಲಿದೆ ಎಂದು ಕೇಳಿ.", "ಆಧಾರ್ ಮತ್ತು ಫೋಟೋ ತೆಗೆದುಕೊಂಡು ಮುಂದಿನ ಬ್ಯಾಚ್‌ಗೆ ಹೆಸರು ನೋಂದಾಯಿಸಿ.", "ತರಬೇತಿ ನಂತರ ಸಾಲ ಸಂಪರ್ಕಕ್ಕೆ ಕೇಳಿ."],
+ en:["Ask the lead bank or the district office where the RSETI is.", "Take your Aadhaar and a photo and register for the next batch.", "After training, ask for loan linkage."]},
+jss:{kn:["ನಿಮ್ಮ ಜಿಲ್ಲೆಯಲ್ಲಿ JSS ಇದೆಯೇ ಎಂದು ಕೇಳಿ (ಉದಾಹರಣೆಗೆ ಉಡುಪಿಯಲ್ಲಿ ಇದೆ).", "ಲಭ್ಯ ಕೋರ್ಸ್ ಮತ್ತು ಶುಲ್ಕ ಕೇಳಿ."],
+ en:["Ask whether there is a JSS in your district (for example, Udupi has one).", "Ask about the courses and any fee."]},
+gttc:{kn:["GTTC ಅಥವಾ ಸಮಾಜ ಕಲ್ಯಾಣ ಇಲಾಖೆಯ ಜಿಲ್ಲಾ ಕಚೇರಿಯಲ್ಲಿ ಮುಂದಿನ ಅರ್ಜಿ ಕರೆ ಯಾವಾಗ ಎಂದು ಕೇಳಿ.", "SSLC/ITI ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಸಿದ್ಧವಿಡಿ."],
+ en:["Ask GTTC or the district Social Welfare office when the next application call is.", "Keep your SSLC/ITI marks card and caste certificate ready."]},
+cbts:{kn:["KMDC ಜಿಲ್ಲಾ ಕಚೇರಿ ಅಥವಾ ಸಹಾಯವಾಣಿಯಲ್ಲಿ ಕೋರ್ಸ್ ಮತ್ತು ದಿನಾಂಕ ಕೇಳಿ."],
+ en:["Ask the KMDC district office or helpline about courses and dates."]},
 udyam:{kn:["ಆಧಾರ್ ಜೋಡಿಸಿದ ಮೊಬೈಲ್ ಹತ್ತಿರ ಇಟ್ಟುಕೊಳ್ಳಿ; OTP ಬರುತ್ತದೆ (ಇದನ್ನು ಬೇರೆಯವರಿಗೆ ಹೇಳಬೇಡಿ).","udyamregistration.gov.in ನಲ್ಲಿ ಹೊಸ ನೋಂದಣಿ ಆರಿಸಿ ಅಥವಾ CSC ಗೆ ಹೋಗಿ. ನೋಂದಣಿ ಉಚಿತ.","ಸಿಕ್ಕ ಉದ್ಯಮ ಪ್ರಮಾಣಪತ್ರವನ್ನು ಬ್ಯಾಂಕ್ ಸಾಲ ಅರ್ಜಿಗೆ ಜೋಡಿಸಿ."],
  en:["Keep your Aadhaar-linked mobile with you; an OTP will come (never tell it to anyone else).","Choose new registration on udyamregistration.gov.in, or go to a CSC. Registration is free.","Attach the certificate you get to your bank loan application."]},
 standup:{kn:["ಹೊಸ ಉದ್ಯಮದ ಸರಳ ಯೋಜನಾ ವರದಿ ತಯಾರಿಸಿ: ಏನು ಮಾಡುತ್ತೀರಿ, ಎಷ್ಟು ವೆಚ್ಚ.","ನಿಮ್ಮ ಬ್ಯಾಂಕ್ ಶಾಖೆಯಲ್ಲಿ ಅಥವಾ standupmitra.in ನಲ್ಲಿ ಅರ್ಜಿ ಹಾಕಿ.","ಜಾತಿ ಪ್ರಮಾಣಪತ್ರ ಮತ್ತು ಬ್ಯಾಂಕ್ ಕೇಳುವ ಇತರ ದಾಖಲೆಗಳನ್ನು ಕೇಳಿ ತಿಳಿದುಕೊಳ್ಳಿ."],
@@ -319,6 +471,7 @@ function parse(raw){const t=dig(raw);const o={};
  const tr=findTrade(t);if(tr)o.trade=tr;
  const a=findAge(t);if(a&&a>=14&&a<=80)o.age=a;
  const y=findYears(t);if(y!==null)o.yrs=y;
+ if(/ಮಹಿಳೆ|ಹೆಣ್ಣು|\bwoman\b|\bfemale\b|\blady\b/i.test(t))o.woman=true;
  Object.assign(o,findDocs(t));return o}
 const GOALKW={loan:["ಸಾಲ","loan","ಲೋನ್"],tools:["ಉಪಕರಣ","tool","ಟೂಲ್","ಕಿಟ್","kit","ಯಂತ್ರ","ಮಷೀನ್","machine"],training:["ತರಬೇತಿ","training","ಪ್ರಮಾಣಪತ್ರ","certificate","skill"],welfare:["ಪಿಂಚಣಿ","pension","ವೈದ್ಯಕೀಯ","ಕಲ್ಯಾಣ","welfare","ವಿಮೆ","insurance"],shop:["ಅಂಗಡಿ","shop","ಹೊಸ ಉದ್ಯಮ","ಘಟಕ","business","startup"],any:["ಗೊತ್ತಿಲ್ಲ","ಎಲ್ಲಾ","everything","not sure","any"]};
 function findGoal(raw){const l=raw.toLowerCase();let best=null,at=1e9;for(const k in GOALKW)for(const w of GOALKW[k]){const i=l.indexOf(w.toLowerCase());if(i>=0&&i<at){at=i;best=k}}return best}
@@ -326,11 +479,12 @@ function yesno(raw){const t=dig(raw);if(NEG.test(t))return false;if(YES.test(t))
 
 /* ---------- state ---------- */
 let L="kn",REC=null,fails=0,voices=[];
-let S={trade:"",yrs:"",age:"",bank:undefined,mob:undefined,ration:undefined,work90:undefined,prevloan:undefined,goal:undefined,pin:undefined,cat:0};
+let S={trade:"",yrs:"",age:"",bank:undefined,mob:undefined,ration:undefined,work90:undefined,prevloan:undefined,goal:undefined,pin:undefined,woman:undefined,cat:0};
 const CONSTR=["mason","electrician","plumber"],PMVT=["tailor","carpenter","mason"];
 let Q=null;      // current question key or null
 let SHOWN=false; // results visible
 const D=()=>TXT[L];
+const catOK=x=>(!x.cat||x.cat.includes(S.cat)||(x.femOr&&S.woman))&&(!x.fem||S.woman);
 let LOGC=[];
 function bub(who,t){if(!t)return;LOGC.push({who,t});const c=document.getElementById("chat");if(c){const e=document.createElement("div");e.className="bub "+who;e.textContent=t;c.appendChild(e)}}
 function ans(label){const qt=document.getElementById("qtext");if(qt)bub("bot",qt.textContent);bub("me",label)}
@@ -414,18 +568,19 @@ function renderProfile(){const d=D();if(!S.trade&&S.bank===undefined&&S.mob===un
  <div class="row"><label><span>${d.l2}</span><input type="number" id="e_yrs" min="0" max="60" value="${S.yrs}"></label><label><span>${d.l3}</span><input type="number" id="e_age" min="14" max="80" value="${S.age}"></label></div>
  <div class="row">${ck("e_bank",S.bank,d.l4)}${ck("e_mob",S.mob,d.l5)}${ck("e_ration",S.ration,d.l6)}${ck("e_work90",S.work90,d.work90)}${ck("e_prev",S.prevloan,d.prevloan)}</div>
  <div class="row"><label><span>${d.goal}</span><select id="e_goal">${Object.keys(d.goals).map(x=>`<option value="${x}" ${S.goal===x?"selected":""}>${d.goals[x]}</option>`).join("")}</select></label></div>
+ <div class="row">${ck("e_woman",S.woman,d.womanL)}</div>
  <div class="row"><label><span>${d.l7}</span><select id="e_cat">${catOpts}</select></label></div>
  <button class="go" id="e_go">${d.go}</button></details></div>`;
- $("e_go").onclick=()=>{S.trade=$("e_trade").value;S.yrs=$("e_yrs").value;S.age=$("e_age").value;S.bank=$("e_bank").checked;S.mob=$("e_mob").checked;S.ration=$("e_ration").checked;S.work90=$("e_work90").checked;S.prevloan=$("e_prev").checked;S.goal=$("e_goal").value;S.cat=+$("e_cat").value;
+ $("e_go").onclick=()=>{S.trade=$("e_trade").value;S.yrs=$("e_yrs").value;S.age=$("e_age").value;S.bank=$("e_bank").checked;S.mob=$("e_mob").checked;S.ration=$("e_ration").checked;S.work90=$("e_work90").checked;S.prevloan=$("e_prev").checked;S.goal=$("e_goal").value;S.woman=$("e_woman").checked;S.cat=+$("e_cat").value;
   if(!S.trade){next();return}Q="done";$("qa").innerHTML="";renderProfile();show()}}
 function pick(){const age=+S.age||0,tr=S.trade;
- let m=SC.filter(s=>s.t.includes(tr)&&(!s.min||!age||age>=s.min)&&(!s.max||!age||age<=s.max)&&(!s.cat||s.cat.includes(S.cat)));
+ let m=SC.filter(s=>s.t.includes(tr)&&(!s.min||!age||age>=s.min)&&(!s.max||!age||age<=s.max)&&catOK(s));
  const pr=FIRST[tr]||[];const rank=s=>{const i=pr.indexOf(s.id);return i<0?100+SC.indexOf(s):i};
  const gm=s=>(S.goal&&S.goal!=="any"&&(GOALS[s.id]||[]).includes(S.goal))?0:1000;
  m.sort((a,b)=>(gm(a)+rank(a))-(gm(b)+rank(b)));
  if(S.pin){const i=m.findIndex(x=>x.id===S.pin);if(i>0)m.unshift(m.splice(i,1)[0])}
  return m}
-function whyNot(x){const a=+S.age||0;if(!x.t.includes(S.trade))return "rTrade";if(x.min&&a&&a<x.min)return "rAgeMin";if(x.max&&a&&a>x.max)return "rAgeMax";if(x.cat&&!x.cat.includes(S.cat))return "rCat";return null}
+function whyNot(x){const a=+S.age||0;if(!x.t.includes(S.trade))return "rTrade";if(x.min&&a&&a<x.min)return "rAgeMin";if(x.max&&a&&a>x.max)return "rAgeMax";if(!catOK(x))return x.fem?"rWomen":"rCat";return null}
 function docLines(s,d){const f={bank:S.bank,mob:S.mob,ration:S.ration,work90:S.work90};
  if(s.need){return {known:true,html:s.need.concat(s.opt||[]).map(k=>`<li class="${f[k]?"y":"n"}">${f[k]?"✓":"✗"} ${d[k]}${(s.opt||[]).includes(k)?" ("+(L==="kn"?"ಇದ್ದರೆ":"if available")+")":""}</li>`).join("")}}
  const lk=(s.likely||[]).map(k=>`<li class="${f[k]?"y":"n"}">${f[k]?"✓":"✗"} ${d[k]} <span class="small">(${d.likely})</span></li>`).join("");
@@ -439,7 +594,7 @@ function show(){SHOWN=true;const d=D(),m=pick();
  m.forEach((s,i)=>{const dl=docLines(s,d);
   (s.need||[]).forEach(k=>{if(!S[k])miss.add(k)});
   const src=s.s.length?`<a href="${s.s[0]}" target="_blank" rel="noopener">${d.src}</a> · `:"";
-  h+=`<div class="panel ${i?"":"first"}"><span class="rank">${i+1}</span><b>${s.n}</b><span class="tag">${s.c?"India":"Karnataka"}</span>${i?"":`<span class="tag">${d.start}</span>`}
+  h+=`<div class="panel ${i?"":"first"}"><span class="rank">${i+1}</span><b>${s.n}</b><span class="tag">${s.tg||(s.c?"India":"Karnataka")}</span>${i?"":`<span class="tag">${d.start}</span>`}
   <br>${s[L]}<br><span class="small"><b>${d.why}:</b> ${L==="kn"?s.wk:s.we}</span>
   <br><span class="small">${L==="kn"?s.rk:s.re}</span>${s.id==="pmv"&&S.prevloan===true?`<div class="msg">${d.prevwarn}</div>`:""}
   <br><span class="small"><b>${d.apply}:</b> ${L==="kn"?s.ap:s.ae}</span>
